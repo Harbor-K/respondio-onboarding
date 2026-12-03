@@ -1,3 +1,4 @@
+import path from 'node:path';
 import { defineMain } from '@storybook/react-vite/node';
 
 export default defineMain({
@@ -11,5 +12,10 @@ export default defineMain({
     "@storybook/addon-a11y",
     "@storybook/addon-docs"
   ],
-  "framework": "@storybook/react-vite"
+  "framework": "@storybook/react-vite",
+  // Use Storybook's own favicon. Without this, Storybook picks up the app's
+  // public/favicon.svg (the Vite logo). The file has its own name so the
+  // public/ folder can't overwrite it in the build output.
+  staticDirs: ['./static'],
+  favicon: () => path.resolve(import.meta.dirname, 'static/storybook-favicon.svg'),
 });
