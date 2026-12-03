@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "vite --config vite.screens.config.js",
+    "build": "vite build --config vite.screens.config.js",
     "lint": "oxlint",
-    "preview": "vite preview",
+    "preview": "vite preview --config vite.screens.config.js",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
   },
