@@ -13,9 +13,9 @@ export default defineMain({
     "@storybook/addon-docs"
   ],
   "framework": "@storybook/react-vite",
-  // Use Storybook's own favicon. Without this, Storybook picks up the app's
-  // public/favicon.svg (the Vite logo). The file has its own name so the
-  // public/ folder can't overwrite it in the build output.
+  // Show no favicon on the Storybook site. Without this, Storybook picks up the
+  // app's public/favicon.svg (the Vite logo). no-favicon.svg is an empty,
+  // transparent image with its own name so public/ can't overwrite it.
   staticDirs: ['./static'],
-  favicon: () => path.resolve(import.meta.dirname, 'static/storybook-favicon.svg'),
+  favicon: () => path.resolve(import.meta.dirname, 'static/no-favicon.svg'),
 });
