@@ -13,8 +13,8 @@ export default defineMain({
     "@storybook/addon-docs"
   ],
   "framework": "@storybook/react-vite",
-  // Show no favicon on the Storybook site. no-favicon.svg is an empty,
-  // transparent image.
+  // Custom favicon (pink "H") for the Storybook site. Storybook only accepts
+  // .svg or .ico favicons, so favicon-h.svg wraps the original favicon-h.png.
   staticDirs: ['./static'],
-  favicon: () => path.resolve(import.meta.dirname, 'static/no-favicon.svg'),
+  favicon: () => path.resolve(import.meta.dirname, 'static/favicon-h.svg'),
 });
