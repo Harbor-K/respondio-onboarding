@@ -1,0 +1,148 @@
+<svg width="838" height="524" viewBox="0 0 838 524" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_18_1265)">
+<path d="M395.431 0.523743H17.2834C8.02714 0.523743 0.523438 8.02745 0.523438 17.2837V292.776C0.523438 302.033 8.02714 309.536 17.2834 309.536H395.431C404.687 309.536 412.191 302.033 412.191 292.776V17.2837C412.191 8.02745 404.687 0.523743 395.431 0.523743Z" fill="url(#paint0_linear_18_1265)" stroke-width="1.0475" stroke="#2C2C30"/>
+<path d="M395.955 0H16.76C7.50371 0 0 7.50371 0 16.76V293.3C0 302.556 7.50371 310.06 16.76 310.06H395.955C405.211 310.06 412.715 302.556 412.715 293.3V16.76C412.715 7.50371 405.211 0 395.955 0Z" fill="url(#paint1_radial_18_1265)"/>
+<path d="M820.716 0.523743H442.569C433.312 0.523743 425.809 8.02745 425.809 17.2837V292.776C425.809 302.033 433.312 309.536 442.569 309.536H820.716C829.972 309.536 837.476 302.033 837.476 292.776V17.2837C837.476 8.02745 829.972 0.523743 820.716 0.523743Z" fill="url(#paint2_linear_18_1265)" stroke-width="1.0475" stroke="#2C2C30"/>
+<path d="M821.24 0H442.045C432.789 0 425.285 7.50371 425.285 16.76V293.3C425.285 302.556 432.789 310.06 442.045 310.06H821.24C830.496 310.06 838 302.556 838 293.3V16.76C838 7.50371 830.496 0 821.24 0Z" fill="url(#paint3_radial_18_1265)"/>
+<text fill="#76767C" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.475" font-weight="bold" letter-spacing="0em"><tspan x="25.1396" y="41.7341">ONBOARDING CHECKLIST</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.76" font-weight="bold" letter-spacing="0em"><tspan x="25.1396" y="68.4695">Four tasks, one counter</tspan></text>
+<text fill="#A3A3A7" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" letter-spacing="0em"><tspan x="25.1396" y="93.9426">&#x201c;0 of 4&#x201d; counts setup tasks. Only Connect Channels</tspan></text>
+<text fill="#A3A3A7" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" letter-spacing="0em"><tspan x="25.1396" y="113.845">leads to a first conversation. [Observed]</tspan></text>
+<path d="M206.358 289.11C318.012 289.11 408.525 249.247 408.525 200.073C408.525 150.898 318.012 111.035 206.358 111.035C94.7039 111.035 4.19043 150.898 4.19043 200.073C4.19043 249.247 94.7039 289.11 206.358 289.11Z" fill="url(#paint4_radial_18_1265)"/>
+<path d="M168.228 142.46H40.8521C32.1744 142.46 25.1396 149.495 25.1396 158.173C25.1396 166.85 32.1744 173.885 40.8521 173.885H168.228C176.906 173.885 183.941 166.85 183.941 158.173C183.941 149.495 176.906 142.46 168.228 142.46Z" fill="url(#paint5_linear_18_1265)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M168.229 144.555H40.8529C33.3321 144.555 27.2354 147.603 27.2354 151.364C27.2354 155.124 33.3321 158.172 40.8529 158.172H168.229C175.75 158.172 181.846 155.124 181.846 151.364C181.846 147.603 175.75 144.555 168.229 144.555Z" fill="white" fill-opacity="0.35"/>
+<path d="M42.9472 151.888H49.2322C50.9677 151.888 52.3747 153.294 52.3747 155.03V161.315C52.3747 163.051 50.9677 164.458 49.2322 164.458H42.9472C41.2116 164.458 39.8047 163.051 39.8047 161.315V155.03C39.8047 153.294 41.2116 151.888 42.9472 151.888Z" stroke-width="1.57125" stroke="#0E1330"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="58.6602" y="162.387">Connect Channels</tspan></text>
+<path d="M278.74 142.46H208.034C199.356 142.46 192.321 149.495 192.321 158.173C192.321 166.85 199.356 173.885 208.034 173.885H278.74C287.418 173.885 294.453 166.85 294.453 158.173C294.453 149.495 287.418 142.46 278.74 142.46Z" fill="url(#paint6_linear_18_1265)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M278.74 144.555H208.034C200.513 144.555 194.416 147.603 194.416 151.364C194.416 155.124 200.513 158.172 208.034 158.172H278.74C286.261 158.172 292.357 155.124 292.357 151.364C292.357 147.603 286.261 144.555 278.74 144.555Z" fill="white" fill-opacity="0.35"/>
+<path d="M210.129 151.888H216.414C218.149 151.888 219.556 153.294 219.556 155.03V161.315C219.556 163.051 218.149 164.458 216.414 164.458H210.129C208.393 164.458 206.986 163.051 206.986 161.315V155.03C206.986 153.294 208.393 151.888 210.129 151.888Z" stroke-width="1.57125" stroke="#0E1330"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="225.841" y="162.387">Lifecycle</tspan></text>
+<path d="M115.748 184.36H40.8521C32.1744 184.36 25.1396 191.395 25.1396 200.072C25.1396 208.75 32.1744 215.785 40.8521 215.785H115.748C124.426 215.785 131.461 208.75 131.461 200.072C131.461 191.395 124.426 184.36 115.748 184.36Z" fill="url(#paint7_linear_18_1265)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M115.749 186.455H40.8529C33.3321 186.455 27.2354 189.503 27.2354 193.264C27.2354 197.024 33.3321 200.073 40.8529 200.073H115.749C123.27 200.073 129.367 197.024 129.367 193.264C129.367 189.503 123.27 186.455 115.749 186.455Z" fill="white" fill-opacity="0.35"/>
+<path d="M42.9472 193.787H49.2322C50.9677 193.787 52.3747 195.194 52.3747 196.93V203.215C52.3747 204.951 50.9677 206.357 49.2322 206.357H42.9472C41.2116 206.357 39.8047 204.951 39.8047 203.215V196.93C39.8047 195.194 41.2116 193.787 42.9472 193.787Z" stroke-width="1.57125" stroke="#0E1330"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="58.6602" y="204.287">AI Agents</tspan></text>
+<path d="M274.968 184.36H155.553C146.876 184.36 139.841 191.395 139.841 200.072C139.841 208.75 146.876 215.785 155.553 215.785H274.968C283.646 215.785 290.681 208.75 290.681 200.072C290.681 191.395 283.646 184.36 274.968 184.36Z" fill="url(#paint8_linear_18_1265)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M274.969 186.455H155.554C148.033 186.455 141.937 189.503 141.937 193.264C141.937 197.024 148.033 200.073 155.554 200.073H274.969C282.49 200.073 288.587 197.024 288.587 193.264C288.587 189.503 282.49 186.455 274.969 186.455Z" fill="white" fill-opacity="0.35"/>
+<path d="M157.648 193.787H163.933C165.669 193.787 167.076 195.194 167.076 196.93V203.215C167.076 204.951 165.669 206.357 163.933 206.357H157.648C155.913 206.357 154.506 204.951 154.506 203.215V196.93C154.506 195.194 155.913 193.787 157.648 193.787Z" stroke-width="1.57125" stroke="#0E1330"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="173.361" y="204.287">Invite teammates</tspan></text>
+<path d="M134.918 226.26H40.8521C32.1744 226.26 25.1396 233.295 25.1396 241.973C25.1396 250.65 32.1744 257.685 40.8521 257.685H134.918C143.595 257.685 150.63 250.65 150.63 241.973C150.63 233.295 143.595 226.26 134.918 226.26Z" fill="url(#paint9_linear_18_1265)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M134.918 228.355H40.8529C33.3321 228.355 27.2354 231.403 27.2354 235.164C27.2354 238.924 33.3321 241.972 40.8529 241.972H134.918C142.439 241.972 148.536 238.924 148.536 235.164C148.536 231.403 142.439 228.355 134.918 228.355Z" fill="white" fill-opacity="0.35"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="39.8047" y="246.187">Progress: 0 of 4</tspan></text>
+<text fill="#8DB6FF" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" font-weight="bold" letter-spacing="0em"><tspan x="25.1396" y="284.588">Gap: no task for a first conversation</tspan></text>
+<text fill="#76767C" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.475" font-weight="bold" letter-spacing="0em"><tspan x="450.425" y="41.7341">CONNECT CHANNEL</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.76" font-weight="bold" letter-spacing="0em"><tspan x="450.425" y="68.4695">From getting started to admin</tspan></text>
+<text fill="#A3A3A7" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" letter-spacing="0em"><tspan x="450.425" y="93.9426">Connect Channel leaves the checklist and opens</tspan></text>
+<text fill="#A3A3A7" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" letter-spacing="0em"><tspan x="450.425" y="113.845">Workspace settings &#x203a; Channels. [Observed]</tspan></text>
+<path d="M631.642 278.635C743.296 278.635 833.81 238.303 833.81 188.55C833.81 138.797 743.296 98.465 631.642 98.465C519.988 98.465 429.475 138.797 429.475 188.55C429.475 238.303 519.988 278.635 631.642 278.635Z" fill="url(#paint10_radial_18_1265)"/>
+<path d="M519.874 129.89H466.137C457.46 129.89 450.425 136.925 450.425 145.603C450.425 154.28 457.46 161.315 466.137 161.315H519.874C528.552 161.315 535.587 154.28 535.587 145.603C535.587 136.925 528.552 129.89 519.874 129.89Z" fill="url(#paint11_linear_18_1265)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M519.874 131.985H466.137C458.616 131.985 452.52 135.033 452.52 138.794C452.52 142.554 458.616 145.602 466.137 145.602H519.874C527.395 145.602 533.491 142.554 533.491 138.794C533.491 135.033 527.395 131.985 519.874 131.985Z" fill="white" fill-opacity="0.35"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="465.09" y="149.817">Checklist</tspan></text>
+<path d="M541.872 145.602H556.537M551.3 149.792L556.537 145.602L551.3 141.412" stroke-width="1.57125" stroke-linecap="round" stroke-linejoin="round" stroke="#A3A3A7"/>
+<path d="M763.627 129.89H578.534C569.856 129.89 562.821 136.925 562.821 145.603C562.821 154.28 569.856 161.315 578.534 161.315H763.627C772.305 161.315 779.34 154.28 779.34 145.603C779.34 136.925 772.305 129.89 763.627 129.89Z" fill="url(#paint12_linear_18_1265)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M763.628 131.985H578.534C571.014 131.985 564.917 135.033 564.917 138.794C564.917 142.554 571.014 145.602 578.534 145.602H763.628C771.148 145.602 777.245 142.554 777.245 138.794C777.245 135.033 771.148 131.985 763.628 131.985Z" fill="white" fill-opacity="0.35"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="577.486" y="149.817">Workspace settings &#x203a; Channels</tspan></text>
+<path d="M802.385 173.885H460.9C455.115 173.885 450.425 178.575 450.425 184.36V249.305C450.425 255.09 455.115 259.78 460.9 259.78H802.385C808.17 259.78 812.86 255.09 812.86 249.305V184.36C812.86 178.575 808.17 173.885 802.385 173.885Z" fill="#0B0B0D" stroke-width="1.0475" stroke="#2C2C30"/>
+<path d="M557.794 185.407H464.567C462.542 185.407 460.9 187.049 460.9 189.074C460.9 191.099 462.542 192.74 464.567 192.74H557.794C559.819 192.74 561.46 191.099 561.46 189.074C561.46 187.049 559.819 185.407 557.794 185.407Z" fill="#2C2C30"/>
+<path d="M582.41 197.454H465.09C462.776 197.454 460.9 199.33 460.9 201.644V206.881C460.9 209.195 462.776 211.071 465.09 211.071H582.41C584.724 211.071 586.6 209.195 586.6 206.881V201.644C586.6 199.33 584.724 197.454 582.41 197.454Z" fill="#1B70FF" fill-opacity="0.35"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.475" font-weight="bold" letter-spacing="0em"><tspan x="467.185" y="207.763">Channels</tspan></text>
+<path d="M572.459 215.785H464.567C462.542 215.785 460.9 217.426 460.9 219.451C460.9 221.476 462.542 223.118 464.567 223.118H572.459C574.484 223.118 576.125 221.476 576.125 219.451C576.125 217.426 574.484 215.785 572.459 215.785Z" fill="#2C2C30"/>
+<path d="M545.224 230.974H464.567C462.542 230.974 460.9 232.615 460.9 234.64C460.9 236.665 462.542 238.306 464.567 238.306H545.224C547.249 238.306 548.89 236.665 548.89 234.64C548.89 232.615 547.249 230.974 545.224 230.974Z" fill="#2C2C30"/>
+<path d="M564.079 246.162H464.567C462.542 246.162 460.9 247.804 460.9 249.829C460.9 251.854 462.542 253.495 464.567 253.495H564.079C566.104 253.495 567.745 251.854 567.745 249.829C567.745 247.804 566.104 246.162 564.079 246.162Z" fill="#2C2C30"/>
+<path d="M789.815 186.455H613.835C610.364 186.455 607.55 189.269 607.55 192.74V240.925C607.55 244.396 610.364 247.21 613.835 247.21H789.815C793.286 247.21 796.1 244.396 796.1 240.925V192.74C796.1 189.269 793.286 186.455 789.815 186.455Z" fill="#151518" stroke-width="1.0475" stroke="#2C2C30"/>
+<text fill="#76767C" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.475" letter-spacing="0em"><tspan x="668.101" y="221.904">settings page</tspan></text>
+<text fill="#8DB6FF" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" font-weight="bold" letter-spacing="0em"><tspan x="450.425" y="284.588">Gap: setup happens in admin settings</tspan></text>
+<path d="M820.716 323.154H17.2834C8.02714 323.154 0.523438 330.658 0.523438 339.914V506.466C0.523438 515.723 8.02714 523.226 17.2834 523.226H820.716C829.972 523.226 837.476 515.723 837.476 506.466V339.914C837.476 330.658 829.972 323.154 820.716 323.154Z" fill="url(#paint13_linear_18_1265)" stroke-width="1.0475" stroke="#2C2C30"/>
+<path d="M821.24 322.63H16.76C7.50371 322.63 0 330.134 0 339.39V506.99C0 516.246 7.50371 523.75 16.76 523.75H821.24C830.496 523.75 838 516.246 838 506.99V339.39C838 330.134 830.496 322.63 821.24 322.63Z" fill="url(#paint14_radial_18_1265)"/>
+<text fill="#76767C" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.475" font-weight="bold" letter-spacing="0em"><tspan x="25.1396" y="364.364">LIFECYCLE</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.76" font-weight="bold" letter-spacing="0em"><tspan x="25.1396" y="391.1">Sales words before a first chat</tspan></text>
+<text fill="#A3A3A7" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" letter-spacing="0em"><tspan x="25.1396" y="416.573">Lifecycle is on by default and gives every new contact</tspan></text>
+<text fill="#A3A3A7" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" letter-spacing="0em"><tspan x="25.1396" y="436.475">a stage; the stages start at &#x201c;New Lead&#x201d;. [Docs]</tspan></text>
+<text fill="#8DB6FF" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" font-weight="bold" letter-spacing="0em"><tspan x="25.1396" y="471.043">Gap: the persona thinks in customer chats [Assumption]</tspan></text>
+<path d="M638.975 497.562C737.323 497.562 817.05 464.734 817.05 424.237C817.05 383.741 737.323 350.912 638.975 350.912C540.627 350.912 460.9 383.741 460.9 424.237C460.9 464.734 540.627 497.562 638.975 497.562Z" fill="url(#paint15_radial_18_1265)"/>
+<path d="M617.606 393.86H543.862C535.184 393.86 528.149 400.895 528.149 409.572C528.149 418.25 535.184 425.285 543.862 425.285H617.606C626.284 425.285 633.318 418.25 633.318 409.572C633.318 400.895 626.284 393.86 617.606 393.86Z" fill="url(#paint16_linear_18_1265)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M617.606 395.955H543.862C536.341 395.955 530.244 399.003 530.244 402.764C530.244 406.524 536.341 409.572 543.862 409.572H617.606C625.126 409.572 631.223 406.524 631.223 402.764C631.223 399.003 625.126 395.955 617.606 395.955Z" fill="white" fill-opacity="0.35"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="542.814" y="413.787">New contact</tspan></text>
+<path d="M639.604 409.573H654.269M649.031 413.763L654.269 409.573L649.031 405.383" stroke-width="1.57125" stroke-linecap="round" stroke-linejoin="round" stroke="#A3A3A7"/>
+<path d="M734.193 393.86H676.266C667.588 393.86 660.554 400.895 660.554 409.572C660.554 418.25 667.588 425.285 676.266 425.285H734.193C742.871 425.285 749.906 418.25 749.906 409.572C749.906 400.895 742.871 393.86 734.193 393.86Z" fill="url(#paint17_linear_18_1265)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M734.193 395.955H676.266C668.745 395.955 662.648 399.003 662.648 402.764C662.648 406.524 668.745 409.572 676.266 409.572H734.193C741.713 409.572 747.81 406.524 747.81 402.764C747.81 399.003 741.713 395.955 734.193 395.955Z" fill="white" fill-opacity="0.35"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="675.219" y="413.787">New Lead</tspan></text>
+<text fill="#FFB547" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5225" letter-spacing="0em"><tspan x="651.032" y="447.997">stage set by default</tspan></text>
+</g>
+<defs>
+<linearGradient id="paint0_linear_18_1265" x1="0.523438" y1="0.523743" x2="0.523438" y2="309.536" gradientUnits="userSpaceOnUse">
+<stop stop-color="#151518"/>
+<stop offset="1" stop-color="#0E0E10"/>
+</linearGradient>
+<radialGradient id="paint1_radial_18_1265" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(206.357) scale(288.9 217.042)">
+<stop stop-color="#1B70FF" stop-opacity="0.16"/>
+<stop offset="1" stop-color="#1B70FF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint2_linear_18_1265" x1="425.809" y1="0.523743" x2="425.809" y2="309.536" gradientUnits="userSpaceOnUse">
+<stop stop-color="#151518"/>
+<stop offset="1" stop-color="#0E0E10"/>
+</linearGradient>
+<radialGradient id="paint3_radial_18_1265" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(631.643) scale(288.9 217.042)">
+<stop stop-color="#1B70FF" stop-opacity="0.16"/>
+<stop offset="1" stop-color="#1B70FF" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint4_radial_18_1265" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(206.358 200.073) scale(202.167 89.0375)">
+<stop stop-color="#1B70FF" stop-opacity="0.4"/>
+<stop offset="1" stop-color="#1B70FF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint5_linear_18_1265" x1="25.1396" y1="142.46" x2="25.1396" y2="173.885" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint6_linear_18_1265" x1="192.321" y1="142.46" x2="192.321" y2="173.885" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint7_linear_18_1265" x1="25.1396" y1="184.36" x2="25.1396" y2="215.785" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint8_linear_18_1265" x1="139.841" y1="184.36" x2="139.841" y2="215.785" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint9_linear_18_1265" x1="25.1396" y1="226.26" x2="25.1396" y2="257.685" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF8EC"/>
+<stop offset="1" stop-color="#FFD59A"/>
+</linearGradient>
+<radialGradient id="paint10_radial_18_1265" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(631.642 188.55) scale(202.167 90.085)">
+<stop stop-color="#1B70FF" stop-opacity="0.4"/>
+<stop offset="1" stop-color="#1B70FF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint11_linear_18_1265" x1="450.425" y1="129.89" x2="450.425" y2="161.315" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint12_linear_18_1265" x1="562.821" y1="129.89" x2="562.821" y2="161.315" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint13_linear_18_1265" x1="0.523438" y1="323.154" x2="0.523438" y2="523.226" gradientUnits="userSpaceOnUse">
+<stop stop-color="#151518"/>
+<stop offset="1" stop-color="#0E0E10"/>
+</linearGradient>
+<radialGradient id="paint14_radial_18_1265" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(419 322.63) scale(586.6 140.784)">
+<stop stop-color="#1B70FF" stop-opacity="0.16"/>
+<stop offset="1" stop-color="#1B70FF" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint15_radial_18_1265" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(638.975 424.237) scale(178.075 73.325)">
+<stop stop-color="#1B70FF" stop-opacity="0.4"/>
+<stop offset="1" stop-color="#1B70FF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint16_linear_18_1265" x1="528.149" y1="393.86" x2="528.149" y2="425.285" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint17_linear_18_1265" x1="660.554" y1="393.86" x2="660.554" y2="425.285" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF8EC"/>
+<stop offset="1" stop-color="#FFD59A"/>
+</linearGradient>
+<clipPath id="clip0_18_1265">
+<rect width="838" height="523.75" fill="white"/>
+</clipPath>
+</defs>
+</svg>

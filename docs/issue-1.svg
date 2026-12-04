@@ -1,69 +1,157 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><defs><linearGradient id="cardfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#151518"/><stop offset="100%" stop-color="#0E0E10"/></linearGradient><radialGradient id="cardglow" cx="50%" cy="0%" r="70%"><stop offset="0%" stop-color="#1B70FF" stop-opacity="0.16"/><stop offset="100%" stop-color="#1B70FF" stop-opacity="0"/></radialGradient><linearGradient id="pill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F4F7FF"/><stop offset="100%" stop-color="#B9CBFF"/></linearGradient><linearGradient id="pillred" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF1F1"/><stop offset="100%" stop-color="#FFB9B9"/></linearGradient><radialGradient id="pillglow"><stop offset="0%" stop-color="#1B70FF" stop-opacity="0.40"/><stop offset="100%" stop-color="#1B70FF" stop-opacity="0"/></radialGradient><filter id="pillshadow" x="-20%" y="-50%" width="140%" height="200%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1B70FF" flood-opacity="0.40"/></filter></defs>
-<rect x="0.5" y="0.5" width="393.5" height="295.5" rx="16" fill="url(#cardfill)" stroke="#2C2C30"/>
-<rect x="0" y="0" width="394" height="296" rx="16" fill="url(#cardglow)"/>
-<rect x="406" y="0.5" width="393.5" height="295.5" rx="16" fill="url(#cardfill)" stroke="#2C2C30"/>
-<rect x="406" y="0" width="394" height="296" rx="16" fill="url(#cardglow)"/>
-<text x="24.0" y="40.0" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">CHANNEL CATALOG</text>
-<text x="24.0" y="66.0" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.2">Too many choices</text>
-<text x="24.0" y="90.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">10+ channels at once. WhatsApp is split in two, with no</text>
-<text x="24.0" y="109.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">“start here”. [Observed]</text>
-<ellipse cx="197.0" cy="191.0" rx="193.0" ry="85.0" fill="url(#pillglow)"/>
-<rect x="24.0" y="136.0" width="243.8" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="26.0" y="138.0" width="239.8" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<circle cx="44.0" cy="151.0" r="7" fill="#F5B83D"/>
-<text x="44.0" y="155.0" font-size="10" font-weight="700" fill="#0E1330" text-anchor="middle">?</text>
-<text x="56.0" y="155.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">WhatsApp Business Platform (API)</text>
-<rect x="24.0" y="176.0" width="165.4" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="26.0" y="178.0" width="161.4" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<circle cx="44.0" cy="191.0" r="7" fill="#F5B83D"/>
-<text x="44.0" y="195.0" font-size="10" font-weight="700" fill="#0E1330" text-anchor="middle">?</text>
-<text x="56.0" y="195.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">WhatsApp Cloud API</text>
-<rect x="197.4" y="176.0" width="66.0" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="199.4" y="178.0" width="62.0" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<text x="211.4" y="195.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">TikTok</text>
-<rect x="271.5" y="176.0" width="81.5" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="273.5" y="178.0" width="77.5" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<text x="285.5" y="195.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Telegram</text>
-<rect x="24.0" y="216.0" width="68.6" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="26.0" y="218.0" width="64.6" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<text x="38.0" y="235.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">+ more</text>
-<text x="430.0" y="40.0" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">CONNECT SCREEN</text>
-<text x="430.0" y="66.0" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.2">No check before you start</text>
-<text x="430.0" y="90.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">Requirements are only in the help centre. [Docs]</text>
-<ellipse cx="603.0" cy="172.0" rx="193.0" ry="86.0" fill="url(#pillglow)"/>
-<rect x="430.0" y="117.0" width="285.1" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="432.0" y="119.0" width="281.1" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<rect x="444.0" y="126.0" width="12" height="12" rx="3" fill="none" stroke="#0E1330" stroke-width="1.5"/>
-<text x="462.0" y="136.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Number removed from the WhatsApp app</text>
-<rect x="430.0" y="157.0" width="163.6" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="432.0" y="159.0" width="159.6" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<rect x="444.0" y="166.0" width="12" height="12" rx="3" fill="none" stroke="#0E1330" stroke-width="1.5"/>
-<text x="462.0" y="176.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Can receive the OTP</text>
-<rect x="430.0" y="197.0" width="231.0" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="432.0" y="199.0" width="227.0" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<rect x="444.0" y="206.0" width="12" height="12" rx="3" fill="none" stroke="#0E1330" stroke-width="1.5"/>
-<text x="462.0" y="216.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Display name follows Meta rules</text>
-<text x="24" y="272" font-size="12.5" fill="#8DB6FF"><tspan font-weight="600">Fix:</tspan> recommend one WhatsApp to start</text>
-<text x="430" y="272" font-size="12.5" fill="#8DB6FF"><tspan font-weight="600">Fix:</tspan> check requirements before starting</text>
-<rect x="0.5" y="308" width="799" height="192" rx="16" fill="url(#cardfill)" stroke="#2C2C30"/>
-<rect x="0" y="308" width="800" height="192" rx="16" fill="url(#cardglow)"/>
-<text x="24.0" y="348.0" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">META POP-UP</text>
-<text x="24.0" y="374.0" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.2">Setup fails without a reason</text>
-<text x="24.0" y="398.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">A failed Meta step only shows “Continue to feature setup”.</text>
-<text x="24.0" y="417.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">The reason is in Meta Business Suite. [Docs]</text>
-<text x="24" y="450" font-size="12.5" fill="#8DB6FF"><tspan font-weight="600">Fix:</tspan> show the reason and a next step</text>
-<ellipse cx="598.0" cy="411.0" rx="188.0" ry="75.0" fill="url(#pillglow)"/>
-<rect x="481.2" y="366.0" width="88.1" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="483.2" y="368.0" width="84.1" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<text x="495.2" y="385.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Meta login</text>
-<path d="M575.3 381.0 h14 m-5 -4 l5 4 l-5 4" fill="none" stroke="#A3A3A7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="597.3" y="366.0" width="117.5" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="599.3" y="368.0" width="113.5" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<text x="611.3" y="385.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Verify with OTP</text>
-<path d="M598.0 404.0 v14 m-4 -5 l4 5 l4 -5" fill="none" stroke="#A3A3A7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="502.1" y="426.0" width="191.9" height="30" rx="15.0" fill="url(#pillred)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="504.1" y="428.0" width="187.9" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<circle cx="522.1" cy="441.0" r="7" fill="#FF5C5C"/>
-<text x="522.1" y="445.0" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">!</text>
-<text x="534.1" y="445.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Continue to feature setup</text>
-<text x="598.0" y="476.0" font-size="11" font-weight="500" fill="#FF5C5C" text-anchor="middle">no reason shown, no next step</text></svg>
+<svg width="838" height="524" viewBox="0 0 838 524" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_18_1161)">
+<path d="M395.955 0.523743H17.2834C8.02714 0.523743 0.523438 8.02745 0.523438 17.2837V293.3C0.523438 302.556 8.02714 310.06 17.2834 310.06H395.955C405.211 310.06 412.715 302.556 412.715 293.3V17.2837C412.715 8.02745 405.211 0.523743 395.955 0.523743Z" fill="url(#paint0_linear_18_1161)" stroke-width="1.0475" stroke="#2C2C30"/>
+<path d="M395.955 0H16.76C7.50371 0 0 7.50371 0 16.76V293.3C0 302.556 7.50371 310.06 16.76 310.06H395.955C405.211 310.06 412.715 302.556 412.715 293.3V16.76C412.715 7.50371 405.211 0 395.955 0Z" fill="url(#paint1_radial_18_1161)"/>
+<path d="M820.716 0.523743H442.045C432.789 0.523743 425.285 8.02745 425.285 17.2837V293.3C425.285 302.556 432.789 310.06 442.045 310.06H820.716C829.973 310.06 837.476 302.556 837.476 293.3V17.2837C837.476 8.02745 829.973 0.523743 820.716 0.523743Z" fill="url(#paint2_linear_18_1161)" stroke-width="1.0475" stroke="#2C2C30"/>
+<path d="M821.24 0H442.045C432.789 0 425.285 7.50371 425.285 16.76V293.3C425.285 302.556 432.789 310.06 442.045 310.06H821.24C830.496 310.06 838 302.556 838 293.3V16.76C838 7.50371 830.496 0 821.24 0Z" fill="url(#paint3_radial_18_1161)"/>
+<text fill="#76767C" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.475" font-weight="bold" letter-spacing="0em"><tspan x="25.1396" y="41.7341">CHANNEL CATALOG</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.76" font-weight="bold" letter-spacing="0em"><tspan x="25.1396" y="68.4695">Too many choices</tspan></text>
+<text fill="#A3A3A7" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" letter-spacing="0em"><tspan x="25.1396" y="93.9426">10+ channels at once. WhatsApp is split in two, with no</tspan></text>
+<text fill="#A3A3A7" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" letter-spacing="0em"><tspan x="25.1396" y="113.845">&#x201c;start here&#x201d;. [Observed]</tspan></text>
+<path d="M206.358 289.11C318.012 289.11 408.525 249.247 408.525 200.073C408.525 150.898 318.012 111.035 206.358 111.035C94.7039 111.035 4.19043 150.898 4.19043 200.073C4.19043 249.247 94.7039 289.11 206.358 289.11Z" fill="url(#paint4_radial_18_1161)"/>
+<path d="M264.808 142.46H40.8521C32.1744 142.46 25.1396 149.495 25.1396 158.173C25.1396 166.85 32.1744 173.885 40.8521 173.885H264.808C273.485 173.885 280.52 166.85 280.52 158.173C280.52 149.495 273.485 142.46 264.808 142.46Z" fill="url(#paint5_linear_18_1161)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M264.808 144.555H40.8529C33.3321 144.555 27.2354 147.603 27.2354 151.364C27.2354 155.124 33.3321 158.172 40.8529 158.172H264.808C272.329 158.172 278.426 155.124 278.426 151.364C278.426 147.603 272.329 144.555 264.808 144.555Z" fill="white" fill-opacity="0.35"/>
+<path d="M46.0903 165.505C50.1399 165.505 53.4228 162.222 53.4228 158.172C53.4228 154.123 50.1399 150.84 46.0903 150.84C42.0407 150.84 38.7578 154.123 38.7578 158.172C38.7578 162.222 42.0407 165.505 46.0903 165.505Z" fill="#F5B83D"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.475" font-weight="bold" letter-spacing="0em"><tspan x="43.0012" y="162.197">?</tspan></text>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="58.6602" y="162.387">WhatsApp Business Platform (API)</tspan></text>
+<path d="M182.684 184.36H40.8521C32.1744 184.36 25.1396 191.395 25.1396 200.073C25.1396 208.75 32.1744 215.785 40.8521 215.785H182.684C191.361 215.785 198.396 208.75 198.396 200.073C198.396 191.395 191.361 184.36 182.684 184.36Z" fill="url(#paint6_linear_18_1161)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M182.684 186.455H40.8529C33.3321 186.455 27.2354 189.503 27.2354 193.264C27.2354 197.024 33.3321 200.073 40.8529 200.073H182.684C190.205 200.073 196.302 197.024 196.302 193.264C196.302 189.503 190.205 186.455 182.684 186.455Z" fill="white" fill-opacity="0.35"/>
+<path d="M46.0903 207.405C50.1399 207.405 53.4228 204.122 53.4228 200.073C53.4228 196.023 50.1399 192.74 46.0903 192.74C42.0407 192.74 38.7578 196.023 38.7578 200.073C38.7578 204.122 42.0407 207.405 46.0903 207.405Z" fill="#F5B83D"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.475" font-weight="bold" letter-spacing="0em"><tspan x="43.0012" y="204.097">?</tspan></text>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="58.6602" y="204.287">WhatsApp Cloud API</tspan></text>
+<path d="M260.199 184.36H222.489C213.811 184.36 206.776 191.395 206.776 200.073C206.776 208.75 213.811 215.785 222.489 215.785H260.199C268.877 215.785 275.911 208.75 275.911 200.073C275.911 191.395 268.877 184.36 260.199 184.36Z" fill="url(#paint7_linear_18_1161)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M260.199 186.455H222.489C214.968 186.455 208.871 189.503 208.871 193.264C208.871 197.024 214.968 200.073 222.489 200.073H260.199C267.719 200.073 273.816 197.024 273.816 193.264C273.816 189.503 267.719 186.455 260.199 186.455Z" fill="white" fill-opacity="0.35"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="221.441" y="204.287">TikTok</tspan></text>
+<path d="M354.055 184.36H300.109C291.431 184.36 284.396 191.395 284.396 200.073C284.396 208.75 291.431 215.785 300.109 215.785H354.055C362.733 215.785 369.768 208.75 369.768 200.073C369.768 191.395 362.733 184.36 354.055 184.36Z" fill="url(#paint8_linear_18_1161)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M354.055 186.455H300.109C292.588 186.455 286.491 189.503 286.491 193.264C286.491 197.024 292.588 200.073 300.109 200.073H354.055C361.576 200.073 367.672 197.024 367.672 193.264C367.672 189.503 361.576 186.455 354.055 186.455Z" fill="white" fill-opacity="0.35"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="299.062" y="204.287">Telegram</tspan></text>
+<path d="M81.2856 226.26H40.8521C32.1744 226.26 25.1396 233.295 25.1396 241.972C25.1396 250.65 32.1744 257.685 40.8521 257.685H81.2856C89.9634 257.685 96.9981 250.65 96.9981 241.972C96.9981 233.295 89.9634 226.26 81.2856 226.26Z" fill="url(#paint9_linear_18_1161)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M81.2863 228.355H40.8528C33.3321 228.355 27.2354 231.403 27.2354 235.164C27.2354 238.924 33.3321 241.972 40.8528 241.972H81.2863C88.8071 241.972 94.9038 238.924 94.9038 235.164C94.9038 231.403 88.8071 228.355 81.2863 228.355Z" fill="white" fill-opacity="0.35"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="39.8047" y="246.187">+ more</tspan></text>
+<text fill="#76767C" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.475" font-weight="bold" letter-spacing="0em"><tspan x="450.425" y="41.7341">CONNECT SCREEN</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.76" font-weight="bold" letter-spacing="0em"><tspan x="450.425" y="68.4695">No check before you start</tspan></text>
+<text fill="#A3A3A7" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" letter-spacing="0em"><tspan x="450.425" y="93.9426">Requirements are only in the help centre. [Docs]</tspan></text>
+<path d="M631.642 270.255C743.296 270.255 833.81 229.923 833.81 180.17C833.81 130.417 743.296 90.085 631.642 90.085C519.988 90.085 429.475 130.417 429.475 180.17C429.475 229.923 519.988 270.255 631.642 270.255Z" fill="url(#paint10_radial_18_1161)"/>
+<path d="M733.355 122.557H466.137C457.46 122.557 450.425 129.592 450.425 138.27C450.425 146.948 457.46 153.982 466.137 153.982H733.355C742.032 153.982 749.067 146.948 749.067 138.27C749.067 129.592 742.032 122.557 733.355 122.557Z" fill="url(#paint11_linear_18_1161)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M733.354 124.652H466.137C458.616 124.652 452.52 127.701 452.52 131.461C452.52 135.222 458.616 138.27 466.137 138.27H733.354C740.875 138.27 746.972 135.222 746.972 131.461C746.972 127.701 740.875 124.652 733.354 124.652Z" fill="white" fill-opacity="0.35"/>
+<path d="M468.232 131.985H474.517C476.253 131.985 477.66 133.392 477.66 135.128V141.413C477.66 143.148 476.253 144.555 474.517 144.555H468.232C466.497 144.555 465.09 143.148 465.09 141.413V135.128C465.09 133.392 466.497 131.985 468.232 131.985Z" stroke-width="1.57125" stroke="#0E1330"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="483.945" y="142.485">Number removed from the WhatsApp app</tspan></text>
+<path d="M606.083 164.458H466.137C457.46 164.458 450.425 171.492 450.425 180.17C450.425 188.848 457.46 195.883 466.137 195.883H606.083C614.761 195.883 621.796 188.848 621.796 180.17C621.796 171.492 614.761 164.458 606.083 164.458Z" fill="url(#paint12_linear_18_1161)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M606.083 166.553H466.137C458.616 166.553 452.52 169.601 452.52 173.361C452.52 177.122 458.616 180.17 466.137 180.17H606.083C613.604 180.17 619.701 177.122 619.701 173.361C619.701 169.601 613.604 166.553 606.083 166.553Z" fill="white" fill-opacity="0.35"/>
+<path d="M468.232 173.885H474.517C476.253 173.885 477.66 175.292 477.66 177.027V183.312C477.66 185.048 476.253 186.455 474.517 186.455H468.232C466.497 186.455 465.09 185.048 465.09 183.312V177.027C465.09 175.292 466.497 173.885 468.232 173.885Z" stroke-width="1.57125" stroke="#0E1330"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="483.945" y="184.385">Can receive the OTP</tspan></text>
+<path d="M676.685 206.357H466.137C457.46 206.357 450.425 213.392 450.425 222.07C450.425 230.748 457.46 237.782 466.137 237.782H676.685C685.363 237.782 692.397 230.748 692.397 222.07C692.397 213.392 685.363 206.357 676.685 206.357Z" fill="url(#paint13_linear_18_1161)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M676.685 208.452H466.137C458.616 208.452 452.52 211.501 452.52 215.261C452.52 219.022 458.616 222.07 466.137 222.07H676.685C684.205 222.07 690.302 219.022 690.302 215.261C690.302 211.501 684.205 208.452 676.685 208.452Z" fill="white" fill-opacity="0.35"/>
+<path d="M468.232 215.785H474.517C476.253 215.785 477.66 217.192 477.66 218.928V225.213C477.66 226.948 476.253 228.355 474.517 228.355H468.232C466.497 228.355 465.09 226.948 465.09 225.213V218.928C465.09 217.192 466.497 215.785 468.232 215.785Z" stroke-width="1.57125" stroke="#0E1330"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="483.945" y="226.285">Display name follows Meta rules</tspan></text>
+<text fill="#8DB6FF" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" font-weight="bold" letter-spacing="0em"><tspan x="25.1396" y="284.588">Fix: recommend one WhatsApp to start</tspan></text>
+<text fill="#8DB6FF" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" font-weight="bold" letter-spacing="0em"><tspan x="450.425" y="284.588">Fix: check requirements before starting</tspan></text>
+<path d="M820.716 322.63H17.2834C8.02714 322.63 0.523438 330.134 0.523438 339.39V506.99C0.523438 516.246 8.02714 523.75 17.2834 523.75H820.716C829.972 523.75 837.476 516.246 837.476 506.99V339.39C837.476 330.134 829.972 322.63 820.716 322.63Z" fill="url(#paint14_linear_18_1161)" stroke-width="1.0475" stroke="#2C2C30"/>
+<path d="M821.24 322.63H16.76C7.50371 322.63 0 330.134 0 339.39V506.99C0 516.246 7.50371 523.75 16.76 523.75H821.24C830.496 523.75 838 516.246 838 506.99V339.39C838 330.134 830.496 322.63 821.24 322.63Z" fill="url(#paint15_radial_18_1161)"/>
+<text fill="#76767C" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.475" font-weight="bold" letter-spacing="0em"><tspan x="25.1396" y="364.364">META POP-UP</tspan></text>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.76" font-weight="bold" letter-spacing="0em"><tspan x="25.1396" y="391.1">Setup fails without a reason</tspan></text>
+<text fill="#A3A3A7" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" letter-spacing="0em"><tspan x="25.1396" y="416.573">A failed Meta step only shows &#x201c;Continue to feature setup&#x201d;.</tspan></text>
+<text fill="#A3A3A7" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" letter-spacing="0em"><tspan x="25.1396" y="436.475">The reason is in Meta Business Suite. [Docs]</tspan></text>
+<text fill="#8DB6FF" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.0938" font-weight="bold" letter-spacing="0em"><tspan x="25.1396" y="471.043">Fix: show the reason and a next step</tspan></text>
+<path d="M626.405 509.085C735.166 509.085 823.335 473.911 823.335 430.522C823.335 387.134 735.166 351.96 626.405 351.96C517.643 351.96 429.475 387.134 429.475 430.522C429.475 473.911 517.643 509.085 626.405 509.085Z" fill="url(#paint16_radial_18_1161)"/>
+<path d="M580.629 383.385H519.769C511.091 383.385 504.057 390.42 504.057 399.098C504.057 407.775 511.091 414.81 519.769 414.81H580.629C589.307 414.81 596.341 407.775 596.341 399.098C596.341 390.42 589.307 383.385 580.629 383.385Z" fill="url(#paint17_linear_18_1161)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M580.63 385.48H519.77C512.249 385.48 506.152 388.528 506.152 392.289C506.152 396.049 512.249 399.098 519.77 399.098H580.63C588.15 399.098 594.247 396.049 594.247 392.289C594.247 388.528 588.15 385.48 580.63 385.48Z" fill="white" fill-opacity="0.35"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="518.722" y="403.312">Meta login</tspan></text>
+<path d="M602.627 399.098H617.292M612.054 403.288L617.292 399.098L612.054 394.908" stroke-width="1.57125" stroke-linecap="round" stroke-linejoin="round" stroke="#A3A3A7"/>
+<path d="M733.041 383.385H641.384C632.707 383.385 625.672 390.42 625.672 399.098C625.672 407.775 632.707 414.81 641.384 414.81H733.041C741.718 414.81 748.753 407.775 748.753 399.098C748.753 390.42 741.718 383.385 733.041 383.385Z" fill="url(#paint18_linear_18_1161)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M733.04 385.48H641.384C633.863 385.48 627.767 388.528 627.767 392.289C627.767 396.049 633.863 399.098 641.384 399.098H733.04C740.561 399.098 746.658 396.049 746.658 392.289C746.658 388.528 740.561 385.48 733.04 385.48Z" fill="white" fill-opacity="0.35"/>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="640.337" y="403.312">Verify with OTP</tspan></text>
+<path d="M626.405 423.19V437.855M630.595 432.618L626.405 437.855L622.215 432.618" stroke-width="1.57125" stroke-linecap="round" stroke-linejoin="round" stroke="#A3A3A7"/>
+<path d="M711.253 446.235H541.663C532.985 446.235 525.95 453.27 525.95 461.947C525.95 470.625 532.985 477.66 541.663 477.66H711.253C719.931 477.66 726.965 470.625 726.965 461.947C726.965 453.27 719.931 446.235 711.253 446.235Z" fill="url(#paint19_linear_18_1161)" stroke-width="1.257" stroke="white" stroke-opacity="0.85"/>
+<path d="M711.253 448.33H541.662C534.142 448.33 528.045 451.378 528.045 455.139C528.045 458.899 534.142 461.947 541.662 461.947H711.253C718.773 461.947 724.87 458.899 724.87 455.139C724.87 451.378 718.773 448.33 711.253 448.33Z" fill="white" fill-opacity="0.35"/>
+<path d="M546.9 469.28C550.95 469.28 554.232 465.997 554.232 461.947C554.232 457.898 550.95 454.615 546.9 454.615C542.85 454.615 539.567 457.898 539.567 461.947C539.567 465.997 542.85 469.28 546.9 469.28Z" fill="#FF5C5C"/>
+<text fill="white" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.475" font-weight="bold" letter-spacing="0em"><tspan x="545.107" y="465.972">!</tspan></text>
+<text fill="#0E1330" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.57" letter-spacing="0em"><tspan x="559.47" y="466.162">Continue to feature setup</tspan></text>
+<text fill="#FF5C5C" style="white-space: pre" xml:space="preserve" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5225" letter-spacing="0em"><tspan x="542.736" y="498.277">no reason shown, no next step</tspan></text>
+</g>
+<defs>
+<linearGradient id="paint0_linear_18_1161" x1="0.523438" y1="0.523743" x2="0.523438" y2="310.06" gradientUnits="userSpaceOnUse">
+<stop stop-color="#151518"/>
+<stop offset="1" stop-color="#0E0E10"/>
+</linearGradient>
+<radialGradient id="paint1_radial_18_1161" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(206.357) scale(288.9 217.042)">
+<stop stop-color="#1B70FF" stop-opacity="0.16"/>
+<stop offset="1" stop-color="#1B70FF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint2_linear_18_1161" x1="425.285" y1="0.523743" x2="425.285" y2="310.06" gradientUnits="userSpaceOnUse">
+<stop stop-color="#151518"/>
+<stop offset="1" stop-color="#0E0E10"/>
+</linearGradient>
+<radialGradient id="paint3_radial_18_1161" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(631.643) scale(288.9 217.042)">
+<stop stop-color="#1B70FF" stop-opacity="0.16"/>
+<stop offset="1" stop-color="#1B70FF" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint4_radial_18_1161" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(206.358 200.073) scale(202.167 89.0375)">
+<stop stop-color="#1B70FF" stop-opacity="0.4"/>
+<stop offset="1" stop-color="#1B70FF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint5_linear_18_1161" x1="25.1396" y1="142.46" x2="25.1396" y2="173.885" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint6_linear_18_1161" x1="25.1396" y1="184.36" x2="25.1396" y2="215.785" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint7_linear_18_1161" x1="206.776" y1="184.36" x2="206.776" y2="215.785" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint8_linear_18_1161" x1="284.396" y1="184.36" x2="284.396" y2="215.785" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint9_linear_18_1161" x1="25.1396" y1="226.26" x2="25.1396" y2="257.685" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<radialGradient id="paint10_radial_18_1161" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(631.642 180.17) scale(202.167 90.085)">
+<stop stop-color="#1B70FF" stop-opacity="0.4"/>
+<stop offset="1" stop-color="#1B70FF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint11_linear_18_1161" x1="450.425" y1="122.557" x2="450.425" y2="153.982" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint12_linear_18_1161" x1="450.425" y1="164.458" x2="450.425" y2="195.883" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint13_linear_18_1161" x1="450.425" y1="206.357" x2="450.425" y2="237.782" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint14_linear_18_1161" x1="0.523438" y1="322.63" x2="0.523438" y2="523.75" gradientUnits="userSpaceOnUse">
+<stop stop-color="#151518"/>
+<stop offset="1" stop-color="#0E0E10"/>
+</linearGradient>
+<radialGradient id="paint15_radial_18_1161" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(419 322.63) scale(586.6 140.784)">
+<stop stop-color="#1B70FF" stop-opacity="0.16"/>
+<stop offset="1" stop-color="#1B70FF" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint16_radial_18_1161" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(626.405 430.522) scale(196.93 78.5625)">
+<stop stop-color="#1B70FF" stop-opacity="0.4"/>
+<stop offset="1" stop-color="#1B70FF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint17_linear_18_1161" x1="504.057" y1="383.385" x2="504.057" y2="414.81" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint18_linear_18_1161" x1="625.672" y1="383.385" x2="625.672" y2="414.81" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F4F7FF"/>
+<stop offset="1" stop-color="#B9CBFF"/>
+</linearGradient>
+<linearGradient id="paint19_linear_18_1161" x1="525.95" y1="446.235" x2="525.95" y2="477.66" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFF1F1"/>
+<stop offset="1" stop-color="#FFB9B9"/>
+</linearGradient>
+<clipPath id="clip0_18_1161">
+<rect width="838" height="523.75" fill="white"/>
+</clipPath>
+</defs>
+</svg>
