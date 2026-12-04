@@ -119,6 +119,8 @@ Ranked by reach × severity × business impact. **Fixing in Task 2: Issue 1**, t
 
 <img src="docs/measure-pendo.svg" width="100%" alt="Pendo funnel report, Unique Visitors, New trial workspaces, last 30 days. Five steps: Signup - Welcome (Page), Settings - Channels (Page), Channel card - WhatsApp (Feature), Connect WhatsApp - Continue (Feature), channel_connected (Track Event). Step 4 is where the fix acts. Grouped by connectFlow, completion goes from 30.0% (current) to 34.5% (v2), and step 4 conversion from 66% to 73%. Illustrative numbers.">
 
+<sub>Pendo funnel report, laid out like the Funnels report in the Pendo Help Center. Illustrative numbers, not respond.io data; tag names are my proposal.</sub>
+
 **Primary:** funnel completion from the *Signup - Welcome* page to the `channel_connected` Track Event, for the *New trial workspaces* segment, grouped by the visitor metadata `connectFlow` (current / v2). **Step to watch:** step 4, *Channel card - WhatsApp* → *Connect WhatsApp - Continue*, where the fix acts. **Guardrails:** `channel_disconnected` and `first_reply_sent` within 7 days (Data Explorer), setup tickets, trial → paid. **Target:** +15% relative on completion (a sizing assumption). **Baseline** from Pendo before launch.
 
 **How the A/B works:** Pendo reports on groups but doesn't split traffic. A feature flag gives each new workspace current or v2 (50/50, sample size fixed first), and the app passes it to Pendo as `connectFlow`. Ship v2 if completion and step 4 conversion go up and 7-day disconnects don't rise.
@@ -151,7 +153,7 @@ Ranked by reach × severity × business impact. **Fixing in Task 2: Issue 1**, t
 
 </details>
 
-**Limits.** One evaluator; reviews show where people struggle, not how often; docs can differ from the live UI. Pendo funnels count visitors, not workspaces, so a workspace-level rate needs grouping by account. Tag names and numbers in the image are my illustration.
+**Limits.** One evaluator; reviews show where people struggle, not how often; docs can differ from the live UI. Pendo funnels count visitors, not workspaces, so a workspace-level rate needs grouping by account.
 
 ## Task 2 · Build the improvement
 
