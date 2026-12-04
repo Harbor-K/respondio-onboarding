@@ -1,5 +1,7 @@
 # Tokens
 
-Colour, type and spacing values shared by every component and screen.
+Colour, type, spacing and radius values shared by every component and screen.
 
-_To be added (Task 2)._
+- `tokens.css` defines them as CSS variables prefixed `--rio-` (for example `--rio-color-primary`, `--rio-space-4`).
+- Components use only these variables, never fixed values.
+- See them rendered in Storybook under **Foundations** (Color, Typography, Spacing).

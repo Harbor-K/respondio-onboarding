@@ -1,4 +1,4 @@
-import './issue1.css';
+import './components.css';
 
 /**
  * Small label on a channel card, such as "Recommended" or "Popular".
@@ -8,5 +8,5 @@ import './issue1.css';
  * @param {React.ReactNode} props.children Badge text.
  */
 export const Badge = ({ tone = 'neutral', children }) => (
-  <span className={`i1-root i1-badge i1-badge--${tone}`}>{children}</span>
+  <span className={`rio-root rio-badge rio-badge--${tone}`}>{children}</span>
 );

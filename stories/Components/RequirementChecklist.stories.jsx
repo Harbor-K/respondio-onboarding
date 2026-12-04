@@ -1,8 +1,8 @@
 import { expect, fn } from 'storybook/test';
-import preview from '../../../.storybook/preview';
+import preview from '../../.storybook/preview';
 import { onDark } from '../decorators';
-import { WHATSAPP_REQUIREMENTS } from '../data';
-import { RequirementChecklist } from './RequirementChecklist';
+import { WHATSAPP_REQUIREMENTS } from '../../components/sample-data';
+import { RequirementChecklist } from '../../components/RequirementChecklist';
 
 const meta = preview.meta({
   component: RequirementChecklist,

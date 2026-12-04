@@ -1,5 +1,5 @@
 import { expect, fn } from 'storybook/test';
-import preview from '../../../.storybook/preview';
+import preview from '../../.storybook/preview';
 import { Before } from './Before';
 
 const meta = preview.meta({

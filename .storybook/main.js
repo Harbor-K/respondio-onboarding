@@ -13,17 +13,31 @@ export default defineMain({
     "@storybook/addon-docs"
   ],
   "framework": "@storybook/react-vite",
-  // Sidebar order: the "Issue 1 Test" group sits below the Example stories.
+  // Sidebar order: docs first (like the LiveChat design system), then
+  // Storybook's own starter pages at the bottom.
   storySorts: [
     {
       order: [
+        'Documentation',
+        ['Welcome', 'Issue 1 fix'],
+        'Foundations',
+        ['Color', 'Typography', 'Spacing'],
+        'Components',
+        ['Button', 'Badge', 'ChannelCard', 'RequirementChecklist', 'SetupAlert'],
+        'Screens',
+        ['Before', 'After'],
         'Configure your project',
         'Example',
-        'Issue 1 Test',
-        ['Overview', 'Components', ['Button', 'Badge', 'ChannelCard', 'RequirementChecklist', 'SetupAlert'], 'Screens', ['Before', 'After']],
       ],
     },
   ],
+  // Open on Documentation / Welcome when no page is chosen in the URL.
+  managerHead: (head) => `${head}
+    <script>
+      if (!new URLSearchParams(location.search).has('path')) {
+        history.replaceState(null, '', location.pathname + '?path=/docs/documentation-welcome--docs');
+      }
+    </script>`,
   // Custom favicon (pink "H") for the Storybook site. Storybook only accepts
   // .svg or .ico favicons, so favicon-h.svg wraps the original favicon-h.png.
   staticDirs: ['./static'],

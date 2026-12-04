@@ -1,6 +1,6 @@
-import preview from '../../../.storybook/preview';
+import preview from '../../.storybook/preview';
 import { onDark } from '../decorators';
-import { Badge } from './Badge';
+import { Badge } from '../../components/Badge';
 
 const meta = preview.meta({
   component: Badge,

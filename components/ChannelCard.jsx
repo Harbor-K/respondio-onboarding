@@ -1,4 +1,4 @@
-import './issue1.css';
+import './components.css';
 import { Badge } from './Badge';
 import { Button } from './Button';
 
@@ -29,23 +29,23 @@ export const ChannelCard = ({
 }) => (
   <article
     className={[
-      'i1-root i1-channel',
-      recommended && 'i1-channel--recommended',
-      status === 'disabled' && 'i1-channel--disabled',
+      'rio-root rio-channel',
+      recommended && 'rio-channel--recommended',
+      status === 'disabled' && 'rio-channel--disabled',
     ].filter(Boolean).join(' ')}
     aria-label={name}
   >
-    <div className="i1-channel__head">
-      <span className="i1-channel__icon" aria-hidden="true">{initial ?? name.slice(0, 1)}</span>
-      <div className="i1-channel__titles">
-        <h3 className="i1-channel__name">{name}</h3>
-        <p className="i1-channel__desc">{description}</p>
+    <div className="rio-channel__head">
+      <span className="rio-channel__icon" aria-hidden="true">{initial ?? name.slice(0, 1)}</span>
+      <div className="rio-channel__titles">
+        <h3 className="rio-channel__name">{name}</h3>
+        <p className="rio-channel__desc">{description}</p>
       </div>
     </div>
-    <div className="i1-channel__foot">
+    <div className="rio-channel__foot">
       {badge ? <Badge tone={badgeTone}>{badge}</Badge> : <span />}
       {status === 'connected' ? (
-        <span className="i1-channel__status">Connected</span>
+        <span className="rio-channel__status">Connected</span>
       ) : (
         <Button
           size="sm"

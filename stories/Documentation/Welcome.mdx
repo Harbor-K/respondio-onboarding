@@ -1,0 +1,72 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Documentation/Welcome" />
+
+# respond.io Onboarding Revamp
+
+## Introduction
+
+This Storybook holds the design tokens and components for one fix in respond.io's onboarding: **connecting a first WhatsApp channel**. It is part of a Product Designer assessment. The full write-up is in the [README on GitHub](https://github.com/Harbor-K/respondio-onboarding#readme).
+
+A 7-day trial only pays off if a new user connects a channel and has a first customer conversation before it ends. The aim of this library is to:
+
+- show the fix for the step where new users get stuck (Issue 1, from Task 1),
+- keep every colour, type size and spacing value in one place (`tokens/`),
+- give other teams and AI tools a small set of components they can build with.
+
+## The problem in one line
+
+New users struggle to connect WhatsApp: there are two WhatsApp cards named after Meta products, the WhatsApp Business app path is a small link, and nothing checks you're ready before Meta's pop-up. If the Meta step fails, nothing says why.
+
+Read **Documentation / Issue 1 fix** for the before and after.
+
+## How this Storybook is organised
+
+<table>
+  <thead>
+    <tr><th align="left">Section</th><th align="left">What's in it</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><b>Documentation</b></td><td>This page, and the Issue 1 fix: the problem, what changed and the trade-offs.</td></tr>
+    <tr><td><b>Foundations</b></td><td>Design tokens: colour, typography, spacing and radius. Every component uses these, never fixed values.</td></tr>
+    <tr><td><b>Components</b></td><td>Five components, each with its states as stories: Button, Badge, ChannelCard, RequirementChecklist, SetupAlert.</td></tr>
+    <tr><td><b>Screens</b></td><td>The components put together: the current flow (Before) and the proposed flow (After).</td></tr>
+    <tr><td><b>Configure your project</b>, <b>Example</b></td><td>Storybook's own starter pages, kept for reference.</td></tr>
+  </tbody>
+</table>
+
+## Using the components
+
+Components live in `components/` and tokens in `tokens/tokens.css`. Import a component and it brings its styles and the tokens with it:
+
+```jsx
+import { ChannelCard } from '../components/ChannelCard';
+
+<ChannelCard
+  name="WhatsApp Business Platform (API)"
+  description="Most teams start here."
+  badge="Start here"
+  badgeTone="recommended"
+  recommended
+/>
+```
+
+The components are designed for a dark surface, like respond.io's app. In Storybook each one sits on that surface.
+
+Run it locally:
+
+```sh
+npm install
+npm run storybook    # http://localhost:6006
+```
+
+## Principles
+
+- **One clear next step.** Each screen has one primary action.
+- **Check before, explain after.** Tell users what they need before Meta's pop-up, and say in plain words what happened after it.
+- **Tokens only.** Colours, type, spacing and radii come from `tokens/tokens.css`.
+- **Accessible by default.** Real buttons and checkboxes, visible focus, and results announced with `role="alert"` or `role="status"`.
+
+## Status
+
+Work in progress for the assessment. Copy and the channel list are illustrative, not respond.io's.

@@ -1,4 +1,4 @@
-// Sample content for the Issue 1 Test stories. Copy is illustrative, not respond.io's.
+// Sample content for the stories and screens. Copy is illustrative, not respond.io's.
 
 export const WHATSAPP_REQUIREMENTS = [
   {

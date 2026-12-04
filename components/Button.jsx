@@ -1,7 +1,7 @@
-import './issue1.css';
+import './components.css';
 
 /**
- * Action button for the Issue 1 Test flow. Uses tokens only.
+ * Action button. Uses tokens only.
  *
  * @param {object} props
  * @param {'primary' | 'secondary' | 'ghost'} [props.variant='primary'] Visual weight: primary for the one main action on a screen.
@@ -14,13 +14,13 @@ import './issue1.css';
 export const Button = ({ variant = 'primary', size = 'md', loading = false, disabled = false, children, onClick, ...rest }) => (
   <button
     type="button"
-    className={`i1-root i1-button i1-button--${variant} i1-button--${size}`}
+    className={`rio-root rio-button rio-button--${variant} rio-button--${size}`}
     disabled={disabled || loading}
     aria-busy={loading || undefined}
     onClick={onClick}
     {...rest}
   >
-    {loading && <span className="i1-button__spinner" aria-hidden="true" />}
+    {loading && <span className="rio-button__spinner" aria-hidden="true" />}
     {children}
   </button>
 );

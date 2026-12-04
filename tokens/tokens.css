@@ -1,0 +1,62 @@
+/*
+ * Design tokens
+ * Colour, type, spacing and radius values used by every component in components/.
+ * Dark UI to match respond.io's app; brand blue and Inter measured from respond.io (2026-12-04).
+ * Components use only these variables, never fixed values.
+ */
+:root {
+  /* colour · surfaces */
+  --rio-color-bg: #161618;
+  --rio-color-surface: #1f1f22;
+  --rio-color-surface-raised: #27272b;
+  --rio-color-border: #34343a;
+  --rio-color-border-strong: #4a4a52;
+
+  /* colour · text */
+  --rio-color-text: #f4f4f5;
+  --rio-color-text-muted: #a3a3a7;
+  --rio-color-text-subtle: #8a8a90;
+  --rio-color-text-on-primary: #ffffff;
+
+  /* colour · brand and status */
+  --rio-color-primary: #1b70ff;
+  --rio-color-primary-hover: #3d85ff;
+  --rio-color-primary-soft: rgba(27, 112, 255, 0.14);
+  --rio-color-success: #22c55e;
+  --rio-color-success-soft: rgba(34, 197, 94, 0.12);
+  --rio-color-warning: #f5b83d;
+  --rio-color-warning-soft: rgba(245, 184, 61, 0.14);
+  --rio-color-danger: #ff5c5c;
+  --rio-color-danger-soft: rgba(255, 92, 92, 0.12);
+  --rio-color-focus: #8db6ff;
+
+  /* type */
+  --rio-font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --rio-font-size-xs: 12px;
+  --rio-font-size-sm: 13px;
+  --rio-font-size-md: 14px;
+  --rio-font-size-lg: 16px;
+  --rio-font-size-xl: 20px;
+  --rio-font-size-2xl: 24px;
+  --rio-font-weight-regular: 400;
+  --rio-font-weight-medium: 500;
+  --rio-font-weight-semibold: 600;
+  --rio-line-height-tight: 1.3;
+  --rio-line-height-normal: 1.5;
+
+  /* spacing (4px scale) */
+  --rio-space-1: 4px;
+  --rio-space-2: 8px;
+  --rio-space-3: 12px;
+  --rio-space-4: 16px;
+  --rio-space-5: 20px;
+  --rio-space-6: 24px;
+  --rio-space-8: 32px;
+  --rio-space-10: 40px;
+
+  /* radius */
+  --rio-radius-sm: 6px;
+  --rio-radius-md: 8px;
+  --rio-radius-lg: 12px;
+  --rio-radius-pill: 999px;
+}

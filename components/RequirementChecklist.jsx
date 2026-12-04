@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import './issue1.css';
+import './components.css';
 import { Button } from './Button';
 
 /**
@@ -32,26 +32,26 @@ export const RequirementChecklist = ({
   const ready = items.every((it) => checked.has(it.id));
 
   return (
-    <section className="i1-root i1-checklist" aria-labelledby="i1-checklist-title">
-      <div className="i1-checklist__head">
-        <h3 id="i1-checklist-title" className="i1-checklist__title">{title}</h3>
-        {intro && <p className="i1-checklist__intro">{intro}</p>}
+    <section className="rio-root rio-checklist" aria-labelledby="rio-checklist-title">
+      <div className="rio-checklist__head">
+        <h3 id="rio-checklist-title" className="rio-checklist__title">{title}</h3>
+        {intro && <p className="rio-checklist__intro">{intro}</p>}
       </div>
-      <ul className="i1-checklist__list">
+      <ul className="rio-checklist__list">
         {items.map((it) => (
           <li key={it.id}>
-            <label className={`i1-checklist__item${checked.has(it.id) ? ' i1-checklist__item--done' : ''}`}>
+            <label className={`rio-checklist__item${checked.has(it.id) ? ' rio-checklist__item--done' : ''}`}>
               <input type="checkbox" checked={checked.has(it.id)} onChange={() => toggle(it.id)} />
-              <span className="i1-checklist__label">
+              <span className="rio-checklist__label">
                 {it.label}
-                {it.help && <span className="i1-checklist__help">{it.help}</span>}
+                {it.help && <span className="rio-checklist__help">{it.help}</span>}
               </span>
             </label>
           </li>
         ))}
       </ul>
-      <div className="i1-checklist__foot">
-        <span className="i1-checklist__count" aria-live="polite">{checked.size} of {items.length} checked</span>
+      <div className="rio-checklist__foot">
+        <span className="rio-checklist__count" aria-live="polite">{checked.size} of {items.length} checked</span>
         <Button disabled={!ready} onClick={onStart}>{startLabel}</Button>
       </div>
     </section>

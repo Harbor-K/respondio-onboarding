@@ -1,0 +1,50 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import { ColorTable } from './TokenPreview';
+
+<Meta title="Foundations/Color" />
+
+# Color
+
+Colour tokens for a dark UI, matching respond.io's app. The brand blue was measured from respond.io (4 Dec 2026). Values are read live from `tokens/tokens.css`.
+
+Use the token, never the hex value. To change a colour, change it once in `tokens/tokens.css`.
+
+## Surfaces and borders
+
+<ColorTable tokens={[
+  { name: '--rio-color-bg', use: 'Page background' },
+  { name: '--rio-color-surface', use: 'Cards and panels' },
+  { name: '--rio-color-surface-raised', use: 'Channel icon tiles, neutral badge, secondary button hover' },
+  { name: '--rio-color-border', use: 'Default card and divider border' },
+  { name: '--rio-color-border-strong', use: 'Secondary button outline, dashed result box' },
+]} />
+
+## Text
+
+<ColorTable tokens={[
+  { name: '--rio-color-text', use: 'Headings and body text' },
+  { name: '--rio-color-text-muted', use: 'Descriptions and helper text' },
+  { name: '--rio-color-text-subtle', use: 'Least important text, such as the step label' },
+  { name: '--rio-color-text-on-primary', use: 'Text on the brand blue' },
+]} />
+
+## Brand and status
+
+Each status colour has a `-soft` version for backgrounds behind it.
+
+<ColorTable tokens={[
+  { name: '--rio-color-primary', use: 'The one main action on a screen; the recommended card' },
+  { name: '--rio-color-primary-hover', use: 'Primary button on hover' },
+  { name: '--rio-color-primary-soft', use: 'Recommended badge and card background' },
+  { name: '--rio-color-success', use: 'Connected, checked, success result, Popular badge' },
+  { name: '--rio-color-success-soft', use: 'Success background' },
+  { name: '--rio-color-warning', use: 'Warnings (not used by a component yet)' },
+  { name: '--rio-color-warning-soft', use: 'Warning background (not used yet)' },
+  { name: '--rio-color-danger', use: 'Errors, a failed Meta step' },
+  { name: '--rio-color-danger-soft', use: 'Error background' },
+  { name: '--rio-color-focus', use: 'Keyboard focus ring' },
+]} />
+
+## Accessibility
+
+White text on `--rio-color-primary` (#1B70FF) is 4.36:1, a little under the WCAG AA 4.5:1 for normal text. It is kept to match the brand; see **Documentation / Issue 1 fix**.

@@ -1,10 +1,10 @@
 import { useState } from 'react';
-import '../Components/issue1.css';
-import { Button } from '../Components/Button';
-import { ChannelCard } from '../Components/ChannelCard';
-import { RequirementChecklist } from '../Components/RequirementChecklist';
-import { SetupAlert } from '../Components/SetupAlert';
-import { OTHER_CHANNELS, RECOMMENDED_CHANNEL, WHATSAPP_REQUIREMENTS } from '../data';
+import '../../components/components.css';
+import { Button } from '../../components/Button';
+import { ChannelCard } from '../../components/ChannelCard';
+import { RequirementChecklist } from '../../components/RequirementChecklist';
+import { SetupAlert } from '../../components/SetupAlert';
+import { OTHER_CHANNELS, RECOMMENDED_CHANNEL, WHATSAPP_REQUIREMENTS } from '../../components/sample-data';
 
 const STEPS = {
   choose: { n: 1, label: 'Choose a channel' },
@@ -28,33 +28,33 @@ export const After = ({ initialStep = 'choose', metaOutcome = 'connected', onCho
   const meta = STEPS[step];
 
   return (
-    <div className="i1-root i1-screen">
-      <div className="i1-screen__inner">
+    <div className="rio-root rio-screen">
+      <div className="rio-screen__inner">
         <header>
-          <p className="i1-screen__eyebrow">After · Step {meta.n} of 3 · {meta.label}</p>
+          <p className="rio-screen__eyebrow">After · Step {meta.n} of 3 · {meta.label}</p>
           {step === 'choose' && (
             <>
-              <h2 className="i1-screen__title">Connect your first channel</h2>
-              <p className="i1-screen__lead">Start with one channel. You can add the others later from Settings.</p>
+              <h2 className="rio-screen__title">Connect your first channel</h2>
+              <p className="rio-screen__lead">Start with one channel. You can add the others later from Settings.</p>
             </>
           )}
           {step === 'check' && (
             <>
-              <h2 className="i1-screen__title">Connect WhatsApp</h2>
-              <p className="i1-screen__lead">Next you’ll sign in to Meta in a pop-up. Check these first so it doesn’t fail halfway.</p>
+              <h2 className="rio-screen__title">Connect WhatsApp</h2>
+              <p className="rio-screen__lead">Next you’ll sign in to Meta in a pop-up. Check these first so it doesn’t fail halfway.</p>
             </>
           )}
           {(step === 'failed' || step === 'connected') && (
-            <h2 className="i1-screen__title">Connect WhatsApp</h2>
+            <h2 className="rio-screen__title">Connect WhatsApp</h2>
           )}
         </header>
 
         {step === 'choose' && (
           <>
             <ChannelCard {...RECOMMENDED_CHANNEL} recommended actionLabel="Connect WhatsApp" onConnect={() => setStep('check')} />
-            <section aria-label="Other channels" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--i1-space-3)' }}>
-              <h3 className="i1-section-title">Or choose another channel</h3>
-              <div className="i1-other">
+            <section aria-label="Other channels" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--rio-space-3)' }}>
+              <h3 className="rio-section-title">Or choose another channel</h3>
+              <div className="rio-other">
                 {OTHER_CHANNELS.map((name) => (
                   <Button key={name} size="sm" variant="secondary" onClick={() => onChooseOther?.(name)}>{name}</Button>
                 ))}

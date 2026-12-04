@@ -1,7 +1,7 @@
 import { expect, fn } from 'storybook/test';
-import preview from '../../../.storybook/preview';
+import preview from '../../.storybook/preview';
 import { onDark } from '../decorators';
-import { SetupAlert } from './SetupAlert';
+import { SetupAlert } from '../../components/SetupAlert';
 
 const meta = preview.meta({
   component: SetupAlert,

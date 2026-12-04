@@ -1,7 +1,7 @@
 import { expect, fn } from 'storybook/test';
-import preview from '../../../.storybook/preview';
+import preview from '../../.storybook/preview';
 import { onDark } from '../decorators';
-import { Button } from './Button';
+import { Button } from '../../components/Button';
 
 const meta = preview.meta({
   component: Button,

@@ -1,4 +1,4 @@
-import './issue1.css';
+import './components.css';
 import { Button } from './Button';
 
 const ICON = { error: '!', success: '✓', info: 'i' };
@@ -17,18 +17,18 @@ const ICON = { error: '!', success: '✓', info: 'i' };
  * @param {() => void} [props.onSecondary] Secondary action handler.
  */
 export const SetupAlert = ({ tone = 'info', title, reason, steps, actionLabel, onAction, secondaryLabel, onSecondary }) => (
-  <div className={`i1-root i1-alert i1-alert--${tone}`} role={tone === 'error' ? 'alert' : 'status'}>
-    <span className="i1-alert__icon" aria-hidden="true">{ICON[tone]}</span>
-    <div className="i1-alert__body">
-      <h3 className="i1-alert__title">{title}</h3>
-      {reason && <p className="i1-alert__reason">{reason}</p>}
+  <div className={`rio-root rio-alert rio-alert--${tone}`} role={tone === 'error' ? 'alert' : 'status'}>
+    <span className="rio-alert__icon" aria-hidden="true">{ICON[tone]}</span>
+    <div className="rio-alert__body">
+      <h3 className="rio-alert__title">{title}</h3>
+      {reason && <p className="rio-alert__reason">{reason}</p>}
       {steps?.length > 0 && (
-        <ol className="i1-alert__steps">
+        <ol className="rio-alert__steps">
           {steps.map((s) => <li key={s}>{s}</li>)}
         </ol>
       )}
       {(actionLabel || secondaryLabel) && (
-        <div className="i1-alert__actions">
+        <div className="rio-alert__actions">
           {actionLabel && <Button size="sm" onClick={onAction}>{actionLabel}</Button>}
           {secondaryLabel && <Button size="sm" variant="ghost" onClick={onSecondary}>{secondaryLabel}</Button>}
         </div>

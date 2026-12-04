@@ -1,0 +1,30 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import { SpaceTable, RadiusTable } from './TokenPreview';
+
+<Meta title="Foundations/Spacing" />
+
+# Spacing and radius
+
+## Spacing
+
+A 4px scale. Pick the nearest step instead of a custom value.
+
+<SpaceTable tokens={[
+  { name: '--rio-space-1', use: 'Badge content; title to description' },
+  { name: '--rio-space-2', use: 'Button content gap; badge padding; gap between checklist items' },
+  { name: '--rio-space-3', use: 'Small button padding; gap inside cards and alerts' },
+  { name: '--rio-space-4', use: 'Medium button padding; gap between channel cards' },
+  { name: '--rio-space-5', use: 'Channel card and alert padding' },
+  { name: '--rio-space-6', use: 'Checklist padding; gap between screen sections' },
+  { name: '--rio-space-8', use: 'Screen padding (desktop)' },
+  { name: '--rio-space-10', use: 'Reserved for larger layouts (not used yet)' },
+]} />
+
+## Radius
+
+<RadiusTable tokens={[
+  { name: '--rio-radius-sm', use: 'Reserved for small controls (not used yet)' },
+  { name: '--rio-radius-md', use: 'Buttons, channel icon tiles, checklist rows' },
+  { name: '--rio-radius-lg', use: 'Channel cards, checklist, alerts' },
+  { name: '--rio-radius-pill', use: 'Badges' },
+]} />
