@@ -12,7 +12,7 @@ Product Designer assessment for respond.io.
 
 <table>
 <tr><th align="left" width="2000">Deliverable</th><th align="left">Link</th></tr>
-<tr><td>🗂️ <b>GitHub repo</b> · code, components and this write-up</td><td nowrap><a href="https://github.com/Harbor-K/respondio-onboarding">github.com/Harbor-K/respondio-onboarding</a></td></tr>
+<tr><td>🗂️ <b>GitHub repo</b> · code, components and this write-up</td><td><a href="https://github.com/Harbor-K/respondio-onboarding">Copy&nbsp;repo&nbsp;link</a></td></tr>
 <tr><td>🧩 <b>Prototype</b> · the improved onboarding step (Task 2)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Open&nbsp;prototype</a></td></tr>
 <tr><td><img src=".storybook/static/favicon-h.png" width="20" height="20" align="absmiddle" alt="H"> <b>Storybook</b> · tokens and components with every state</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Open&nbsp;Storybook</a></td></tr>
 <tr><td>🤖 <b>AI-built screen</b> · made from my component guide (Task 3)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/second-screen/">Open&nbsp;screen</a></td></tr>
@@ -23,11 +23,16 @@ Product Designer assessment for respond.io.
 
 ## Task 1 · Usability issues
 
-<img src="docs/persona.svg" width="100%" alt="Persona: a non-technical owner or marketing/sales lead at a small B2C business who signs up for the self-serve 7-day trial and already talks to customers on the WhatsApp Business app. Pain points: too many choices (10+ channels and two kinds of WhatsApp), setup fails in the Meta step without a clear reason, no clear path from the checklist to a first reply, and an empty Inbox with no next step.">
+<img src="docs/persona.svg" width="100%" alt="Persona: a non-technical owner or marketing/sales lead at a small B2C business who signs up for the self-serve 7-day trial and already talks to customers on the WhatsApp Business app. What confuses her: too many choices (10+ channels and two kinds of WhatsApp), setup fails in the Meta step without a clear reason, and no clear path from the checklist to a first reply.">
 
 **Evidence tags:** `[Observed]` my walkthrough · `[Docs]` official docs · `[Review]` user reviews · `[Assumption]` my interpretation
 
 ### Issue 1 · Channel connection: users can't tell which WhatsApp to pick, and when the Meta step fails they don't know why
+
+<img src="docs/issue-1.svg" width="100%" alt="Issue 1 as a diagram. Path: Checklist, Connect Channel, Channel catalog, Connect screen, Meta pop-up. Channel catalog: 10+ cards, two WhatsApps, no start-here pick (observed); fix: recommend one WhatsApp to start. Connect screen: doesn't check what you need first, rules only in docs (observed, docs); fix: check requirements before starting. Meta pop-up: fails with no reason, the fix is in Meta Business Suite (docs); fix: show the reason and a next step. Who is affected and why it matters are listed below the path.">
+
+<details>
+<summary>Issue 1 in full (table)</summary>
 
 <table>
 <tr><th align="left" valign="top">Where</th><td width="2000">Onboarding checklist → Connect Channel → Channel catalog (Workspace settings › Channels) → connect screen → Meta login pop-up</td></tr>
@@ -37,6 +42,8 @@ Product Designer assessment for respond.io.
 <tr><th align="left" valign="top">What respond.io can fix</th><td>The Meta step itself is the same for every WhatsApp provider (Twilio and Wati document the same "number already registered" problem). What respond.io controls: guidance on which channel to choose, a check of requirements before starting, and a clear reason plus next step when it fails.</td></tr>
 <tr><th align="left" valign="top">Evidence</th><td>📷 <i>Screenshot to add: <code>docs/evidence/issue-1-channel-catalog.png</code>, <code>docs/evidence/issue-1-connect-screen.png</code></i><br>Reviews and docs: see below.</td></tr>
 </table>
+
+</details>
 
 <details>
 <summary>Sources for Issue 1</summary>
