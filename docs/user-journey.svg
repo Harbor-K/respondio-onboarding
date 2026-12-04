@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="472" viewBox="0 0 800 472" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<defs><radialGradient id="glow" cx="50%" cy="0%" r="60%" fx="50%" fy="0%"><stop offset="0%" stop-color="#1B70FF" stop-opacity="0.30"/><stop offset="60%" stop-color="#1B70FF" stop-opacity="0.04"/><stop offset="100%" stop-color="#1B70FF" stop-opacity="0"/></radialGradient><linearGradient id="curve" x1="0" x2="1"><stop offset="0%" stop-color="#1B70FF"/><stop offset="100%" stop-color="#8F7BFF"/></linearGradient><clipPath id="card"><rect width="800" height="472" rx="20"/></clipPath></defs>
+<g clip-path="url(#card)"><rect width="800" height="472" fill="#000000"/><rect width="800" height="472" fill="#65656A" fill-opacity="0.16"/><rect width="800" height="472" fill="url(#glow)"/></g>
+<rect x="0.5" y="0.5" width="799" height="471" rx="20" fill="none" stroke="#3D3D40"/>
+<text x="28" y="42" font-size="18" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3">User journey: sign-up to a first reply</text>
+<text x="28" y="62" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">Where new trial users get stuck, and what respond.io can do about it</text>
+<text x="186" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Sign up</text>
+<text x="318" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Checklist</text>
+<text x="450" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Connect channel</text>
+<text x="582" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Inbox</text>
+<rect x="662" y="90" width="104" height="28" rx="14" fill="#1B70FF"/>
+<text x="714" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">First reply</text>
+<line x1="28" y1="132" x2="772" y2="132" stroke="#3D3D40"/>
+<text x="28" y="160" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">DOING</text>
+<text x="186" y="160" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">Starts the trial,</text>
+<text x="186" y="176" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">7 days on the clock</text>
+<text x="318" y="160" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">Reads the 4-step</text>
+<text x="318" y="176" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">checklist</text>
+<text x="450" y="160" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">Picks a WhatsApp,</text>
+<text x="450" y="176" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">logs in to Meta</text>
+<text x="582" y="160" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">Opens the Inbox,</text>
+<text x="582" y="176" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">waits for a message</text>
+<text x="714" y="160" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">Sends a first reply</text>
+<text x="714" y="176" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">to a customer</text>
+<text x="28" y="206" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">THINKING</text>
+<text x="186" y="206" font-size="12" font-weight="400" fill="#A3A3A7" text-anchor="middle">“Let’s see what</text>
+<text x="186" y="222" font-size="12" font-weight="400" fill="#A3A3A7" text-anchor="middle">this can do.”</text>
+<text x="318" y="206" font-size="12" font-weight="400" fill="#A3A3A7" text-anchor="middle">“Lifecycle? AI?</text>
+<text x="318" y="222" font-size="12" font-weight="400" fill="#A3A3A7" text-anchor="middle">What comes first?”</text>
+<text x="450" y="206" font-size="12" font-weight="400" fill="#A3A3A7" text-anchor="middle">“API or Cloud API?</text>
+<text x="450" y="222" font-size="12" font-weight="400" fill="#A3A3A7" text-anchor="middle">Why did it fail?”</text>
+<text x="582" y="206" font-size="12" font-weight="400" fill="#A3A3A7" text-anchor="middle">“Nothing here.</text>
+<text x="582" y="222" font-size="12" font-weight="400" fill="#A3A3A7" text-anchor="middle">Now what?”</text>
+<text x="714" y="206" font-size="12" font-weight="400" fill="#A3A3A7" text-anchor="middle">“This is what</text>
+<text x="714" y="222" font-size="12" font-weight="400" fill="#A3A3A7" text-anchor="middle">I came for.”</text>
+<text x="28" y="270" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">FEELING</text>
+<path d="M186 250 C252.0 250 252.0 274 318 274 C384.0 274 384.0 290 450 290 C516.0 290 516.0 274 582 274" fill="none" stroke="url(#curve)" stroke-width="2" stroke-linecap="round"/>
+<path d="M582 274 C648.0 274 648.0 244 714 244" fill="none" stroke="#1B70FF" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<circle cx="186" cy="250" r="5" fill="#1B70FF" stroke="#101011" stroke-width="2"/>
+<text x="186" y="270" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Hopeful</text>
+<circle cx="318" cy="274" r="5" fill="#F5B83D" stroke="#101011" stroke-width="2"/>
+<text x="318" y="294" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Unsure</text>
+<circle cx="450" cy="290" r="5" fill="#FF5C5C" stroke="#101011" stroke-width="2"/>
+<text x="450" y="310" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Stuck</text>
+<circle cx="582" cy="274" r="5" fill="#F5B83D" stroke="#101011" stroke-width="2"/>
+<text x="582" y="294" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Lost</text>
+<circle cx="714" cy="244" r="5" fill="#1B70FF" stroke="#101011" stroke-width="2"/>
+<text x="714" y="264" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Goal</text>
+<text x="28" y="340" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">PAIN POINT</text>
+<text x="186" y="340" font-size="12" font-weight="400" fill="#76767C" text-anchor="middle">No major issue</text>
+<text x="318" y="340" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">② No path to a</text>
+<text x="318" y="356" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">first reply</text>
+<text x="450" y="340" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">① Which one?</text>
+<text x="450" y="356" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">Why did it fail?</text>
+<text x="582" y="340" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">③ Empty Inbox,</text>
+<text x="582" y="356" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">no next step</text>
+<text x="714" y="340" font-size="12" font-weight="400" fill="#76767C" text-anchor="middle">The goal for</text>
+<text x="714" y="356" font-size="12" font-weight="400" fill="#76767C" text-anchor="middle">every new user</text>
+<text x="28" y="392" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">OPPORTUNITY</text>
+<text x="186" y="392" font-size="12" font-weight="400" fill="#76767C" text-anchor="middle">Out of scope</text>
+<text x="318" y="392" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">Lead with the</text>
+<text x="318" y="408" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">first reply; move</text>
+<text x="318" y="424" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">the rest to later</text>
+<text x="450" y="392" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">Recommend one,</text>
+<text x="450" y="408" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">check requirements,</text>
+<text x="450" y="424" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">explain failures</text>
+<text x="582" y="392" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">Let users send</text>
+<text x="582" y="408" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">a test message</text>
+<text x="582" y="424" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">to themselves</text>
+<text x="714" y="392" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">Track first reply</text>
+<text x="714" y="408" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">in the first session</text>
+<text x="28" y="452" font-size="10.5" font-weight="400" fill="#76767C" text-anchor="start">Thinking, feeling and opportunities are my interpretation of my walkthrough and public reviews. ①②③ = Task 1 issues.</text>
+</svg>
