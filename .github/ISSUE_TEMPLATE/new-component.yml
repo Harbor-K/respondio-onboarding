@@ -1,0 +1,24 @@
+name: New component
+description: Propose a component the library doesn't have yet.
+title: "[New component] "
+labels: ["component", "new"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What should it do?
+      description: The job it does for the user, and the screens that need it.
+    validations:
+      required: true
+  - type: textarea
+    id: existing
+    attributes:
+      label: Which existing components did you try?
+      description: And why each one doesn't fit.
+    validations:
+      required: true
+  - type: textarea
+    id: states
+    attributes:
+      label: States it needs
+      description: For example default, hover, focus, disabled, loading, error.

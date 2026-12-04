@@ -1,3 +1,7 @@
+## Building screens
+
+Before you build or change a screen, read `docs/components.md` and follow its rules: only existing components from `components/index.js`, only `--rio-*` tokens, no new styles.
+
 <!-- BEGIN:storybook-skills -->
 <!-- Storybook updates this section on upgrade. Remove both markers to keep your own edits. -->
 
