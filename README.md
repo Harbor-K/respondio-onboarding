@@ -4,6 +4,8 @@ Product Designer assessment for respond.io.
 
 **The problem:** to get value from the 7-day trial, a new user has to reach a first useful result: a connected channel and a first reply to a customer. Without a channel the Inbox stays empty. My walkthrough, public reviews and the docs show several places where users get stuck on the way.
 
+> **Suggested revision (draft):** the business problem is activation inside the 7-day trial. A trial only shows its value if the new user connects a channel and sends a first reply to a customer before it ends. This write-up narrows that problem down with evidence and connects it to an improvement that can be measured.
+
 **My goal:** get more new users from sign-up to their first customer conversation, with reusable components that other teams and AI tools can build with.
 
 <img src="docs/user-journey.svg" width="100%" alt="User journey from sign-up to a first reply: what users do, think and feel at each stage, where they get stuck (checklist, channel connection, Inbox) and the opportunity at each one.">
@@ -21,7 +23,7 @@ Product Designer assessment for respond.io.
 
 ## Task 1 · Usability issues
 
-**Persona:** a non-technical owner or marketing/sales lead at a small B2C business who signs up for the self-serve 7-day trial and already talks to customers on the WhatsApp Business app.
+<img src="docs/persona.svg" width="100%" alt="Persona: a non-technical owner or marketing/sales lead at a small B2C business who signs up for the self-serve 7-day trial and already talks to customers on the WhatsApp Business app. Pain points: too many choices (10+ channels and two kinds of WhatsApp), setup fails in the Meta step without a clear reason, no clear path from the checklist to a first reply, and an empty Inbox with no next step.">
 
 **Evidence tags:** `[Observed]` my walkthrough · `[Docs]` official docs · `[Review]` user reviews · `[Assumption]` my interpretation
 
