@@ -3,12 +3,17 @@
 <rect width="800" height="472" fill="#000000"/><rect width="800" height="472" fill="#65656A" fill-opacity="0.16"/><rect width="800" height="472" fill="url(#glow)"/>
 <text x="28" y="42" font-size="18" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3">User journey: sign-up to a first reply</text>
 <text x="28" y="62" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">Where new trial users get stuck, and what respond.io can do about it</text>
-<text x="186" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Sign up</text>
-<text x="318" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Checklist</text>
-<text x="450" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Connect channel</text>
-<text x="582" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">Inbox</text>
-<rect x="662" y="90" width="104" height="28" rx="14" fill="#1B70FF"/>
-<text x="714" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">First reply</text>
+<g transform="translate(151.3 96) scale(0.6666666666666666)" fill="none"><path d="M11.46 13.73a2.81 2.81 0 1 0 0-5.62 2.81 2.81 0 0 0 0 5.62ZM16.65 20.2c0-2.33-2.32-4.23-5.19-4.23-2.87 0-5.19 1.89-5.19 4.23" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12.5c0 5.25-4.25 9.5-9.5 9.5S2 17.75 2 12.5 6.25 3 11.5 3c1.31 0 2.56.26 3.7.74-.13.4-.2.82-.2 1.26 0 .75.21 1.46.58 2.06.2.34.46.65.76.91C17.04 8.61 17.97 9 19 9c.44 0 .86-.07 1.25-.21.48 1.14.75 2.4.75 3.71Z" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 5c0 .32-.04.63-.12.93-.09.4-.25.79-.46 1.13-.48.81-1.25 1.44-2.17 1.73-.39.14-.81.21-1.25.21a3.92 3.92 0 0 1-2.66-1.03c-.3-.26-.56-.57-.76-.91A3.92 3.92 0 0 1 15 5c0-.44.07-.86.2-1.26A3.995 3.995 0 0 1 19 1c1.18 0 2.25.51 2.97 1.33C22.61 3.04 23 3.98 23 5ZM20.49 4.98h-2.98M19 3.52v2.99" stroke="#FFFFFF" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="173.3" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">Sign up</text>
+<g transform="translate(277.4 96) scale(0.6666666666666666)" fill="none"><path d="M22 4.67v12.07c0 .96-.78 1.86-1.74 1.98l-.33.04c-2.18.29-5.54 1.4-7.46 2.46-.26.15-.69.15-.96 0l-.04-.02c-1.92-1.05-5.27-2.15-7.44-2.44l-.29-.04C2.78 18.6 2 17.7 2 16.74V4.66c0-1.19.97-2.09 2.16-1.99 2.1.17 5.28 1.23 7.06 2.34l.25.15c.29.18.77.18 1.06 0l.17-.11c.63-.39 1.43-.78 2.3-1.13V8l2-1.33L19 8V2.78c.27-.05.53-.08.77-.1h.06c1.19-.1 2.17.79 2.17 1.99ZM12 5.49v15" stroke="#BC64DC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 2.78V8l-2-1.33L15 8V3.92c1.31-.52 2.77-.94 4-1.14Z" stroke="#BC64DC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="299.4" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">Checklist</text>
+<g transform="translate(385.8 96) scale(0.6666666666666666)" fill="none"><path d="M18.63 7.15c.04.61-.01 1.3-.13 2.07l-.73 4.69c-.62 3.91-2.43 5.23-6.34 4.62l-4.69-.74c-1.35-.21-2.39-.57-3.15-1.11-1.45-1.01-1.87-2.67-1.47-5.23l.74-4.69c.62-3.91 2.43-5.23 6.34-4.62l4.69.74c3.14.49 4.61 1.77 4.74 4.27Z" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M20.5 13.47 19 17.98c-1.25 3.76-3.25 4.76-7.01 3.51l-4.51-1.5c-2.27-.75-3.53-1.79-3.89-3.31.76.54 1.8.9 3.15 1.11l4.69.74c3.91.61 5.72-.71 6.34-4.62l.73-4.69c.12-.77.17-1.46.13-2.07 2.39 1.27 2.91 3.19 1.87 6.32ZM8.24 8.98a1.74 1.74 0 1 0 0-3.48 1.74 1.74 0 0 0 0 3.48Z" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="407.8" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">Connect channel</text>
+<g transform="translate(553.4 96) scale(0.6666666666666666)" fill="none"><path d="M12 2v7l2-2M12 9l-2-2M1.98 13h4.41c.38 0 .72.21.89.55l1.17 2.34A2 2 0 0 0 10.24 17h3.53a2 2 0 0 0 1.79-1.11l1.17-2.34a1 1 0 0 1 .89-.55h4.36" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 4.13c-3.54.52-5 2.6-5 6.87v4c0 5 2 7 7 7h6c5 0 7-2 7-7v-4c0-4.27-1.46-6.35-5-6.87" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="575.4" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">Inbox</text>
+<rect x="657.3" y="90" width="113.4" height="28" rx="14" fill="#1B70FF"/>
+<g transform="translate(671.3 96) scale(0.6666666666666666)" fill="none"><path d="m7.4 6.32 8.49-2.83c3.81-1.27 5.88.81 4.62 4.62l-2.83 8.49c-1.9 5.71-5.02 5.71-6.92 0l-.84-2.52-2.52-.84c-5.71-1.9-5.71-5.01 0-6.92ZM10.11 13.65l3.58-3.59" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="693.3" y="109" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="start">First reply</text>
 <line x1="28" y1="132" x2="772" y2="132" stroke="#3D3D40"/>
 <text x="28" y="160" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">DOING</text>
 <text x="186" y="160" font-size="12" font-weight="400" fill="#E4E4E7" text-anchor="middle">Starts the trial,</text>
@@ -35,23 +40,23 @@
 <text x="28" y="270" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">FEELING</text>
 <path d="M186 250 C252.0 250 252.0 274 318 274 C384.0 274 384.0 290 450 290 C516.0 290 516.0 274 582 274" fill="none" stroke="url(#curve)" stroke-width="2" stroke-linecap="round"/>
 <path d="M582 274 C648.0 274 648.0 244 714 244" fill="none" stroke="#1B70FF" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
-<circle cx="186" cy="250" r="5" fill="#1B70FF" stroke="#101011" stroke-width="2"/>
-<text x="186" y="270" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Hopeful</text>
-<circle cx="318" cy="274" r="5" fill="#F5B83D" stroke="#101011" stroke-width="2"/>
-<text x="318" y="294" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Unsure</text>
-<circle cx="450" cy="290" r="5" fill="#FF5C5C" stroke="#101011" stroke-width="2"/>
-<text x="450" y="310" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Stuck</text>
-<circle cx="582" cy="274" r="5" fill="#F5B83D" stroke="#101011" stroke-width="2"/>
-<text x="582" y="294" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Lost</text>
-<circle cx="714" cy="244" r="5" fill="#1B70FF" stroke="#101011" stroke-width="2"/>
-<text x="714" y="264" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Goal</text>
+<circle cx="186" cy="250" r="11" fill="#1B70FF" stroke="#101011" stroke-width="2"/><circle cx="182.2" cy="248.2" r="1.4" fill="#101011"/><circle cx="189.8" cy="248.2" r="1.4" fill="#101011"/><path d="M181.5 253 Q186 257.5 190.5 253" fill="none" stroke="#101011" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="186" y="277" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Hopeful</text>
+<circle cx="318" cy="274" r="11" fill="#F5B83D" stroke="#101011" stroke-width="2"/><circle cx="314.2" cy="272.2" r="1.4" fill="#101011"/><circle cx="321.8" cy="272.2" r="1.4" fill="#101011"/><path d="M319.8 267.8 Q321.8 266 323.8 267.4" fill="none" stroke="#101011" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M314 279.2 Q316 277.6 318 278.6 T322 278" fill="none" stroke="#101011" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="318" y="301" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Unsure</text>
+<circle cx="450" cy="290" r="11" fill="#FF5C5C" stroke="#101011" stroke-width="2"/><circle cx="446.2" cy="288.2" r="1.4" fill="#101011"/><circle cx="453.8" cy="288.2" r="1.4" fill="#101011"/><path d="M443.8 283.4 L448.2 285.8" fill="none" stroke="#101011" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M456.2 283.4 L451.8 285.8" fill="none" stroke="#101011" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M445.5 296.4 Q450 292.2 454.5 296.4" fill="none" stroke="#101011" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="450" y="317" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Stuck</text>
+<circle cx="582" cy="274" r="11" fill="#F5B83D" stroke="#101011" stroke-width="2"/><circle cx="578.2" cy="272.2" r="1.4" fill="#101011"/><circle cx="585.8" cy="272.2" r="1.4" fill="#101011"/><path d="M576 269.4 L580 267.4" fill="none" stroke="#101011" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M588 269.4 L584 267.4" fill="none" stroke="#101011" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M578.4 279.6 Q582 277.2 585.6 279.6" fill="none" stroke="#101011" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="582" y="301" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Lost</text>
+<circle cx="714" cy="244" r="11" fill="#1B70FF" stroke="#101011" stroke-width="2"/><circle cx="710.2" cy="242.2" r="1.4" fill="#101011"/><circle cx="717.8" cy="242.2" r="1.4" fill="#101011"/><path d="M709 246.2 Q714 253.5 719 246.2 Z" fill="#101011"/>
+<text x="714" y="271" font-size="11" font-weight="500" fill="#A3A3A7" text-anchor="middle">Goal</text>
 <text x="28" y="340" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">PAIN POINT</text>
 <text x="186" y="340" font-size="12" font-weight="400" fill="#76767C" text-anchor="middle">No major issue</text>
-<text x="318" y="340" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">② No path to a</text>
+<text x="318" y="340" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">No path to a</text>
 <text x="318" y="356" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">first reply</text>
-<text x="450" y="340" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">① Which one?</text>
+<text x="450" y="340" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">Which one?</text>
 <text x="450" y="356" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">Why did it fail?</text>
-<text x="582" y="340" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">③ Empty Inbox,</text>
+<text x="582" y="340" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">Empty Inbox,</text>
 <text x="582" y="356" font-size="12" font-weight="400" fill="#FF9B9B" text-anchor="middle">no next step</text>
 <text x="714" y="340" font-size="12" font-weight="400" fill="#76767C" text-anchor="middle">The goal for</text>
 <text x="714" y="356" font-size="12" font-weight="400" fill="#76767C" text-anchor="middle">every new user</text>
@@ -68,5 +73,5 @@
 <text x="582" y="424" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">to themselves</text>
 <text x="714" y="392" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">Track first reply</text>
 <text x="714" y="408" font-size="12" font-weight="400" fill="#8DB6FF" text-anchor="middle">in the first session</text>
-<text x="28" y="452" font-size="10.5" font-weight="400" fill="#76767C" text-anchor="start">Thinking, feeling and opportunities are my interpretation of my walkthrough and public reviews. ①②③ = Task 1 issues.</text>
+<text x="28" y="452" font-size="10.5" font-weight="400" fill="#76767C" text-anchor="start">Thinking, feeling and opportunities are my interpretation of my walkthrough and public reviews.</text>
 </svg>

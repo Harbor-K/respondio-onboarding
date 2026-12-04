@@ -27,4 +27,6 @@
 <rect x="696" y="371" width="68" height="16" rx="4" fill="#1B70FF"/>
 <path d="M764 371 L772 379 L764 387 L756 379 Z" fill="#FFFFFF" stroke="#101011" stroke-width="2"/>
 <text x="772" y="408" font-size="11" font-weight="500" fill="#8DB6FF" text-anchor="end">Submit</text>
+<path d="M360 163 L368 171 L360 179 L352 171 Z" fill="#FFFFFF" stroke="#101011" stroke-width="2"/>
+<text x="352" y="200" font-size="11" font-weight="500" fill="#8DB6FF" text-anchor="start">1st Interview</text>
 </svg>

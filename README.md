@@ -6,7 +6,7 @@ Product Designer assessment for respond.io.
 
 **My goal:** get more new users from sign-up to their first customer conversation, with reusable components that other teams and AI tools can build with.
 
-<img src="docs/user-journey.svg" width="100%" alt="User journey from sign-up to a first reply: what users do, think and feel at each stage, the Task 1 issues (② checklist, ① channel connection, ③ Inbox) and the opportunity at each one.">
+<img src="docs/user-journey.svg" width="100%" alt="User journey from sign-up to a first reply: what users do, think and feel at each stage, where they get stuck (checklist, channel connection, Inbox) and the opportunity at each one.">
 
 <table>
 <tr><th align="left" width="2000">Deliverable</th><th align="left">Link</th></tr>
@@ -96,7 +96,7 @@ _Adoption plan to be written:_ how another team starts, gets updates and request
 
 How I'm using the five days, from finding the problem to making the fix reusable.
 
-<img src="docs/roadmap.svg" width="100%" alt="Five-day plan: Thu 3 setup, Fri 4 Task 1 find, Sat 5 Task 2 system, Sun 6 Task 2 build, Mon 7 Task 3 reuse and submit.">
+<img src="docs/roadmap.svg" width="100%" alt="Five-day plan: Thu 3 first interview and setup, Fri 4 Task 1 find, Sat 5 Task 2 system, Sun 6 Task 2 build, Mon 7 Task 3 reuse and submit.">
 
 <table>
 <tr><th align="left">Day</th><th align="left" width="2000">Output</th></tr>
