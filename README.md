@@ -12,7 +12,7 @@ Product Designer assessment for respond.io.
 
 <table>
 <tr><th align="left" width="2000">Deliverable</th><th align="left">Link</th></tr>
-<tr><td>🗂️ <b>GitHub repo</b> · code, components and this write-up</td><td><a href="https://github.com/Harbor-K/respondio-onboarding">Copy&nbsp;repo&nbsp;link</a></td></tr>
+<tr><td>🗂️ <b>GitHub repo</b> · code, components and this write-up</td><td><a href="https://github.com/Harbor-K/respondio-onboarding">https://github.com/Harbor-K/respondio-onboarding</a></td></tr>
 <tr><td>🧩 <b>Prototype</b> · the improved onboarding step (Task 2)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Open&nbsp;prototype</a></td></tr>
 <tr><td><img src=".storybook/static/favicon-h.png" width="20" height="20" align="absmiddle" alt="H"> <b>Storybook</b> · tokens and components with every state</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Open&nbsp;Storybook</a></td></tr>
 <tr><td>🤖 <b>AI-built screen</b> · made from my component guide (Task 3)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/second-screen/">Open&nbsp;screen</a></td></tr>
@@ -108,13 +108,13 @@ How I'm using the five days, from finding the problem to making the fix reusable
 <img src="docs/roadmap.svg" width="100%" alt="Five-day plan: Thu 3 first interview and setup, Fri 4 Task 1 find, Sat 5 Task 2 system, Sun 6 Task 2 build, Mon 7 Task 3 reuse and submit.">
 
 <table>
-<tr><th align="left">Day</th><th align="left" width="2000">Output</th></tr>
-<tr><td>Thu&nbsp;3&nbsp;Dec</td><td>Repo, Storybook live on GitHub Pages</td></tr>
-<tr><td>Fri&nbsp;4&nbsp;Dec</td><td>Issues ranked, chosen issue, measurement plan, first tokens</td></tr>
-<tr><td>Sat&nbsp;5&nbsp;Dec</td><td>Tokens and 3–5 components with every state in Storybook</td></tr>
-<tr><td>Sun&nbsp;6&nbsp;Dec</td><td>Prototype on desktop and mobile, before/after</td></tr>
-<tr><td>Mon&nbsp;7&nbsp;Dec</td><td><code>components.md</code>, AI-built second screen, prompt log · submit</td></tr>
-<tr><td><b>If&nbsp;shipped</b></td><td>Release behind a feature flag as an A/B test, measure the funnel for a few weeks, then keep or iterate based on the result.</td></tr>
+<tr><th align="left">Day</th><th align="left" width="1000">Decision</th><th align="left" width="1000">AI use</th></tr>
+<tr><td>Thu&nbsp;3&nbsp;Dec</td><td>Set up Storybook and the deploy first, so every later step is live</td><td>Claude Code set up the repo, Storybook and the GitHub Pages deploy</td></tr>
+<tr><td>Fri&nbsp;4&nbsp;Dec</td><td>Fix Issue 1 (channel connection): it blocks the first reply</td><td>Claude for research and visuals; every claim tagged and linked to a source</td></tr>
+<tr><td>Sat&nbsp;5&nbsp;Dec</td><td>–</td><td>–</td></tr>
+<tr><td>Sun&nbsp;6&nbsp;Dec</td><td>–</td><td>–</td></tr>
+<tr><td>Mon&nbsp;7&nbsp;Dec</td><td>–</td><td>–</td></tr>
+<tr><td><b>If&nbsp;shipped</b></td><td colspan="2">Release behind a feature flag as an A/B test, measure the funnel for a few weeks, then keep or iterate based on the result.</td></tr>
 </table>
 
 <br>
