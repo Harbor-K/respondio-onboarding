@@ -225,7 +225,15 @@ Ranked by reach × severity × business impact. **Fixing in Task 2: Issue 1**, t
 - Prompt used and what I corrected: [`docs/prompt.md`](docs/prompt.md)
 - Screen built by an AI tool from that guide: [`screens/second-screen/`](screens/second-screen/)
 
-_Coming next:_ how another team starts, gets updates and requests changes.
+### How another team would use the components
+
+**Start.** Read [`docs/components.md`](docs/components.md) and browse [Storybook](https://harbor-k.github.io/respondio-onboarding/). Copy `tokens/` and `components/` from a tagged version of this repo into the project and import from `components/index.js`. An AI tool gets the same guide: point it at `docs/components.md`.
+
+**Get updates.** Each change gets a version number and a line in [`CHANGELOG.md`](CHANGELOG.md): patch for fixes, minor for new props or components, major for anything that breaks existing screens. Watch the repo's releases to hear about them, and copy the new version in when you're ready. Storybook always shows the latest version.
+
+**Ask for a change.** Open a [GitHub issue](https://github.com/Harbor-K/respondio-onboarding/issues/new/choose) with the **Component change** or **New component** template. It asks what the screen needs and why an existing component doesn't cover it. Changes land in the library first, with stories for every state, and then in screens, so one-off styles don't build up in product code.
+
+**Next step.** Copying folders is fine for one or two teams. With more, publish the folders as a versioned npm package so updates are one command.
 
 ## Roadmap
 
