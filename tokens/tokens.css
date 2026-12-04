@@ -1,48 +1,58 @@
 /*
  * Design tokens
- * Colour, type, spacing and radius values used by every component in components/.
- * Dark UI to match respond.io's app; brand blue and Inter measured from respond.io (2026-12-04).
+ * Colour, type, spacing, radius and size values used by every component in components/.
+ * Values match respond.io's dark theme, read from the live app's CSS variables
+ * (--dls-*) and computed styles on 4 Dec 2026. The name of the respond.io variable
+ * each colour comes from is noted on the right.
  * Components use only these variables, never fixed values.
  */
 :root {
   /* colour · surfaces */
-  --rio-color-bg: #161618;
-  --rio-color-surface: #1f1f22;
-  --rio-color-surface-raised: #27272b;
-  --rio-color-border: #34343a;
-  --rio-color-border-strong: #4a4a52;
+  --rio-color-bg: #101113;              /* app background, nav rail      (bg-neutral)        */
+  --rio-color-surface: #222225;         /* settings sidebar, panels      (bg-foreground-1)   */
+  --rio-color-surface-raised: #2f2f32;  /* cards, checklist rows         (bg-foreground-2)   */
+  --rio-color-surface-hover: #3e3e41;   /* hovered rows and buttons      (bg-foreground-3)   */
+  --rio-color-surface-info: #353c45;    /* trial banner, active nav item (bg-info)           */
+  --rio-color-overlay: rgba(0, 0, 0, 0.4); /* behind dialogs             (bg-overlay)        */
+
+  /* colour · borders */
+  --rio-color-border: rgba(182, 188, 195, 0.16); /* default border       (border-default)    */
+  --rio-color-border-strong: #a4a4a8;   /* checkbox outline              (border-strong)     */
+  --rio-color-border-selected: #6ba4ff; /* selected card or option       (border-selected)   */
 
   /* colour · text */
-  --rio-color-text: #f4f4f5;
-  --rio-color-text-muted: #a3a3a7;
-  --rio-color-text-subtle: #8a8a90;
-  --rio-color-text-on-primary: #ffffff;
+  --rio-color-text: #cfd3d8;            /* body and titles               (text-primary)      */
+  --rio-color-text-muted: #97a0aa;      /* descriptions, helper text     (text-secondary)    */
+  --rio-color-text-disabled: #7a7a7f;   /* disabled labels               (button-disabled)   */
+  --rio-color-text-on-primary: #000000; /* text on the primary button    (text-neutral)      */
 
   /* colour · brand and status */
-  --rio-color-primary: #1b70ff;
-  --rio-color-primary-hover: #3d85ff;
-  --rio-color-primary-soft: rgba(27, 112, 255, 0.14);
-  --rio-color-success: #22c55e;
-  --rio-color-success-soft: rgba(34, 197, 94, 0.12);
-  --rio-color-warning: #f5b83d;
-  --rio-color-warning-soft: rgba(245, 184, 61, 0.14);
-  --rio-color-danger: #ff5c5c;
-  --rio-color-danger-soft: rgba(255, 92, 92, 0.12);
-  --rio-color-focus: #8db6ff;
+  --rio-color-primary: #6ba4ff;         /* main action, links, selected  (button-primary)    */
+  --rio-color-primary-hover: #94bbff;   /*                               (button-primary-on-hover) */
+  --rio-color-primary-pressed: #bdd6ff; /*                               (button-primary-pressed)  */
+  --rio-color-primary-soft: #353c45;    /* recommended badge background  (bg-blue)           */
+  --rio-color-success: #51d271;         /*                               (text-success)      */
+  --rio-color-success-soft: #2a4133;    /*                               (bg-success)        */
+  --rio-color-warning: #ffa024;         /*                               (text-warning)      */
+  --rio-color-warning-soft: #3f3322;    /*                               (bg-warning)        */
+  --rio-color-danger: #ff5f57;          /*                               (text-danger)       */
+  --rio-color-danger-soft: #3a2222;     /* error background, darkened so text keeps 4.5:1 */
+  --rio-color-focus: #bdd6ff;           /* keyboard focus ring                               */
+  --rio-color-secondary-hover: rgba(206, 206, 208, 0.16); /*             (button-secondary-on-hover) */
 
   /* type */
   --rio-font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --rio-font-size-xs: 12px;
-  --rio-font-size-sm: 13px;
-  --rio-font-size-md: 14px;
-  --rio-font-size-lg: 16px;
-  --rio-font-size-xl: 20px;
-  --rio-font-size-2xl: 24px;
+  --rio-font-size-xs: 12px;   /* badges, group labels, progress count */
+  --rio-font-size-sm: 14px;   /* body, buttons, descriptions          */
+  --rio-font-size-md: 16px;   /* card and page titles                 */
+  --rio-font-size-lg: 20px;   /* page greeting, section headings      */
+  --rio-font-size-xl: 24px;   /* dialog titles on large screens       */
   --rio-font-weight-regular: 400;
   --rio-font-weight-medium: 500;
   --rio-font-weight-semibold: 600;
-  --rio-line-height-tight: 1.3;
-  --rio-line-height-normal: 1.5;
+  --rio-font-weight-bold: 700;
+  --rio-line-height-tight: 1.25;
+  --rio-line-height-normal: 1.45;
 
   /* spacing (4px scale) */
   --rio-space-1: 4px;
@@ -55,8 +65,20 @@
   --rio-space-10: 40px;
 
   /* radius */
-  --rio-radius-sm: 6px;
-  --rio-radius-md: 8px;
-  --rio-radius-lg: 12px;
+  --rio-radius-sm: 4px;
+  --rio-radius-md: 8px;      /* buttons, badges, cards (respond.io uses 8px almost everywhere) */
+  --rio-radius-lg: 12px;     /* dialogs */
   --rio-radius-pill: 999px;
+
+  /* size */
+  --rio-size-control-sm: 28px; /* small buttons, as in the app's top bar and cards */
+  --rio-size-control-md: 32px; /* default buttons */
+  --rio-size-control-lg: 44px; /* main action on touch screens */
+  --rio-size-nav-rail: 48px;
+  --rio-size-sidebar: 216px;
+  --rio-size-icon: 16px;
+  --rio-size-channel-icon: 44px;
+
+  /* motion */
+  --rio-duration-fast: 120ms;
 }

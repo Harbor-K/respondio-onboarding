@@ -92,7 +92,7 @@ const SpaceRow = ({ name, use }) => {
       <td style={{ ...cell, ...mono }}>{name}</td>
       <td style={{ ...cell, ...mono }}>{value}</td>
       <td style={cell}>
-        <span style={{ display: 'inline-block', height: 16, width: `var(${name})`, background: '#1b70ff', borderRadius: 2 }} />
+        <span style={{ display: 'inline-block', height: 16, width: `var(${name})`, background: "#6ba4ff", borderRadius: 2 }} />
       </td>
       <td style={cell}>{use}</td>
     </tr>
@@ -113,7 +113,7 @@ const RadiusRow = ({ name, use }) => {
       <td style={{ ...cell, ...mono }}>{name}</td>
       <td style={{ ...cell, ...mono }}>{value}</td>
       <td style={cell}>
-        <span style={{ display: 'inline-block', width: 64, height: 40, border: '2px solid #1b70ff', borderRadius: `var(${name})` }} />
+        <span style={{ display: 'inline-block', width: 64, height: 40, border: "2px solid #6ba4ff", borderRadius: `var(${name})` }} />
       </td>
       <td style={cell}>{use}</td>
     </tr>

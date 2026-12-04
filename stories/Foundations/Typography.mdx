@@ -5,36 +5,34 @@ import { TypeTable, ValueTable } from './TokenPreview';
 
 # Typography
 
-One typeface, **Inter**, as on respond.io and its developer docs, with system fonts as fallback.
-
-`--rio-font-family`: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif
+**Inter**, as in the respond.io app, with system fonts as fallback. Sizes and weights were measured from the onboarding page and the channel catalog.
 
 ## Size
 
 <TypeTable tokens={[
-  { name: '--rio-font-size-2xl', use: 'Screen title' },
-  { name: '--rio-font-size-xl', use: 'Screen title on small screens' },
-  { name: '--rio-font-size-lg', use: 'Card, checklist and alert titles; channel icon letter' },
-  { name: '--rio-font-size-md', use: 'Body text, medium buttons, checklist labels' },
-  { name: '--rio-font-size-sm', use: 'Descriptions, helper text, small buttons' },
-  { name: '--rio-font-size-xs', use: 'Badges, step label above the screen title' },
+  { name: '--rio-font-size-xl', use: 'Reserved for large dialog titles' },
+  { name: '--rio-font-size-lg', use: 'Page greeting, the question on a step (bold)' },
+  { name: '--rio-font-size-md', use: 'Page, card, option and alert titles (semibold)' },
+  { name: '--rio-font-size-sm', use: 'Body text, buttons, descriptions' },
+  { name: '--rio-font-size-xs', use: 'Badges, menu group labels, progress count' },
 ]} />
 
 ## Weight
 
 <ValueTable tokens={[
   { name: '--rio-font-weight-regular', use: 'Body text' },
-  { name: '--rio-font-weight-medium', use: 'Buttons, labels' },
+  { name: '--rio-font-weight-medium', use: 'Buttons, checkbox labels, banner text' },
   { name: '--rio-font-weight-semibold', use: 'Titles, badges' },
+  { name: '--rio-font-weight-bold', use: 'Page greeting and step questions' },
 ]} />
 
 ## Line height
 
 <ValueTable tokens={[
-  { name: '--rio-line-height-tight', use: 'Titles and one-line labels' },
+  { name: '--rio-line-height-tight', use: 'Titles' },
   { name: '--rio-line-height-normal', use: 'Body text and descriptions' },
 ]} />
 
 ## Writing
 
-Copy follows respond.io's plain, direct tone: short sentences, the user's words, one action per button ("Start setup", "Open Inbox"). Error messages say what happened, why, and what to do next.
+Plain and direct, like respond.io's help centre: short sentences in the user's words, one action per button ("Continue to Meta", "Try again"). A failure says what happened, why, and what to do next.

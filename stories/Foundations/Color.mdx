@@ -5,46 +5,56 @@ import { ColorTable } from './TokenPreview';
 
 # Color
 
-Colour tokens for a dark UI, matching respond.io's app. The brand blue was measured from respond.io (4 Dec 2026). Values are read live from `tokens/tokens.css`.
+respond.io's dark theme. Every value was read from the live app's CSS variables (`--dls-*`) and computed styles on 4 Dec 2026, and `tokens/tokens.css` notes which respond.io variable each one comes from. Values below are read live from that file.
 
-Use the token, never the hex value. To change a colour, change it once in `tokens/tokens.css`.
+Use the token, never the hex value.
 
-## Surfaces and borders
+## Surfaces
 
 <ColorTable tokens={[
-  { name: '--rio-color-bg', use: 'Page background' },
-  { name: '--rio-color-surface', use: 'Cards and panels' },
-  { name: '--rio-color-surface-raised', use: 'Channel icon tiles, neutral badge, secondary button hover' },
-  { name: '--rio-color-border', use: 'Default card and divider border' },
-  { name: '--rio-color-border-strong', use: 'Secondary button outline, dashed result box' },
+  { name: '--rio-color-bg', use: 'App background, nav rail, channel cards' },
+  { name: '--rio-color-surface', use: 'Settings menu, checklist panel, dialogs' },
+  { name: '--rio-color-surface-raised', use: 'Onboarding tasks, checkbox rows, path options, active settings item' },
+  { name: '--rio-color-surface-hover', use: 'Pressed secondary button; disabled primary button; progress track' },
+  { name: '--rio-color-surface-info', use: 'Trial banner' },
+  { name: '--rio-color-secondary-hover', use: 'Hovered secondary and tertiary buttons' },
+]} />
+
+## Borders
+
+<ColorTable tokens={[
+  { name: '--rio-color-border', use: 'Default border on cards, panels and dividers' },
+  { name: '--rio-color-border-strong', use: 'Checkbox and radio outlines; hovered cards and rows' },
+  { name: '--rio-color-border-selected', use: 'Selected path option, recommended card' },
 ]} />
 
 ## Text
 
 <ColorTable tokens={[
-  { name: '--rio-color-text', use: 'Headings and body text' },
-  { name: '--rio-color-text-muted', use: 'Descriptions and helper text' },
-  { name: '--rio-color-text-subtle', use: 'Least important text, such as the step label' },
-  { name: '--rio-color-text-on-primary', use: 'Text on the brand blue' },
+  { name: '--rio-color-text', use: 'Titles and body text' },
+  { name: '--rio-color-text-muted', use: 'Descriptions, helper text, group labels' },
+  { name: '--rio-color-text-disabled', use: 'Disabled labels' },
+  { name: '--rio-color-text-on-primary', use: 'Text on the primary button (black, as in respond.io)' },
 ]} />
 
 ## Brand and status
 
-Each status colour has a `-soft` version for backgrounds behind it.
-
 <ColorTable tokens={[
-  { name: '--rio-color-primary', use: 'The one main action on a screen; the recommended card' },
+  { name: '--rio-color-primary', use: 'The one main action on a screen; links; current step' },
   { name: '--rio-color-primary-hover', use: 'Primary button on hover' },
-  { name: '--rio-color-primary-soft', use: 'Recommended badge and card background' },
-  { name: '--rio-color-success', use: 'Connected, checked, success result, Popular badge' },
-  { name: '--rio-color-success-soft', use: 'Success background' },
-  { name: '--rio-color-warning', use: 'Warnings (not used by a component yet)' },
-  { name: '--rio-color-warning-soft', use: 'Warning background (not used yet)' },
-  { name: '--rio-color-danger', use: 'Errors, a failed Meta step' },
+  { name: '--rio-color-primary-pressed', use: 'Primary button while pressed' },
+  { name: '--rio-color-primary-soft', use: 'Info badge and selected option background' },
+  { name: '--rio-color-success', use: 'Connected, checked, done' },
+  { name: '--rio-color-success-soft', use: 'Success background, Popular badge' },
+  { name: '--rio-color-warning', use: 'New badge, warnings' },
+  { name: '--rio-color-warning-soft', use: 'Warning background' },
+  { name: '--rio-color-danger', use: 'Failed step, error border' },
   { name: '--rio-color-danger-soft', use: 'Error background' },
   { name: '--rio-color-focus', use: 'Keyboard focus ring' },
 ]} />
 
-## Accessibility
+## Contrast
 
-White text on `--rio-color-primary` (#1B70FF) is 4.36:1, a little under the WCAG AA 4.5:1 for normal text. It is kept to match the brand; see **Documentation / Issue 1 fix**.
+- Black on `--rio-color-primary` (#6BA4FF) is **8.38:1**. This replaces the earlier white-on-#1B70FF button (4.37:1), which failed WCAG 1.4.3.
+- `--rio-color-text` on `--rio-color-bg` is 12.56:1; `--rio-color-text-muted` on `--rio-color-bg` is 7.13:1.
+- `--rio-color-focus` on `--rio-color-bg` is 12.8:1, above the 3:1 that WCAG 1.4.11 asks for.

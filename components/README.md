@@ -1,14 +1,34 @@
 # Components
 
-The five components used in the improved onboarding step (Issue 1 fix). Each one uses values from `tokens/` and has stories in `stories/Components/`.
+Components for the improved "connect WhatsApp" step (Issue 1 fix), organised by **atomic design** and matched to respond.io's dark theme. Every component uses only the values in `tokens/tokens.css`, and every one has stories in `stories/`.
 
-| Component | What it does | States in Storybook |
-|---|---|---|
-| `Button` | Action button | primary, secondary, ghost, small, loading, disabled |
-| `Badge` | Small label on a card | recommended, popular, neutral, success |
-| `ChannelCard` | One channel a new user can connect | default, recommended, connected, disabled |
-| `RequirementChecklist` | What you need before Meta's pop-up; unlocks "Start setup" | empty, partial, all checked |
-| `SetupAlert` | Result of the Meta step, with the reason and next steps | error, success, info |
+```
+atoms/       Button, Badge, Checkbox, ChannelIcon, Icon, ProgressBar
+molecules/   PathOption, StepProgress, SetupAlert, ChannelCard, ChecklistTask, NavItem
+organisms/   PathPicker, RequirementChecklist, NavRail, TrialBanner, SettingsSidebar, MetaWindow
+templates/   AppLayout, SettingsLayout
+pages/       OnboardingPage, CatalogPage (before), BeforeResultPage (before), ConnectWhatsAppPage (after)
+styles.css   styles for all levels (imports tokens/tokens.css)
+data.js      illustrative copy and the WhatsApp requirements for each path
+index.js     exports everything
+```
 
-- `components.css` holds the styles for all five and imports `tokens/tokens.css`.
-- `sample-data.js` holds the illustrative copy used by the stories and screens.
+## The five core components
+
+| Component | Level | What it does | States in Storybook |
+|---|---|---|---|
+| `Button` | atom | Every action | primary, hover, focus, pressed, secondary, tertiary, small, large, loading, disabled |
+| `Checkbox` | atom | A requirement the user confirms | unchecked, hover, focus, checked, disabled |
+| `PathOption` | molecule | One answer to "How do you use WhatsApp today?" | default, hover, focus, selected, recommended |
+| `StepProgress` | molecule | Where the user is in the three steps | first, second, failed, completed |
+| `SetupAlert` | molecule | The result after Meta's step | error, success, info, warning |
+
+The other parts (badges, icons, the app frame) make the screens read like the real product.
+
+## Use
+
+```jsx
+import { ConnectWhatsAppPage } from '../components';
+```
+
+Standalone components need a parent with the `rio-scope` class for the font and text colour. Pages bring their own frame.

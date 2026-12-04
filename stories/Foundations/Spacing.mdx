@@ -1,30 +1,43 @@
 import { Meta } from '@storybook/addon-docs/blocks';
-import { SpaceTable, RadiusTable } from './TokenPreview';
+import { SpaceTable, RadiusTable, ValueTable } from './TokenPreview';
 
 <Meta title="Foundations/Spacing" />
 
-# Spacing and radius
+# Spacing, radius and size
 
 ## Spacing
 
 A 4px scale. Pick the nearest step instead of a custom value.
 
 <SpaceTable tokens={[
-  { name: '--rio-space-1', use: 'Badge content; title to description' },
-  { name: '--rio-space-2', use: 'Button content gap; badge padding; gap between checklist items' },
-  { name: '--rio-space-3', use: 'Small button padding; gap inside cards and alerts' },
-  { name: '--rio-space-4', use: 'Medium button padding; gap between channel cards' },
-  { name: '--rio-space-5', use: 'Channel card and alert padding' },
-  { name: '--rio-space-6', use: 'Checklist padding; gap between screen sections' },
-  { name: '--rio-space-8', use: 'Screen padding (desktop)' },
-  { name: '--rio-space-10', use: 'Reserved for larger layouts (not used yet)' },
+  { name: '--rio-space-1', use: 'Badge padding; icon to text in small items' },
+  { name: '--rio-space-2', use: 'Gap inside buttons; between related items' },
+  { name: '--rio-space-3', use: 'Gap between rows; checkbox row padding' },
+  { name: '--rio-space-4', use: 'Card padding; gap between tasks' },
+  { name: '--rio-space-5', use: 'Alert padding; task padding' },
+  { name: '--rio-space-6', use: 'Panel padding; gap between cards and sections' },
+  { name: '--rio-space-8', use: 'Reserved for larger layouts' },
+  { name: '--rio-space-10', use: 'Onboarding page padding' },
 ]} />
 
 ## Radius
 
+respond.io uses 8px on almost everything: buttons, badges, cards, menu items.
+
 <RadiusTable tokens={[
-  { name: '--rio-radius-sm', use: 'Reserved for small controls (not used yet)' },
-  { name: '--rio-radius-md', use: 'Buttons, channel icon tiles, checklist rows' },
-  { name: '--rio-radius-lg', use: 'Channel cards, checklist, alerts' },
-  { name: '--rio-radius-pill', use: 'Badges' },
+  { name: '--rio-radius-sm', use: 'Checkbox' },
+  { name: '--rio-radius-md', use: 'Buttons, badges, cards, menu items, alerts' },
+  { name: '--rio-radius-lg', use: 'Dialogs' },
+  { name: '--rio-radius-pill', use: 'Progress bar' },
+]} />
+
+## Size
+
+<ValueTable tokens={[
+  { name: '--rio-size-control-sm', use: 'Small buttons (top bar, card footers), as in the app' },
+  { name: '--rio-size-control-md', use: 'Default buttons and menu items' },
+  { name: '--rio-size-control-lg', use: 'Main actions on touch screens (44px)' },
+  { name: '--rio-size-nav-rail', use: 'Width of the left icon rail' },
+  { name: '--rio-size-sidebar', use: 'Width of the settings menu' },
+  { name: '--rio-size-channel-icon', use: 'Channel logo on cards' },
 ]} />

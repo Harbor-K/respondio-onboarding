@@ -6,13 +6,13 @@ import { Meta } from '@storybook/addon-docs/blocks';
 
 ## Introduction
 
-This Storybook holds the design tokens and components for one fix in respond.io's onboarding: **connecting a first WhatsApp channel**. It is part of a Product Designer assessment. The full write-up is in the [README on GitHub](https://github.com/Harbor-K/respondio-onboarding#readme).
+This Storybook holds the design tokens and components for one fix in respond.io's onboarding: **connecting a first WhatsApp channel**. It is part of a Product Designer assessment. The full write-up is in the [README on GitHub](https://github.com/Harbor-K/respondio-onboarding#readme), and the clickable prototype is [here](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/).
 
-A 7-day trial only pays off if a new user connects a channel and has a first customer conversation before it ends. The aim of this library is to:
+A 7-day trial only pays off if a new user connects a channel and has a first customer conversation before it ends. This library:
 
-- show the fix for the step where new users get stuck (Issue 1, from Task 1),
-- keep every colour, type size and spacing value in one place (`tokens/`),
-- give other teams and AI tools a small set of components they can build with.
+- shows the fix for the step where new users get stuck (Issue 1, from Task 1),
+- keeps every colour, type size, spacing and radius in one place (`tokens/tokens.css`), matched to respond.io's dark theme,
+- gives other teams and AI tools a small set of components to build with.
 
 ## The problem in one line
 
@@ -22,51 +22,55 @@ Read **Documentation / Issue 1 fix** for the before and after.
 
 ## How this Storybook is organised
 
+Components follow **atomic design**: small parts combine into bigger ones, and every level uses only the tokens. The levels were taken from respond.io's real onboarding page, Workspace settings and channel catalog.
+
 <table>
   <thead>
     <tr><th align="left">Section</th><th align="left">What's in it</th></tr>
   </thead>
   <tbody>
     <tr><td><b>Documentation</b></td><td>This page, and the Issue 1 fix: the problem, what changed and the trade-offs.</td></tr>
-    <tr><td><b>Foundations</b></td><td>Design tokens: colour, typography, spacing and radius. Every component uses these, never fixed values.</td></tr>
-    <tr><td><b>Components</b></td><td>Five components, each with its states as stories: Button, Badge, ChannelCard, RequirementChecklist, SetupAlert.</td></tr>
-    <tr><td><b>Screens</b></td><td>The components put together: the current flow (Before) and the proposed flow (After).</td></tr>
+    <tr><td><b>Foundations</b></td><td>Tokens: colour, typography, spacing, radius and size.</td></tr>
+    <tr><td><b>Atoms</b></td><td>The smallest parts: Button, Badge, Checkbox, ChannelIcon, Icon, ProgressBar.</td></tr>
+    <tr><td><b>Molecules</b></td><td>Atoms combined into one job: ChannelCard, PathOption, StepProgress, SetupAlert, ChecklistTask, NavItem.</td></tr>
+    <tr><td><b>Organisms</b></td><td>Sections of a screen: PathPicker, RequirementChecklist, and the app frame (nav rail, trial banner, settings menu, Meta window stand-in).</td></tr>
+    <tr><td><b>Templates</b></td><td>Page layouts without content: the app layout and the Workspace settings layout.</td></tr>
+    <tr><td><b>Pages</b></td><td>Real screens: <b>Before</b> (today's flow) and <b>After</b> (the fix), step by step.</td></tr>
     <tr><td><b>Configure your project</b>, <b>Example</b></td><td>Storybook's own starter pages, kept for reference.</td></tr>
   </tbody>
 </table>
 
+### The five core components of the fix
+
+Task 2 asks for 3–5 reusable components. These five carry the fix; the rest are supporting parts and the app frame.
+
+1. **Button** (atom): every action, with hover, focus, pressed, loading and disabled states.
+2. **Checkbox** (atom): a requirement the user confirms, with its reason read out by screen readers.
+3. **PathOption** (molecule): one answer to "How do you use WhatsApp today?".
+4. **StepProgress** (molecule): where the user is in the three steps, including a failed step.
+5. **SetupAlert** (molecule): the result after Meta's step, with the reason and what to do next.
+
 ## Using the components
 
-Components live in `components/` and tokens in `tokens/tokens.css`. Import a component and it brings its styles and the tokens with it:
-
 ```jsx
-import { ChannelCard } from '../components/ChannelCard';
-
-<ChannelCard
-  name="WhatsApp Business Platform (API)"
-  description="Most teams start here."
-  badge="Start here"
-  badgeTone="recommended"
-  recommended
-/>
+import { ConnectWhatsAppPage, Button, SetupAlert } from '../components';
 ```
 
-The components are designed for a dark surface, like respond.io's app. In Storybook each one sits on that surface.
-
-Run it locally:
+`components/index.js` exports every level and loads `tokens/tokens.css` and `components/styles.css`. Wrap standalone components in an element with the `rio-scope` class to get the font and text colour.
 
 ```sh
 npm install
 npm run storybook    # http://localhost:6006
+npm run dev          # prototype at http://localhost:5173/improved-step/
 ```
 
 ## Principles
 
-- **One clear next step.** Each screen has one primary action.
-- **Check before, explain after.** Tell users what they need before Meta's pop-up, and say in plain words what happened after it.
-- **Tokens only.** Colours, type, spacing and radii come from `tokens/tokens.css`.
-- **Accessible by default.** Real buttons and checkboxes, visible focus, and results announced with `role="alert"` or `role="status"`.
+- **Ask about the user, not the product.** One question about how they use WhatsApp picks the setup path.
+- **Check before, explain after.** Say what's needed before Meta's pop-up, and what happened after it.
+- **Tokens only.** No fixed colours, sizes or spacing inside components.
+- **Accessible by default.** Real buttons, radios and checkboxes, a visible focus ring, results announced with `role="alert"` or `role="status"`, 44px main actions on phones.
 
 ## Status
 
-Work in progress for the assessment. Copy and the channel list are illustrative, not respond.io's.
+Work in progress for the assessment. Copy and the channel list are illustrative, not respond.io's. Channel logos are from Simple Icons and belong to their brands.

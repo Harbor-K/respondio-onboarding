@@ -1,32 +1,42 @@
 import { Meta, Canvas } from '@storybook/addon-docs/blocks';
-import * as BeforeStories from '../Screens/Before.stories';
-import * as AfterStories from '../Screens/After.stories';
+import * as BeforeStories from '../Pages/Before.stories';
+import * as AfterStories from '../Pages/After.stories';
 
 <Meta title="Documentation/Issue 1 fix" />
 
-# Issue 1 fix · Channel connection
+# Issue 1 fix · Connecting WhatsApp
 
 **From Task 1:** the right WhatsApp option is hard to find, and nothing checks you're ready. Nothing works until a channel is connected, so this step blocks every new user. **Main metric:** new workspaces with an active channel in their first session.
 
+[Open the clickable prototype](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/)
+
 ## What goes wrong today
 
-1. **Too many equal choices.** The channel catalog shows every channel with the same weight, including two WhatsApp cards named after Meta products.
-2. **No check before Meta's pop-up.** The requirements are only in the help centre, not on the connect screen.
+1. **Two WhatsApp cards named after Meta products.** "WhatsApp Business Platform (API)" and "WhatsApp Cloud API" sit among ten equal cards. A user who already uses the WhatsApp Business app has no card of their own; their path is a small link on the next screen.
+2. **No check before Meta's pop-up.** The requirements are only in the help centre.
 3. **No reason after a failure.** A failed Meta sign-up ends on *Continue to feature setup*; the reason is only in Meta Business Suite.
 
 ## Before
-
-The current flow, rebuilt with the components.
 
 <Canvas of={BeforeStories.Catalog} />
 <Canvas of={BeforeStories.MetaResult} />
 
 ## After
 
-One recommended start, a check before the Meta pop-up, and a result that says what happened. Open **Screens / After / Full flow** to click through it.
+### 1 · One question picks the path
+
+Instead of choosing between Meta product names, the user says how they use WhatsApp today. People who already chat in the WhatsApp Business app get Coexistence, so they keep their number and the app. Other channels stay one click away.
 
 <Canvas of={AfterStories.Choose} />
+
+### 2 · Check before Meta's pop-up
+
+Three requirements for the chosen path, from respond.io's help centre. "Continue to Meta" unlocks when all are ticked.
+
 <Canvas of={AfterStories.Check} />
+
+### 3 · A result that says what happened
+
 <Canvas of={AfterStories.Failed} />
 <Canvas of={AfterStories.Connected} />
 
@@ -34,39 +44,36 @@ One recommended start, a check before the Meta pop-up, and a result that says wh
 
 <table>
   <thead>
-    <tr><th align="left">Before</th><th align="left">After</th><th align="left">Component</th></tr>
+    <tr><th align="left">Before</th><th align="left">After</th><th align="left">Components</th></tr>
   </thead>
   <tbody>
     <tr>
-      <td>Every channel has the same weight. Two WhatsApp options look alike.</td>
-      <td>One channel marked “Start here”. The others stay on the same screen, one click away.</td>
-      <td>ChannelCard, Badge, Button</td>
+      <td>Ten equal cards; two WhatsApp options named after Meta products; the app path is a small link.</td>
+      <td>One question about the user's situation picks Coexistence or the API. Other channels are one click away.</td>
+      <td>PathPicker, PathOption, ChannelCard</td>
     </tr>
     <tr>
-      <td>The requirements only show up inside Meta’s pop-up.</td>
-      <td>Three checks before the pop-up. “Start setup” unlocks when all are ticked.</td>
-      <td>RequirementChecklist</td>
+      <td>Requirements only in the help centre.</td>
+      <td>Three checks for the chosen path before Meta's pop-up.</td>
+      <td>RequirementChecklist, Checkbox, Button</td>
     </tr>
     <tr>
-      <td>The pop-up closes with only “Continue to feature setup”, worked or not.</td>
-      <td>A result with the reason and next steps. Success leads to a test message or the Inbox.</td>
-      <td>SetupAlert</td>
+      <td>“Continue to feature setup”, worked or not.</td>
+      <td>A failed or connected result with the reason, next steps, and a switch to the other path.</td>
+      <td>SetupAlert, StepProgress</td>
     </tr>
   </tbody>
 </table>
 
 ## Decisions and trade-offs
 
-- **One recommended channel.** It shortens the first decision, but a team that came for Messenger or Instagram has to look past it. So the other channels stay visible on the same screen, not behind a menu.
-- **The checklist is self-reported.** It cannot verify the number itself, so it lowers failures but doesn’t remove them. The error state is still needed.
-- **“Start setup” stays locked until all three are ticked.** That adds a step for users who already know the rules. A “skip” link is an option to test.
+- **A question instead of a recommended card.** It adds one click, but the answer decides the path, so a user who already uses the app isn't pushed into the API and can't lose the number in the app by picking the wrong card.
+- **The checklist is self-reported.** It can't verify the phone, so it lowers failures but doesn't remove them. The error state is still needed.
+- **Meta's pop-up isn't redesigned.** It's Meta's. The fix only changes respond.io's screens before and after it. In the prototype a stand-in dialog lets you choose how it ends.
+- **Stays inside the checklist flow.** Connect Channel no longer opens Workspace settings in a new tab, which also touches Issue 2.
 
 ## Assumptions to check
 
-- WhatsApp Business Platform (API) is the right default for most new workspaces. Not checked against respond.io data.
-- These three requirements cover the most common failures at the Meta step. Not checked against respond.io’s error logs.
-- The Meta step returns a reason respond.io can show. If it only returns a generic error, the error copy has to change.
-
-## Known issue
-
-- **Primary button contrast.** White text on the brand blue `#1B70FF` is 4.36:1, a little under the WCAG AA 4.5:1 for normal text. Kept as is to match the brand.
+- Most self-serve trial users already use the WhatsApp Business app. Not checked against respond.io data.
+- These requirements cover the most common failures at the Meta step. Not checked against respond.io's error logs.
+- Meta's step returns a reason respond.io can show. If it only returns a generic error, the error copy has to change.
