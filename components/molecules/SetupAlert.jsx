@@ -7,6 +7,7 @@ const ICON = { error: 'alert', success: 'check-circle', info: 'info', warning: '
 /**
  * Result of a setup step: what happened, why, and what to do next.
  * Errors are announced with role="alert"; other tones with role="status".
+ * Only success uses the accent colour: it's the goal of the flow. Errors stay calm, with one next action.
  *
  * @param {object} props
  * @param {'error' | 'success' | 'info' | 'warning'} [props.tone='info']

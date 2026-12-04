@@ -29,13 +29,14 @@ export const Checkbox = ({ label, description, checked, onChange, disabled = fal
         checked={checked}
         disabled={disabled}
         onChange={(e) => onChange?.(e.target.checked)}
+        aria-labelledby={`${id}-label`}
         aria-describedby={description ? `${id}-desc` : undefined}
       />
       <span className="rio-checkbox__box" aria-hidden="true">
         {checked && <Icon name="check" size={14} />}
       </span>
       <span className="rio-checkbox__text">
-        <span className="rio-checkbox__label">{label}</span>
+        <span id={`${id}-label`} className="rio-checkbox__label">{label}</span>
         {description && <span id={`${id}-desc`} className="rio-checkbox__desc">{description}</span>}
       </span>
     </label>

@@ -23,22 +23,31 @@ import * as AfterStories from '../Pages/After.stories';
 
 ## After
 
-### 1 · One question picks the path
+### 1 · One question, a recommendation and its reason
 
-Instead of choosing between Meta product names, the user says how they use WhatsApp today. People who already chat in the WhatsApp Business app get Coexistence, so they keep their number and the app. Other channels stay one click away.
+Instead of choosing between Meta product names, the user says how they talk to customers now. The answer recommends a path, and the reason is shown next to it. It's a plain rule, not AI. The other path stays on the same screen, and other channels stay below.
 
-<Canvas of={AfterStories.Choose} />
+<Canvas of={AfterStories.Question} />
+<Canvas of={AfterStories.Recommendation} />
 
 ### 2 · Check before Meta's pop-up
 
-Three requirements for the chosen path, from respond.io's help centre. "Continue to Meta" unlocks when all are ticked.
+The checks for the chosen path (four for Coexistence, three for a new number). Each unchecked item shows a one-line fix, and "Continue to Meta" stays locked until all are ticked.
 
 <Canvas of={AfterStories.Check} />
 
-### 3 · A result that says what happened
+### 3 · Meta's step, then a result that says what happened
+
+Meta's pop-up is mocked so the flow can be clicked through. In the prototype, `?outcome=fail` or `?outcome=success` sets how it ends. A failure gives one reason, two steps and one button, and **Try again** goes back to Meta's step.
 
 <Canvas of={AfterStories.Failed} />
 <Canvas of={AfterStories.Connected} />
+
+### 4 · The first conversation
+
+"Send a test message" opens the Inbox with a test message waiting, so the first reply happens right after connecting.
+
+<Canvas of={AfterStories.Inbox} />
 
 ## What changed and why
 
@@ -49,27 +58,27 @@ Three requirements for the chosen path, from respond.io's help centre. "Continue
   <tbody>
     <tr>
       <td>Ten equal cards; two WhatsApp options named after Meta products; the app path is a small link.</td>
-      <td>One question about the user's situation picks Coexistence or the API. Other channels are one click away.</td>
-      <td>PathPicker, PathOption, ChannelCard</td>
+      <td>One question recommends Coexistence or a new number, with the reason. The other path and other channels stay on the same screen.</td>
+      <td>ChannelCard (selectable), Badge, Button</td>
     </tr>
     <tr>
       <td>Requirements only in the help centre.</td>
-      <td>Three checks for the chosen path before Meta's pop-up.</td>
-      <td>RequirementChecklist, Checkbox, Button</td>
+      <td>The checks for the chosen path, each with a fix, before Meta's pop-up.</td>
+      <td>RequirementChecklist, Button</td>
     </tr>
     <tr>
       <td>“Continue to feature setup”, worked or not.</td>
-      <td>A failed or connected result with the reason, next steps, and a switch to the other path.</td>
-      <td>SetupAlert, StepProgress</td>
+      <td>A calm failure with one reason and one button, or a success that leads to a test message and the first conversation.</td>
+      <td>SetupAlert, Button</td>
     </tr>
   </tbody>
 </table>
 
 ## Decisions and trade-offs
 
-- **A question instead of a recommended card.** It adds one click, but the answer decides the path, so a user who already uses the app isn't pushed into the API and can't lose the number in the app by picking the wrong card.
+- **A question instead of a recommended card.** It adds one click, but the answer decides the path, so a user who already uses the app isn't pushed into the API and can't lose the number in the app by picking the wrong card. The reason is shown so the user can disagree and pick the other path.
 - **The checklist is self-reported.** It can't verify the phone, so it lowers failures but doesn't remove them. The error state is still needed.
-- **Meta's pop-up isn't redesigned.** It's Meta's. The fix only changes respond.io's screens before and after it. In the prototype a stand-in dialog lets you choose how it ends.
+- **Meta's pop-up isn't redesigned.** It's Meta's. The fix only changes respond.io's screens before and after it. In the prototype a mock of it ends the way `?outcome=` says; without the parameter, it asks the reviewer.
 - **Stays inside the checklist flow.** Connect Channel no longer opens Workspace settings in a new tab, which also touches Issue 2.
 
 ## Assumptions to check
@@ -77,3 +86,4 @@ Three requirements for the chosen path, from respond.io's help centre. "Continue
 - Most self-serve trial users already use the WhatsApp Business app. Not checked against respond.io data.
 - These requirements cover the most common failures at the Meta step. Not checked against respond.io's error logs.
 - Meta's step returns a reason respond.io can show. If it only returns a generic error, the error copy has to change.
+- The failure shown (the verification code expired) is an example, not taken from respond.io's error data.

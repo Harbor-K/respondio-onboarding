@@ -1,4 +1,4 @@
-import { fn } from 'storybook/test';
+import { expect, fn, within } from 'storybook/test';
 import preview from '../../.storybook/preview';
 import { NavRail } from '../../components/organisms/NavRail';
 import { TrialBanner } from '../../components/organisms/TrialBanner';
@@ -18,7 +18,18 @@ export const TrialBannerBar = meta.story({
 export const SettingsMenu = meta.story({
   render: () => <div className="rio-scope" style={{ height: 640, display: 'flex' }}><SettingsSidebar active="Channels" /></div>,
 });
+// A mock of Meta's pop-up. It's Meta's screen, not respond.io's, so it isn't one of the core five.
 export const MetaSignUpWindow = meta.story({
-  name: 'Meta window (prototype stand-in)',
-  render: () => <div className="rio-scope" style={{ height: 480 }}><MetaWindow open onFinish={fn()} onClose={fn()} /></div>,
+  name: 'Meta window (mock)',
+  render: () => <div className="rio-scope" style={{ height: 520 }}><MetaWindow open onFinish={fn()} onClose={fn()} /></div>,
+});
+export const MetaSignUpWindowChoice = meta.story({
+  name: 'Meta window (mock, no ?outcome: reviewer picks)',
+  render: () => <div className="rio-scope" style={{ height: 620 }}><MetaWindow open onFinish={fn()} onClose={fn()} /></div>,
+  play: async ({ canvasElement, userEvent }) => {
+    const dialog = within(canvasElement.ownerDocument.body).getByRole('dialog');
+    await userEvent.click(within(dialog).getByRole('button', { name: 'Continue' }));
+    await userEvent.click(within(dialog).getByRole('button', { name: 'Finish' }));
+    await expect(within(dialog).getByRole('button', { name: 'It fails' })).toBeVisible();
+  },
 });

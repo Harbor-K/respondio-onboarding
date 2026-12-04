@@ -23,6 +23,22 @@ export const WithBadge = meta.story({
 export const Recommended = meta.story({
   args: { name: 'WhatsApp', channel: 'whatsapp', badge: 'Recommended', badgeTone: 'info', status: 'recommended', description: 'Answer one question and we’ll pick the right setup.' },
 });
+// Selectable: the answers to "How do you talk to customers right now?" are ChannelCards too.
+const selectable = { selectable: true, group: 'situation', name: 'In the WhatsApp Business app', channel: 'whatsapp', description: 'I already reply to customers from the app on my phone.' };
+export const Selectable = meta.story({
+  args: { ...selectable, onSelect: fn() },
+  play: async ({ args, canvas, userEvent }) => {
+    await userEvent.click(canvas.getByRole('radio', { name: /In the WhatsApp Business app/ }));
+    await expect(args.onSelect).toHaveBeenCalledTimes(1);
+  },
+});
+export const Selected = meta.story({
+  args: { ...selectable, checked: true },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByRole('radio')).toBeChecked();
+  },
+});
+export const SelectableFocus = meta.story({ name: 'Selectable (focus)', args: { ...selectable, forceState: 'focus' } });
 export const Connected = meta.story({
   args: { status: 'connected' },
   play: async ({ canvas }) => {

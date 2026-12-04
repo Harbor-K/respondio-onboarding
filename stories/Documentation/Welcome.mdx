@@ -32,23 +32,23 @@ Components follow **atomic design**: small parts combine into bigger ones, and e
     <tr><td><b>Documentation</b></td><td>This page, and the Issue 1 fix: the problem, what changed and the trade-offs.</td></tr>
     <tr><td><b>Foundations</b></td><td>Tokens: colour, typography, spacing, radius and size.</td></tr>
     <tr><td><b>Atoms</b></td><td>The smallest parts: Button, Badge, Checkbox, ChannelIcon, Icon, ProgressBar.</td></tr>
-    <tr><td><b>Molecules</b></td><td>Atoms combined into one job: ChannelCard, PathOption, StepProgress, SetupAlert, ChecklistTask, NavItem.</td></tr>
-    <tr><td><b>Organisms</b></td><td>Sections of a screen: PathPicker, RequirementChecklist, and the app frame (nav rail, trial banner, settings menu, Meta window stand-in).</td></tr>
+    <tr><td><b>Molecules</b></td><td>Atoms combined into one job: ChannelCard (also the selectable answers to the first question), SetupAlert, ChecklistTask, NavItem.</td></tr>
+    <tr><td><b>Organisms</b></td><td>Sections of a screen: RequirementChecklist, and the app frame (nav rail, trial banner, settings menu, a mock of Meta's pop-up).</td></tr>
     <tr><td><b>Templates</b></td><td>Page layouts without content: the app layout and the Workspace settings layout.</td></tr>
-    <tr><td><b>Pages</b></td><td>Real screens: <b>Before</b> (today's flow) and <b>After</b> (the fix), step by step.</td></tr>
+    <tr><td><b>Pages</b></td><td>Real screens: <b>Before</b> (today's flow) and <b>After</b> (the fix), step by step, ending in the first conversation in the Inbox.</td></tr>
     <tr><td><b>Configure your project</b>, <b>Example</b></td><td>Storybook's own starter pages, kept for reference.</td></tr>
   </tbody>
 </table>
 
 ### The five core components of the fix
 
-Task 2 asks for 3–5 reusable components. These five carry the fix; the rest are supporting parts and the app frame.
+Task 2 asks for 3–5 reusable components. These five carry the fix, and no new component was added for it: the question's two answers are a state of ChannelCard. The rest are supporting parts and the app frame.
 
 1. **Button** (atom): every action, with hover, focus, pressed, loading and disabled states.
-2. **Checkbox** (atom): a requirement the user confirms, with its reason read out by screen readers.
-3. **PathOption** (molecule): one answer to "How do you use WhatsApp today?".
-4. **StepProgress** (molecule): where the user is in the three steps, including a failed step.
-5. **SetupAlert** (molecule): the result after Meta's step, with the reason and what to do next.
+2. **Badge** (atom): short labels such as "Recommended for you" and "Connected".
+3. **ChannelCard** (molecule): a channel in the catalog, or, in its selectable state, one answer to "How do you talk to customers right now?".
+4. **RequirementChecklist** (organism): the checks for the chosen path, each with a one-line fix while it's unchecked. "Continue to Meta" stays locked until all are ticked.
+5. **SetupAlert** (molecule): the result after Meta's step. A failure gives one reason, at most two steps and one button; only success uses the accent colour.
 
 ## Using the components
 
@@ -61,12 +61,12 @@ import { ConnectWhatsAppPage, Button, SetupAlert } from '../components';
 ```sh
 npm install
 npm run storybook    # http://localhost:6006
-npm run dev          # prototype at http://localhost:5173/improved-step/
+npm run dev          # prototype at http://localhost:5173/improved-step/ (add ?outcome=fail or ?outcome=success)
 ```
 
 ## Principles
 
-- **Ask about the user, not the product.** One question about how they use WhatsApp picks the setup path.
+- **Ask about the user, not the product.** One question about how they talk to customers picks the setup path, and the reason is shown next to it. It's a plain rule, not AI.
 - **Check before, explain after.** Say what's needed before Meta's pop-up, and what happened after it.
 - **Tokens only.** No fixed colours, sizes or spacing inside components.
 - **Accessible by default.** Real buttons, radios and checkboxes, a visible focus ring, results announced with `role="alert"` or `role="status"`, 44px main actions on phones.

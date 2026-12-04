@@ -12,9 +12,12 @@ const meta = preview.meta({
 });
 
 export const Error = meta.story({
-  args: { tone: 'error', ...RESULTS.coexistence.failed },
-  play: async ({ canvas }) => {
-    await expect(canvas.getByRole('alert')).toHaveTextContent('older than version 2.24.17');
+  args: { tone: 'error', ...RESULTS.failed },
+  play: async ({ args, canvas, userEvent }) => {
+    await expect(canvas.getByRole('alert')).toHaveTextContent('expired');
+    await expect(canvas.getAllByRole('button')).toHaveLength(1);
+    await userEvent.click(canvas.getByRole('button', { name: 'Try again' }));
+    await expect(args.onAction).toHaveBeenCalledTimes(1);
   },
 });
 export const Success = meta.story({

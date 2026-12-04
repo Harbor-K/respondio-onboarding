@@ -4,12 +4,13 @@ Components for the improved "connect WhatsApp" step (Issue 1 fix), organised by 
 
 ```
 atoms/       Button, Badge, Checkbox, ChannelIcon, Icon, ProgressBar
-molecules/   PathOption, StepProgress, SetupAlert, ChannelCard, ChecklistTask, NavItem
-organisms/   PathPicker, RequirementChecklist, NavRail, TrialBanner, SettingsSidebar, MetaWindow
+molecules/   ChannelCard, SetupAlert, ChecklistTask, NavItem
+organisms/   RequirementChecklist, NavRail, TrialBanner, SettingsSidebar, MetaWindow (mock of Meta's pop-up)
 templates/   AppLayout, SettingsLayout
-pages/       OnboardingPage, CatalogPage (before), BeforeResultPage (before), ConnectWhatsAppPage (after)
+pages/       OnboardingPage, CatalogPage (before), BeforeResultPage (before), ConnectWhatsAppPage (after), InboxPage (after)
 styles.css   styles for all levels (imports tokens/tokens.css)
-data.js      illustrative copy and the WhatsApp requirements for each path
+data.js      illustrative copy, the question's answers, the two paths and their checks
+analytics.js track(event, props): logs measurement events to the console
 index.js     exports everything
 ```
 
@@ -18,12 +19,12 @@ index.js     exports everything
 | Component | Level | What it does | States in Storybook |
 |---|---|---|---|
 | `Button` | atom | Every action | primary, hover, focus, pressed, secondary, tertiary, small, large, loading, disabled |
-| `Checkbox` | atom | A requirement the user confirms | unchecked, hover, focus, checked, disabled |
-| `PathOption` | molecule | One answer to "How do you use WhatsApp today?" | default, hover, focus, selected, recommended |
-| `StepProgress` | molecule | Where the user is in the three steps | first, second, failed, completed |
-| `SetupAlert` | molecule | The result after Meta's step | error, success, info, warning |
+| `Badge` | atom | Short labels: "Recommended for you", "Connected" | info, success, warning, danger, neutral, with icon |
+| `ChannelCard` | molecule | A channel in the catalog, or (selectable) one answer to "How do you talk to customers right now?" | default, hover, badge, recommended, connected, disabled, selectable, selected, focus |
+| `RequirementChecklist` | organism | The checks for the chosen path; each unchecked item shows a one-line fix | empty, partial, all checked, loading, new-number path |
+| `SetupAlert` | molecule | The result after Meta's step | error (one reason, one button), success, info, warning |
 
-The other parts (badges, icons, the app frame) make the screens read like the real product.
+No new component was added for the question: its answers are ChannelCard's selectable state. Checkbox is an atom inside RequirementChecklist. The other parts (icons, the app frame, the Meta mock) make the screens read like the real product.
 
 ## Use
 

@@ -142,32 +142,44 @@ Ranked by reach × severity × business impact. **Fixing in Task 2: Issue 1**, t
 
 ## Task 2 · Prototype and components
 
-> **TL;DR** Instead of choosing between two Meta product names, the user answers one question about how they use WhatsApp today. The answer picks the path, a short check runs before Meta's pop-up, and the result says what happened and what to do next.
-> **Try it:** [prototype](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/) (desktop and mobile) · [Storybook](https://harbor-k.github.io/respondio-onboarding/)
+> **TL;DR** Instead of choosing between two Meta product names, the user answers one question: how do you talk to customers right now? The answer recommends a path and shows why, a short check with fixes runs before Meta's pop-up, and the result either gives one reason and one button, or leads to a test message and the first conversation.
+> **Try it:** [prototype](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/) · [ends in a failure](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=fail) · [ends in success](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=success) · [Storybook](https://harbor-k.github.io/respondio-onboarding/)
 
 ### Before and after
 
-<p><img src="docs/task2/before-catalog.png" width="49%" alt="Before: the channel catalog with ten equal cards, including WhatsApp Business Platform (API) and WhatsApp Cloud API."> <img src="docs/task2/after-1-choose.png" width="49%" alt="After: Connect WhatsApp, step 1 of 3. The question 'How do you use WhatsApp with customers today?' with two answers: already in the WhatsApp Business app, or a new number."></p>
+<p><img src="docs/task2/before-catalog.png" width="49%" alt="Before: the channel catalog with ten equal cards, including WhatsApp Business Platform (API) and WhatsApp Cloud API."> <img src="docs/task2/after-1-question.png" width="49%" alt="After: the question 'How do you talk to customers right now?' with two answers. 'In the WhatsApp Business app' is selected, and below it the recommendation 'Connect the app as it is' with the reason and a Continue button, next to the other path."></p>
 
-<p><img src="docs/task2/after-2-check.png" width="49%" alt="After, step 2: three requirements for the Coexistence path, checked before Meta's pop-up. Continue to Meta unlocks when all are ticked."> <img src="docs/task2/after-3-failed.png" width="49%" alt="After, step 3 failed: WhatsApp couldn't be connected, the likely reason, two next steps, Try again and Use a new number instead."></p>
+<p><img src="docs/task2/after-2-check.png" width="49%" alt="After: four checks for the Coexistence path before Meta's pop-up. Each unchecked item shows a one-line fix, and Continue to Meta is locked."> <img src="docs/task2/after-3-meta.png" width="49%" alt="After: a mock of Meta's pop-up, Connect WhatsApp to respond.io, over the checklist."></p>
+
+<p><img src="docs/task2/after-4-failed.png" width="49%" alt="After, failed: WhatsApp isn't connected yet. One reason (the code expired), two steps and one Try again button."> <img src="docs/task2/after-5-inbox.png" width="49%" alt="After, success: the Inbox with the test message and the reply, and 'Your first conversation is done'."></p>
 
 | Before | After | Components |
 |---|---|---|
-| Ten equal cards; two WhatsApp options named after Meta products. The WhatsApp Business app path is a small link. | One question about the user's situation picks **Coexistence** (keep the app and number) or the **API** (new number). Other channels stay one click away. | PathPicker, PathOption, ChannelCard |
-| Requirements only in the help centre. | Three checks for the chosen path before Meta's pop-up. | RequirementChecklist, Checkbox, Button |
-| "Continue to feature setup", worked or not. | A failed or connected result with the reason, next steps, and a switch to the other path. | SetupAlert, StepProgress |
+| Ten equal cards; two WhatsApp options named after Meta products. The WhatsApp Business app path is a small link. | One question recommends **Coexistence** (keep the app and number) or **a new number** (API), with the reason. The other path and other channels stay on the same screen. | ChannelCard (selectable), Badge, Button |
+| Requirements only in the help centre. | The checks for the chosen path (4 or 3), each with a one-line fix. "Continue to Meta" unlocks when all are ticked. | RequirementChecklist, Button |
+| "Continue to feature setup", worked or not. | A calm failure with one reason, two steps and **Try again** (back to Meta's step), or a success that leads to a test message and the first reply in the Inbox. | SetupAlert, Button |
+
+### How the prototype works
+
+- **Meta's step is a mock.** `?outcome=fail` or `?outcome=success` in the URL sets how it ends, so a session can show either without the participant seeing a switch. Without the parameter, the mock asks the reviewer.
+- **Before and After** are on the same page (the switch at the top).
+- **Events** from the Task 1 plan are logged to the browser console as `[event] <time> <name>`: `channel_option_selected`, `whatsapp_requirements_checked`, `meta_signup_started`, `meta_signup_abandoned`, `channel_connected`, `channel_connect_failed`, `first_reply_sent`.
+- **Reset:** an invisible button in the bottom-left corner (also reachable with Tab) starts the prototype again.
+- Checked at 360, 768 and 1280px wide.
 
 ### How it's built
 
 - **Tokens** (`tokens/tokens.css`): colour, type, spacing, radius and size, matched to respond.io's dark theme. I read the values from the live app's CSS variables (`--dls-*`) and computed styles, and noted the source variable next to each colour.
-- **Components** (`components/`): organised by atomic design, from atoms (Button, Checkbox) to pages. Five carry the fix: **Button, Checkbox, PathOption, StepProgress, SetupAlert**. The rest (badges, channel icons, nav rail, settings menu) make the prototype read like the real product.
+- **Components** (`components/`): organised by atomic design, from atoms (Button, Checkbox) to pages. Five carry the fix: **Button, Badge, ChannelCard, RequirementChecklist, SetupAlert**. No new component was added for the question; its answers are ChannelCard's selectable state. The rest (channel icons, nav rail, settings menu, the Meta mock) make the prototype read like the real product.
 - **Storybook:** one entry per component, with default, hover, focus, pressed, disabled, loading, completed and error states where they apply, and **Pages / Before** and **Pages / After** for each step.
 
 ### Main decisions and trade-offs
 
 - **A question instead of a recommended card.** It adds one click, but the answer decides the path. A user who already chats in the WhatsApp Business app isn't pushed into the API, where the number would stop working in the app.
+- **A rule, with its reason shown.** The recommendation is a plain rule, not AI, and says why. The other path stays on the same screen, so a user who disagrees can switch.
+- **Failure stays calm.** One reason, at most two steps, one button. Only the success screen uses the accent colour, because it's the goal.
 - **Check before, not only explain after.** The checklist is self-reported and can't verify the phone, so it lowers failures but doesn't remove them. The error state is still needed.
-- **Meta's pop-up stays as it is.** It's Meta's. The fix only changes respond.io's screens before and after it; in the prototype a stand-in dialog lets you choose how it ends.
+- **Meta's pop-up stays as it is.** It's Meta's. The fix only changes respond.io's screens before and after it; the prototype uses a mock of it.
 - **Stays in the checklist flow.** Connect Channel no longer opens Workspace settings in a new tab. That also helps Issue 2.
 - **Primary button colour.** I used respond.io's own dark-theme primary (#6BA4FF with black text, 8.38:1). An earlier draft used white on #1B70FF, which is 4.37:1 and fails WCAG 1.4.3.
 - **Real logos.** Channel logos come from Simple Icons so the catalog reads like the real one; the brands belong to their owners.
@@ -177,6 +189,7 @@ Ranked by reach × severity × business impact. **Fixing in Task 2: Issue 1**, t
 - Test the question with 5 trial users who already use the WhatsApp Business app: do they pick the right answer without help?
 - Check respond.io's Meta error codes: which failures are most common, and can each one be shown in plain words?
 - Add a "Not sure?" answer that explains the two paths in plain words.
+- Check the failure copy against real Meta errors. "The code expired" is an example, not from respond.io's data.
 - Measure with the plan in Task 1, comparing `meta_signup_completed` and `channel_connect_failed` for each `path`.
 
 ## Task 3 · Making it reusable

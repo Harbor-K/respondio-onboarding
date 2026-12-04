@@ -16,64 +16,69 @@ export const CATALOG = [
 
 export const OTHER_CHANNELS = CATALOG.filter((c) => !c.name.startsWith('WhatsApp'));
 
-export const WHATSAPP_PATHS = [
+// Screen 1: "How do you talk to customers right now?" Each answer recommends one path.
+export const SITUATIONS = [
   {
-    value: 'coexistence',
-    title: 'I already chat with customers in the WhatsApp Business app',
-    description: 'Connect the same number. You keep using the app on your phone, and new messages also arrive in respond.io.',
-    facts: ['Keep your number and the app', 'Customers see no change'],
-    pathName: 'WhatsApp Business app (Coexistence)',
+    value: 'app',
+    name: 'In the WhatsApp Business app',
+    description: 'I already reply to customers from the app on my phone.',
+    channel: 'whatsapp',
+    path: 'coexistence',
   },
   {
-    value: 'api',
-    title: 'I’ll use a new number, or one that isn’t on WhatsApp yet',
-    description: 'Connect it through the WhatsApp Business Platform (API). Best for teams that only reply from respond.io.',
-    facts: ['Replies only from respond.io', 'Verify the number by SMS or call'],
-    pathName: 'WhatsApp Business Platform (API)',
+    value: 'none',
+    name: 'Not on WhatsApp yet',
+    description: 'I don’t talk to customers on WhatsApp today.',
+    channel: 'calls',
+    path: 'api',
   },
 ];
 
+export const PATHS = {
+  coexistence: {
+    name: 'Connect the app as it is',
+    tech: 'Coexistence',
+    keeps: 'Keeps your number and chats. You can still reply from the app.',
+    reason: 'You chat with customers in the WhatsApp Business app, so we recommend this. Your number and chats stay as they are.',
+  },
+  api: {
+    name: 'Connect a new number',
+    tech: 'WhatsApp Business Platform (API)',
+    keeps: 'Needs a number that isn’t in a WhatsApp app. Replies only from respond.io.',
+    reason: 'You don’t use WhatsApp with customers yet, so we recommend a new number. Nothing on your phone changes.',
+  },
+};
+
+// Requirements from respond.io's help centre (README, Task 1, Issue 1 [Docs]).
+// Each item has a one-line fix that shows while it isn't ticked.
 export const REQUIREMENTS = {
   coexistence: [
-    { id: 'version', label: 'WhatsApp Business app is version 2.24.17 or later', help: 'Update it from the App Store or Google Play first.' },
-    { id: 'agent', label: 'No Meta Business Agent is set up on this number', help: 'Coexistence can’t be turned on while one is active.' },
-    { id: 'phone', label: 'You’ll open the app on your phone at least every 14 days', help: 'Coexistence needs the app to stay in use.' },
+    { id: 'version', label: 'WhatsApp Business app is version 2.24.17 or later', fix: 'Update WhatsApp Business from the App Store or Google Play, then come back.' },
+    { id: 'agent', label: 'No Meta Business Agent is turned on for this number', fix: 'Turn the Business Agent off first. Coexistence can’t start while it’s on.' },
+    { id: 'open', label: 'You’ll open the app at least once every 14 days', fix: 'Coexistence needs the app in use. If you can’t, connect a new number instead.' },
+    { id: 'otp', label: 'This number can get an SMS or a call', fix: 'Meta sends a code to this number. Keep the phone with you.' },
   ],
   api: [
-    { id: 'removed', label: 'This number isn’t used in a WhatsApp app', help: 'If it is, it stops working in the app once it’s connected here.' },
-    { id: 'otp', label: 'You can get an SMS or call on this number', help: 'Meta sends a code to verify it.' },
-    { id: 'name', label: 'Your display name matches your business', help: 'Meta can reject the names of people or generic words.' },
+    { id: 'removed', label: 'This number isn’t registered in a WhatsApp app', fix: 'Delete the account in WhatsApp on your phone first, or use another number.' },
+    { id: 'otp', label: 'This number can get an SMS or a call', fix: 'Meta sends a code to this number. Keep the phone with you.' },
+    { id: 'name', label: 'Your display name follows Meta’s rules', fix: 'Use your business name, not a person’s name or a generic word.' },
   ],
 };
 
 export const RESULTS = {
-  coexistence: {
-    failed: {
-      title: 'WhatsApp couldn’t be connected',
-      reason: 'Meta couldn’t link your WhatsApp Business app. The app on your phone may be older than version 2.24.17.',
-      steps: ['Update WhatsApp Business on your phone.', 'Come back here and select Try again.'],
-      actionLabel: 'Try again',
-      secondaryLabel: 'Use a new number instead',
-    },
-  },
-  api: {
-    failed: {
-      title: 'WhatsApp couldn’t be connected',
-      reason: 'This number is still registered in a WhatsApp app, so Meta stopped the setup.',
-      steps: ['Delete the account from WhatsApp on your phone, or use another number.', 'Come back here and select Try again.'],
-      actionLabel: 'Try again',
-      secondaryLabel: 'I use the WhatsApp Business app',
-    },
+  failed: {
+    title: 'WhatsApp isn’t connected yet',
+    reason: 'The verification code from Meta wasn’t entered before it expired.',
+    steps: ['Keep your phone with you.', 'Select Try again and enter the new code as soon as it arrives.'],
+    actionLabel: 'Try again',
   },
   success: {
     title: 'WhatsApp is connected',
-    reason: 'New WhatsApp messages now arrive in your respond.io Inbox.',
+    reason: 'Send yourself a test message to see how a customer conversation arrives in your Inbox.',
     actionLabel: 'Send a test message',
     secondaryLabel: 'Back to checklist',
   },
 };
-
-export const FLOW_STEPS = ['Your WhatsApp', 'Check', 'Connect'];
 
 export const ONBOARDING_TASKS = [
   { id: 'channels', title: 'Connect Channels to unify messaging and calls' },

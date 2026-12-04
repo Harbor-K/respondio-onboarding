@@ -4,39 +4,41 @@ import { Button } from '../atoms/Button';
 import { Checkbox } from '../atoms/Checkbox';
 
 /**
- * What the user needs before Meta's pop-up, checked before setup starts.
- * The start button unlocks only when every item is ticked.
+ * What the user needs before Meta's pop-up. The start button stays locked until every item
+ * is ticked, and each item that isn't ticked shows how to fix it in one line.
  *
  * @param {object} props
  * @param {string} [props.title='Before you connect']
  * @param {string} [props.intro] Short line under the title.
- * @param {{ id: string, label: string, help?: string }[]} props.items
+ * @param {{ id: string, label: string, fix: string }[]} props.items
  * @param {string[]} [props.defaultChecked=[]] Ids that start ticked.
  * @param {string} [props.startLabel='Continue to Meta']
- * @param {boolean} [props.loading=false] Start button shows a spinner (Meta's window is opening).
+ * @param {boolean} [props.loading=false] Start button shows a spinner while Meta's window opens.
+ * @param {(checkedIds: string[]) => void} [props.onChange]
  * @param {() => void} [props.onStart]
  * @param {() => void} [props.onBack]
  */
 export const RequirementChecklist = ({
   title = 'Before you connect',
-  intro = 'Check these first. Each one can stop the Meta step.',
+  intro = 'Check each one. If something isn’t ready yet, fix it first, then come back.',
   items,
   defaultChecked = [],
   startLabel = 'Continue to Meta',
   loading = false,
+  onChange,
   onStart,
   onBack,
 }) => {
   const [checked, setChecked] = useState(() => new Set(defaultChecked));
-  const toggle = (id, on) =>
-    setChecked((prev) => {
-      const next = new Set(prev);
-      if (on) next.add(id);
-      else next.delete(id);
-      return next;
-    });
-  const ready = items.every((it) => checked.has(it.id));
+  const toggle = (id, on) => {
+    const next = new Set(checked);
+    if (on) next.add(id);
+    else next.delete(id);
+    setChecked(next);
+    onChange?.([...next]);
+  };
   const done = items.filter((it) => checked.has(it.id)).length;
+  const ready = done === items.length;
 
   return (
     <section className="rio-checklist" aria-labelledby="rio-checklist-title">
@@ -47,12 +49,19 @@ export const RequirementChecklist = ({
       <ul className="rio-checklist__list">
         {items.map((it) => (
           <li key={it.id}>
-            <Checkbox label={it.label} description={it.help} checked={checked.has(it.id)} onChange={(on) => toggle(it.id, on)} />
+            <Checkbox
+              label={it.label}
+              description={checked.has(it.id) ? undefined : `Not yet? ${it.fix}`}
+              checked={checked.has(it.id)}
+              onChange={(on) => toggle(it.id, on)}
+            />
           </li>
         ))}
       </ul>
       <footer className="rio-checklist__foot">
-        <span className="rio-checklist__count" aria-live="polite">{done} of {items.length} checked</span>
+        <span className="rio-checklist__count" aria-live="polite">
+          {ready ? 'All set. You can start.' : `${done} of ${items.length} ready`}
+        </span>
         <div className="rio-checklist__actions">
           {onBack && <Button variant="tertiary" onClick={onBack}>Back</Button>}
           <Button disabled={!ready} loading={loading} onClick={onStart}>{startLabel}</Button>

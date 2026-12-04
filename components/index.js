@@ -1,4 +1,5 @@
 // Everything a screen needs, grouped by atomic design level.
+// The five core components of the fix: Button, Badge, ChannelCard, RequirementChecklist, SetupAlert.
 import '../tokens/tokens.css';
 import './styles.css';
 
@@ -13,13 +14,10 @@ export { ProgressBar } from './atoms/ProgressBar';
 export { ChannelCard } from './molecules/ChannelCard';
 export { ChecklistTask } from './molecules/ChecklistTask';
 export { NavItem } from './molecules/NavItem';
-export { PathOption } from './molecules/PathOption';
 export { SetupAlert } from './molecules/SetupAlert';
-export { StepProgress } from './molecules/StepProgress';
 // Organisms
 export { MetaWindow } from './organisms/MetaWindow';
 export { NavRail } from './organisms/NavRail';
-export { PathPicker } from './organisms/PathPicker';
 export { RequirementChecklist } from './organisms/RequirementChecklist';
 export { SettingsSidebar } from './organisms/SettingsSidebar';
 export { TrialBanner } from './organisms/TrialBanner';
@@ -30,4 +28,6 @@ export { SettingsLayout } from './templates/SettingsLayout';
 export { BeforeResultPage } from './pages/BeforeResultPage';
 export { CatalogPage } from './pages/CatalogPage';
 export { ConnectWhatsAppPage } from './pages/ConnectWhatsAppPage';
+export { InboxPage } from './pages/InboxPage';
 export { OnboardingPage } from './pages/OnboardingPage';
+export { track } from './analytics';
