@@ -140,10 +140,19 @@ Ranked by reach × severity × business impact. **Fixing in Task 2: Issue 1**, t
 
 **Limits.** One evaluator; reviews show where people struggle, not how often; docs can differ from the live UI.
 
-## Task 2 · Prototype and components
+## Task 2 · Build the improvement
 
 > **TL;DR** Instead of choosing between two Meta product names, the user answers one question: how do you talk to customers right now? The answer recommends a path and shows why, a short check with fixes runs before Meta's pop-up, and the result either gives one reason and one button, or leads to a test message and the first conversation.
+>
 > **Try it:** [prototype](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/) · [ends in a failure](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=fail) · [ends in success](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=success) · [Storybook](https://harbor-k.github.io/respondio-onboarding/)
+
+<table>
+<tr><th align="left">Asked for</th><th align="left" width="2000">Where</th></tr>
+<tr><td>Clickable prototype of the fixed step</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Prototype</a> · checklist → connect WhatsApp → Meta → result → Inbox, with a Before/After switch at the top</td></tr>
+<tr><td>Design tokens in one place</td><td><a href="tokens/tokens.css"><code>tokens/tokens.css</code></a> · colour, type, spacing, radius and size</td></tr>
+<tr><td>3–5 reusable components</td><td><a href="components/"><code>components/</code></a> · <b>Button, Badge, ChannelCard, RequirementChecklist, SetupAlert</b></td></tr>
+<tr><td>Storybook with each component's states</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Storybook</a> · one entry per component, plus <b>Pages / Before</b> and <b>Pages / After</b></td></tr>
+</table>
 
 ### Before and after
 
@@ -153,25 +162,13 @@ Ranked by reach × severity × business impact. **Fixing in Task 2: Issue 1**, t
 
 <p><img src="docs/task2/after-4-failed.png" width="49%" alt="After, failed: WhatsApp isn't connected yet. One reason (the code expired), two steps and one Try again button."> <img src="docs/task2/after-5-inbox.png" width="49%" alt="After, success: the Inbox with the test message and the reply, and 'Your first conversation is done'."></p>
 
-| Before | After | Components |
-|---|---|---|
-| Ten equal cards; two WhatsApp options named after Meta products. The WhatsApp Business app path is a small link. | One question recommends **Coexistence** (keep the app and number) or **a new number** (API), with the reason. The other path and other channels stay on the same screen. | ChannelCard (selectable), Badge, Button |
-| Requirements only in the help centre. | The checks for the chosen path (4 or 3), each with a one-line fix. "Continue to Meta" unlocks when all are ticked. | RequirementChecklist, Button |
-| "Continue to feature setup", worked or not. | A calm failure with one reason, two steps and **Try again** (back to Meta's step), or a success that leads to a test message and the first reply in the Inbox. | SetupAlert, Button |
+<sub>Top left: before. The rest: after, in order (question → check → Meta's pop-up → failure or first conversation).</sub>
 
-### How the prototype works
-
-- **Meta's step is a mock.** `?outcome=fail` or `?outcome=success` in the URL sets how it ends, so a session can show either without the participant seeing a switch. Without the parameter, the mock asks the reviewer.
-- **Before and After** are on the same page (the switch at the top).
-- **Events** from the Task 1 plan are logged to the browser console as `[event] <time> <name>`: `channel_option_selected`, `whatsapp_requirements_checked`, `meta_signup_started`, `meta_signup_abandoned`, `channel_connected`, `channel_connect_failed`, `first_reply_sent`.
-- **Reset:** an invisible button in the bottom-left corner (also reachable with Tab) starts the prototype again.
-- Checked at 360, 768 and 1280px wide.
-
-### How it's built
-
-- **Tokens** (`tokens/tokens.css`): colour, type, spacing, radius and size, matched to respond.io's dark theme. I read the values from the live app's CSS variables (`--dls-*`) and computed styles, and noted the source variable next to each colour.
-- **Components** (`components/`): organised by atomic design, from atoms (Button, Checkbox) to pages. Five carry the fix: **Button, Badge, ChannelCard, RequirementChecklist, SetupAlert**. No new component was added for the question; its answers are ChannelCard's selectable state. The rest (channel icons, nav rail, settings menu, the Meta mock) make the prototype read like the real product.
-- **Storybook:** one entry per component, with default, hover, focus, pressed, disabled, loading, completed and error states where they apply, and **Pages / Before** and **Pages / After** for each step.
+| | Before | After | Why |
+|---|---|---|---|
+| **Choose** | Ten equal cards; two WhatsApp options named after Meta products. The WhatsApp Business app path is a small link. | One question recommends **Coexistence** (keep the app and number) or **a new number** (API), with the reason. The other path and other channels stay on the same screen. | The persona knows how she talks to customers, not Meta's product names. A wrong pick can stop the number working in the app `[Docs]`. |
+| **Check** | Requirements only in the help centre. | The checks for the chosen path (4 or 3), each with a one-line fix. "Continue to Meta" unlocks when all are ticked. | A missing requirement otherwise only shows up as a failure inside Meta's pop-up `[Docs]`. |
+| **Result** | "Continue to feature setup", worked or not. | A calm failure with one reason, two steps and **Try again** (back to Meta's step), or a success that leads to a test message and the first reply in the Inbox. | A failed sign-up gave no reason `[Docs]`, and the trial only pays off with a first conversation. |
 
 ### Main decisions and trade-offs
 
@@ -181,6 +178,7 @@ Ranked by reach × severity × business impact. **Fixing in Task 2: Issue 1**, t
 - **Check before, not only explain after.** The checklist is self-reported and can't verify the phone, so it lowers failures but doesn't remove them. The error state is still needed.
 - **Meta's pop-up stays as it is.** It's Meta's. The fix only changes respond.io's screens before and after it; the prototype uses a mock of it.
 - **Stays in the checklist flow.** Connect Channel no longer opens Workspace settings in a new tab. That also helps Issue 2.
+- **No new component for the question.** Its answers are ChannelCard's selectable state, so the set stays at five.
 - **Primary button colour.** I used respond.io's own dark-theme primary (#6BA4FF with black text, 8.38:1). An earlier draft used white on #1B70FF, which is 4.37:1 and fails WCAG 1.4.3.
 - **Real logos.** Channel logos come from Simple Icons so the catalog reads like the real one; the brands belong to their owners.
 
@@ -191,6 +189,20 @@ Ranked by reach × severity × business impact. **Fixing in Task 2: Issue 1**, t
 - Add a "Not sure?" answer that explains the two paths in plain words.
 - Check the failure copy against real Meta errors. "The code expired" is an example, not from respond.io's data.
 - Measure with the plan in Task 1, comparing `meta_signup_completed` and `channel_connect_failed` for each `path`.
+
+<details>
+<summary>How the prototype works and how it's built</summary>
+
+- **Meta's step is a mock.** `?outcome=fail` or `?outcome=success` in the URL sets how it ends, so a session can show either without the participant seeing a switch. Without the parameter, the mock asks the reviewer.
+- **Before and After** are on the same page (the switch at the top).
+- **Events** from the Task 1 plan are logged to the browser console as `[event] <time> <name>`: `channel_option_selected`, `whatsapp_requirements_checked`, `meta_signup_started`, `meta_signup_abandoned`, `channel_connected`, `channel_connect_failed`, `first_reply_sent`.
+- **Reset:** an invisible button in the bottom-left corner (also reachable with Tab) starts the prototype again.
+- Checked at 360, 768 and 1280px wide.
+- **Tokens** (`tokens/tokens.css`): matched to respond.io's dark theme. I read the values from the live app's CSS variables (`--dls-*`) and computed styles, and noted the source variable next to each colour.
+- **Components** (`components/`): organised by atomic design, from atoms (Button, Checkbox) to pages. Five carry the fix: Button, Badge, ChannelCard, RequirementChecklist, SetupAlert. The rest (channel icons, nav rail, settings menu, the Meta mock) make the prototype read like the real product.
+- **Storybook:** default, hover, focus, pressed, disabled, loading, completed and error states where they apply.
+
+</details>
 
 ## Task 3 · Making it reusable
 
