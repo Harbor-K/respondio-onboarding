@@ -105,15 +105,14 @@ _Adoption plan to be written:_ how another team starts, gets updates and request
 
 How I'm using the five days, from finding the problem to making the fix reusable.
 
-<img src="docs/roadmap.svg" width="100%" alt="Five-day plan: Thu 3 first interview and setup, Fri 4 Task 1 find, Sat 5 Task 2 system, Sun 6 Task 2 build, Mon 7 Task 3 reuse and submit.">
+<img src="docs/roadmap.svg" width="100%" alt="Five-day plan: Thu 3 first interview and setup, Fri 4 Task 1 find, Sat 5 to Sun 6 Task 2 build (tokens, components, prototype, a user test with 1 person), Mon 7 Task 3 reuse and submit.">
 
 <table>
 <tr><th align="left">Day</th><th align="left" width="1000">Decision</th><th align="left" width="1000">AI use</th></tr>
-<tr><td>Thu&nbsp;3&nbsp;Dec</td><td>Set up Storybook and the deploy first, so every later step is live</td><td>Claude Code set up the repo, Storybook and the GitHub Pages deploy</td></tr>
-<tr><td>Fri&nbsp;4&nbsp;Dec</td><td>Fix Issue 1 (channel connection): it blocks the first reply</td><td>Claude for research and visuals; every claim tagged and linked to a source</td></tr>
-<tr><td>Sat&nbsp;5&nbsp;Dec</td><td>–</td><td>–</td></tr>
-<tr><td>Sun&nbsp;6&nbsp;Dec</td><td>–</td><td>–</td></tr>
-<tr><td>Mon&nbsp;7&nbsp;Dec</td><td>–</td><td>–</td></tr>
+<tr><td>Thu&nbsp;3&nbsp;Dec<br>Setup</td><td>Set up Storybook and the deploy first, so every later step is live</td><td>Claude Code set up the repo, Storybook and the GitHub Pages deploy</td></tr>
+<tr><td>Fri&nbsp;4&nbsp;Dec<br>Task&nbsp;1&nbsp;·&nbsp;Find</td><td>Fix Issue 1 (channel connection): it blocks the first reply</td><td>Claude for research and visuals; every claim tagged and linked to a source</td></tr>
+<tr><td>Sat&nbsp;5&#8288;–&#8288;Sun&nbsp;6&nbsp;Dec<br>Task&nbsp;2&nbsp;·&nbsp;Build</td><td>–</td><td>–</td></tr>
+<tr><td>Mon&nbsp;7&nbsp;Dec<br>Task&nbsp;3&nbsp;·&nbsp;Reuse</td><td>–</td><td>–</td></tr>
 <tr><td><b>If&nbsp;shipped</b></td><td colspan="2">Release behind a feature flag as an A/B test, measure the funnel for a few weeks, then keep or iterate based on the result.</td></tr>
 </table>
 
