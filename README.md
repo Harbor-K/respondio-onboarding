@@ -1,4 +1,4 @@
-# respond.io Onboarding Redesign
+# respond.io Onboarding Revamp
 
 Product Designer assessment for respond.io.
 
@@ -29,7 +29,7 @@ Product Designer assessment for respond.io.
 
 ### Issue 1 · Channel connection: users can't tell which WhatsApp to pick, and when the Meta step fails they don't know why
 
-<img src="docs/issue-1.svg" width="100%" alt="Issue 1 as cards, in the order users meet them. Channel catalog, too many choices: 10+ channel cards, WhatsApp split into two options with no start-here pick (observed); fix: recommend one WhatsApp to start. Connect screen, no check before you start: requirements live only in the help centre (docs); fix: check requirements before starting. Meta pop-up, setup fails without a reason: the only signal is a Continue to feature setup button, the reason is in Meta Business Suite (docs); fix: show the reason and a next step. Then who is affected and why it matters.">
+<img src="docs/issue-1.svg" width="100%" alt="Issue 1 as cards, in the order users meet them. Channel catalog, too many choices: 10+ channel cards, WhatsApp split into two options with no start-here pick (observed); fix: recommend one WhatsApp to start. Connect screen, no check before you start: requirements live only in the help centre (docs); fix: check requirements before starting. Meta pop-up, setup fails without a reason: the only signal is a Continue to feature setup button, the reason is in Meta Business Suite (docs); fix: show the reason and a next step.">
 
 <details>
 <summary>Issue 1 in full (table)</summary>

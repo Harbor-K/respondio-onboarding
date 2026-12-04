@@ -1,69 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="759" viewBox="0 0 800 759" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><defs><linearGradient id="cardfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#151518"/><stop offset="100%" stop-color="#0E0E10"/></linearGradient><radialGradient id="cardglow" cx="50%" cy="0%" r="70%"><stop offset="0%" stop-color="#1B70FF" stop-opacity="0.16"/><stop offset="100%" stop-color="#1B70FF" stop-opacity="0"/></radialGradient><linearGradient id="pill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F4F7FF"/><stop offset="100%" stop-color="#B9CBFF"/></linearGradient><linearGradient id="pillred" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF1F1"/><stop offset="100%" stop-color="#FFB9B9"/></linearGradient><radialGradient id="pillglow"><stop offset="0%" stop-color="#1B70FF" stop-opacity="0.40"/><stop offset="100%" stop-color="#1B70FF" stop-opacity="0"/></radialGradient><filter id="pillshadow" x="-20%" y="-50%" width="140%" height="200%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1B70FF" flood-opacity="0.40"/></filter></defs>
-<rect width="800" height="759" fill="#000000"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><defs><linearGradient id="cardfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#151518"/><stop offset="100%" stop-color="#0E0E10"/></linearGradient><radialGradient id="cardglow" cx="50%" cy="0%" r="70%"><stop offset="0%" stop-color="#1B70FF" stop-opacity="0.16"/><stop offset="100%" stop-color="#1B70FF" stop-opacity="0"/></radialGradient><linearGradient id="pill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F4F7FF"/><stop offset="100%" stop-color="#B9CBFF"/></linearGradient><linearGradient id="pillred" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF1F1"/><stop offset="100%" stop-color="#FFB9B9"/></linearGradient><radialGradient id="pillglow"><stop offset="0%" stop-color="#1B70FF" stop-opacity="0.40"/><stop offset="100%" stop-color="#1B70FF" stop-opacity="0"/></radialGradient><filter id="pillshadow" x="-20%" y="-50%" width="140%" height="200%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1B70FF" flood-opacity="0.40"/></filter></defs>
+<rect width="800" height="500" fill="#000000"/>
 <rect x="0.5" y="0.5" width="393.5" height="295.5" rx="16" fill="url(#cardfill)" stroke="#2C2C30"/>
 <rect x="0" y="0" width="394" height="296" rx="16" fill="url(#cardglow)"/>
 <rect x="406" y="0.5" width="393.5" height="295.5" rx="16" fill="url(#cardfill)" stroke="#2C2C30"/>
 <rect x="406" y="0" width="394" height="296" rx="16" fill="url(#cardglow)"/>
 <text x="24.0" y="40.0" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">CHANNEL CATALOG</text>
 <text x="24.0" y="66.0" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.2">Too many choices</text>
-<text x="24.0" y="90.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">10+ channel cards appear at once. WhatsApp is split into</text>
-<text x="24.0" y="109.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">two options, with no “start here” pick. [Observed]</text>
+<text x="24.0" y="90.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">10+ channels at once. WhatsApp is split in two, with no</text>
+<text x="24.0" y="109.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">“start here”. [Observed]</text>
 <ellipse cx="197.0" cy="191.0" rx="193.0" ry="85.0" fill="url(#pillglow)"/>
 <rect x="24.0" y="136.0" width="243.8" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
 <rect x="26.0" y="138.0" width="239.8" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
 <circle cx="44.0" cy="151.0" r="7" fill="#F5B83D"/>
 <text x="44.0" y="155.0" font-size="10" font-weight="700" fill="#0E1330" text-anchor="middle">?</text>
 <text x="56.0" y="155.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">WhatsApp Business Platform (API)</text>
-<rect x="275.8" y="136.0" width="66.0" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="277.8" y="138.0" width="62.0" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<text x="289.8" y="155.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">TikTok</text>
 <rect x="24.0" y="176.0" width="165.4" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
 <rect x="26.0" y="178.0" width="161.4" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
 <circle cx="44.0" cy="191.0" r="7" fill="#F5B83D"/>
 <text x="44.0" y="195.0" font-size="10" font-weight="700" fill="#0E1330" text-anchor="middle">?</text>
 <text x="56.0" y="195.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">WhatsApp Cloud API</text>
-<rect x="197.4" y="176.0" width="81.5" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="199.4" y="178.0" width="77.5" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<text x="211.4" y="195.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Telegram</text>
-<rect x="287.0" y="176.0" width="59.0" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="289.0" y="178.0" width="55.0" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<text x="301.0" y="195.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Viber</text>
-<rect x="24.0" y="216.0" width="152.1" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="26.0" y="218.0" width="148.1" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<text x="38.0" y="235.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Facebook Messenger</text>
-<rect x="184.1" y="216.0" width="54.4" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="186.1" y="218.0" width="50.4" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<text x="198.1" y="235.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">LINE</text>
-<rect x="246.5" y="216.0" width="68.6" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="248.5" y="218.0" width="64.6" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<text x="260.5" y="235.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">+ more</text>
+<rect x="197.4" y="176.0" width="66.0" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
+<rect x="199.4" y="178.0" width="62.0" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
+<text x="211.4" y="195.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">TikTok</text>
+<rect x="271.5" y="176.0" width="81.5" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
+<rect x="273.5" y="178.0" width="77.5" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
+<text x="285.5" y="195.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Telegram</text>
+<rect x="24.0" y="216.0" width="68.6" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
+<rect x="26.0" y="218.0" width="64.6" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
+<text x="38.0" y="235.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">+ more</text>
 <text x="430.0" y="40.0" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">CONNECT SCREEN</text>
 <text x="430.0" y="66.0" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.2">No check before you start</text>
-<text x="430.0" y="90.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">Requirements live only in the help centre, so users find</text>
-<text x="430.0" y="109.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">them after a failed try. [Docs]</text>
-<ellipse cx="603.0" cy="191.0" rx="193.0" ry="86.0" fill="url(#pillglow)"/>
-<rect x="430.0" y="136.0" width="285.1" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="432.0" y="138.0" width="281.1" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<rect x="444.0" y="145.0" width="12" height="12" rx="3" fill="none" stroke="#0E1330" stroke-width="1.5"/>
-<text x="462.0" y="155.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Number removed from the WhatsApp app</text>
-<rect x="430.0" y="176.0" width="163.6" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="432.0" y="178.0" width="159.6" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<rect x="444.0" y="185.0" width="12" height="12" rx="3" fill="none" stroke="#0E1330" stroke-width="1.5"/>
-<text x="462.0" y="195.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Can receive the OTP</text>
-<rect x="430.0" y="216.0" width="231.0" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
-<rect x="432.0" y="218.0" width="227.0" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
-<rect x="444.0" y="225.0" width="12" height="12" rx="3" fill="none" stroke="#0E1330" stroke-width="1.5"/>
-<text x="462.0" y="235.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Display name follows Meta rules</text>
+<text x="430.0" y="90.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">Requirements are only in the help centre. [Docs]</text>
+<ellipse cx="603.0" cy="172.0" rx="193.0" ry="86.0" fill="url(#pillglow)"/>
+<rect x="430.0" y="117.0" width="285.1" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
+<rect x="432.0" y="119.0" width="281.1" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
+<rect x="444.0" y="126.0" width="12" height="12" rx="3" fill="none" stroke="#0E1330" stroke-width="1.5"/>
+<text x="462.0" y="136.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Number removed from the WhatsApp app</text>
+<rect x="430.0" y="157.0" width="163.6" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
+<rect x="432.0" y="159.0" width="159.6" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
+<rect x="444.0" y="166.0" width="12" height="12" rx="3" fill="none" stroke="#0E1330" stroke-width="1.5"/>
+<text x="462.0" y="176.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Can receive the OTP</text>
+<rect x="430.0" y="197.0" width="231.0" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
+<rect x="432.0" y="199.0" width="227.0" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
+<rect x="444.0" y="206.0" width="12" height="12" rx="3" fill="none" stroke="#0E1330" stroke-width="1.5"/>
+<text x="462.0" y="216.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Display name follows Meta rules</text>
 <text x="24" y="272" font-size="12.5" fill="#8DB6FF"><tspan font-weight="600">Fix:</tspan> recommend one WhatsApp to start</text>
 <text x="430" y="272" font-size="12.5" fill="#8DB6FF"><tspan font-weight="600">Fix:</tspan> check requirements before starting</text>
 <rect x="0.5" y="308" width="799" height="192" rx="16" fill="url(#cardfill)" stroke="#2C2C30"/>
 <rect x="0" y="308" width="800" height="192" rx="16" fill="url(#cardglow)"/>
 <text x="24.0" y="348.0" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">META POP-UP</text>
 <text x="24.0" y="374.0" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.2">Setup fails without a reason</text>
-<text x="24.0" y="398.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">When the Meta step fails, the only signal is a “Continue to</text>
-<text x="24.0" y="417.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">feature setup” button instead of “Finish”. The reason has to</text>
-<text x="24.0" y="436.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">be found in Meta Business Suite. [Docs]</text>
-<text x="24" y="469" font-size="12.5" fill="#8DB6FF"><tspan font-weight="600">Fix:</tspan> show the reason and a next step</text>
+<text x="24.0" y="398.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">A failed Meta step only shows “Continue to feature setup”.</text>
+<text x="24.0" y="417.0" font-size="12.5" font-weight="400" fill="#A3A3A7" text-anchor="start">The reason is in Meta Business Suite. [Docs]</text>
+<text x="24" y="450" font-size="12.5" fill="#8DB6FF"><tspan font-weight="600">Fix:</tspan> show the reason and a next step</text>
 <ellipse cx="598.0" cy="411.0" rx="188.0" ry="75.0" fill="url(#pillglow)"/>
 <rect x="481.2" y="366.0" width="88.1" height="30" rx="15.0" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.2" filter="url(#pillshadow)"/>
 <rect x="483.2" y="368.0" width="84.1" height="13.0" rx="13.0" fill="#FFFFFF" fill-opacity="0.35"/>
@@ -78,20 +67,4 @@
 <circle cx="522.1" cy="441.0" r="7" fill="#FF5C5C"/>
 <text x="522.1" y="445.0" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">!</text>
 <text x="534.1" y="445.5" font-size="12" font-weight="500" fill="#0E1330" text-anchor="start">Continue to feature setup</text>
-<text x="598.0" y="476.0" font-size="11" font-weight="500" fill="#FF5C5C" text-anchor="middle">no reason shown, no next step</text>
-<rect x="406" y="512" width="393.5" height="183" rx="16" fill="url(#cardfill)" stroke="#2C2C30"/>
-<rect x="406" y="512" width="394" height="183" rx="16" fill="url(#cardglow)"/>
-<rect x="0.5" y="512" width="393.5" height="183" rx="16" fill="url(#cardfill)" stroke="#2C2C30"/>
-<rect x="0" y="512" width="394" height="183" rx="16" fill="url(#cardglow)"/>
-<text x="24.0" y="552.0" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">WHO IS AFFECTED</text>
-<text x="24.0" y="576.0" font-size="12.5" font-weight="400" fill="#E4E4E7" text-anchor="start">Trial sign-ups, especially teams already using the</text>
-<text x="24.0" y="595.0" font-size="12.5" font-weight="400" fill="#E4E4E7" text-anchor="start">WhatsApp Business app. Also agencies that connect</text>
-<text x="24.0" y="614.0" font-size="12.5" font-weight="400" fill="#E4E4E7" text-anchor="start">channels for clients.</text>
-<text x="430.0" y="552.0" font-size="10" font-weight="600" fill="#76767C" text-anchor="start" letter-spacing="0.8">WHY IT MATTERS</text>
-<text x="430" y="576" font-size="12.5" fill="#E4E4E7"><tspan font-weight="600" fill="#FFFFFF">User:</tspan> no channel, no first reply. Meta limits OTP attempts,</text>
-<text x="430.0" y="595.0" font-size="12.5" font-weight="400" fill="#E4E4E7" text-anchor="start">so each retry uses up trial time [Docs]</text>
-<text x="430" y="622" font-size="12.5" fill="#E4E4E7"><tspan font-weight="600" fill="#FFFFFF">respond.io:</tspan> connection comes before trial-to-paid, so</text>
-<text x="430.0" y="641.0" font-size="12.5" font-weight="400" fill="#E4E4E7" text-anchor="start">drop-off here costs revenue and support time</text>
-<text x="430.0" y="660.0" font-size="12.5" font-weight="400" fill="#E4E4E7" text-anchor="start">[Assumption]</text>
-<text x="2.0" y="721.0" font-size="10.5" font-weight="400" fill="#76767C" text-anchor="start">The Meta step itself is the same for every WhatsApp provider (Twilio and Wati document the same error). respond.io controls what happens before it and after</text>
-<text x="2.0" y="737.0" font-size="10.5" font-weight="400" fill="#76767C" text-anchor="start">it fails.</text></svg>
+<text x="598.0" y="476.0" font-size="11" font-weight="500" fill="#FF5C5C" text-anchor="middle">no reason shown, no next step</text></svg>

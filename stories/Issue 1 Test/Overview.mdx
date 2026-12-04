@@ -1,0 +1,79 @@
+import { Meta, Canvas } from '@storybook/addon-docs/blocks';
+import * as BeforeStories from './Screens/Before.stories';
+import * as AfterStories from './Screens/After.stories';
+
+<Meta title="Issue 1 Test/Overview" />
+
+# Issue 1 Test · Before and after
+
+_Test only. A trial of how the Task 2 prototype could live in Storybook. It is not in the README._
+
+**Issue 1 (from Task 1):** a new user faces too many channel choices, gets no check before the Meta step, and when setup fails, nothing says why.
+
+## Before
+
+The current flow, rebuilt with the test components.
+
+<Canvas of={BeforeStories.Catalog} />
+<Canvas of={BeforeStories.MetaResult} />
+
+## After
+
+One recommended start, a check before the Meta pop-up, and a result that says what happened. Open **Screens / After / Full flow** to click through it.
+
+<Canvas of={AfterStories.Choose} />
+<Canvas of={AfterStories.Check} />
+<Canvas of={AfterStories.Failed} />
+<Canvas of={AfterStories.Connected} />
+
+## What changed and why
+
+<table>
+  <thead>
+    <tr><th align="left">Before</th><th align="left">After</th><th align="left">Component</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Every channel has the same weight. Two WhatsApp options look alike.</td>
+      <td>One channel marked “Start here”. The others stay on the same screen, one click away.</td>
+      <td>ChannelCard, Badge, Button</td>
+    </tr>
+    <tr>
+      <td>The requirements only show up inside Meta’s pop-up.</td>
+      <td>Three checks before the pop-up. “Start setup” unlocks when all are ticked.</td>
+      <td>RequirementChecklist</td>
+    </tr>
+    <tr>
+      <td>The pop-up closes with only “Continue to feature setup”, worked or not.</td>
+      <td>A result with the reason and next steps. Success leads to a test message or the Inbox.</td>
+      <td>SetupAlert</td>
+    </tr>
+  </tbody>
+</table>
+
+## Components
+
+Five components, each with its states as stories under **Components**. All colours, type, spacing and radii come from `tokens.css` (variables prefixed `--i1-`).
+
+- **Button**: primary, secondary, ghost, small, loading, disabled
+- **Badge**: recommended, popular, neutral, success
+- **ChannelCard**: default, recommended, connected, disabled
+- **RequirementChecklist**: empty, partial, all checked
+- **SetupAlert**: error, success, info
+
+## Decisions and trade-offs
+
+- **One recommended channel.** It shortens the first decision, but a team that came for Messenger or Instagram has to look past it. So the other channels stay visible on the same screen, not behind a menu.
+- **The checklist is self-reported.** It cannot verify the number itself, so it lowers failures but doesn’t remove them. The error state is still needed.
+- **“Start setup” stays locked until all three are ticked.** That adds a step for users who already know the rules. A “skip” link is an option to test.
+
+## Assumptions to check
+
+- WhatsApp Business Platform (API) is the right default for most new workspaces. Not checked against respond.io data.
+- These three requirements cover the most common failures at the Meta step. Not checked against respond.io’s error logs.
+- The Meta step returns a reason respond.io can show. If it only returns a generic error, the error copy has to change.
+- Copy and the channel list are illustrative, not respond.io’s.
+
+## Known issue
+
+- **Primary button contrast.** White text on the brand blue `#1B70FF` is 4.36:1, a little under the WCAG AA 4.5:1 for normal text. Kept as is to match the brand.
