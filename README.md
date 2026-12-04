@@ -9,7 +9,7 @@ Product Designer assessment for respond.io.
 <img src="docs/user-journey.svg" width="100%" alt="User journey from sign-up to a first reply: what users do, think and feel at each stage, the Task 1 issues (② checklist, ① channel connection, ③ Inbox) and the opportunity at each one.">
 
 <table>
-<tr><th align="left" width="100%">Deliverable</th><th align="left">Link</th></tr>
+<tr><th align="left" width="2000">Deliverable</th><th align="left">Link</th></tr>
 <tr><td>🧩 <b>Prototype</b> · the improved onboarding step (Task 2)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Open&nbsp;prototype&nbsp;→</a></td></tr>
 <tr><td>📚 <b>Storybook</b> · tokens and components with every state</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Open&nbsp;Storybook&nbsp;→</a></td></tr>
 <tr><td>🤖 <b>AI-built screen</b> · made from my component guide (Task 3)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/second-screen/">Open&nbsp;screen&nbsp;→</a></td></tr>
@@ -27,7 +27,7 @@ Product Designer assessment for respond.io.
 ### Issue 1 · Channel connection: users can't tell which WhatsApp to pick, and when the Meta step fails they don't know why
 
 <table>
-<tr><th align="left" valign="top">Where</th><td width="100%">Onboarding checklist → Connect Channel → Channel catalog (Workspace settings › Channels) → connect screen → Meta login pop-up</td></tr>
+<tr><th align="left" valign="top">Where</th><td width="2000">Onboarding checklist → Connect Channel → Channel catalog (Workspace settings › Channels) → connect screen → Meta login pop-up</td></tr>
 <tr><th align="left" valign="top">What goes wrong</th><td><code>[Observed]</code> 10+ channel cards appear at once. WhatsApp is split into <i>WhatsApp Business Platform (API)</i> and <i>WhatsApp Cloud API</i>, with no explanation and no "start here" pick. The same cards appear again under Calls.<br><code>[Observed]</code> The connect screen explains what happens after the click, but doesn't check what you need before you start.<br><code>[Docs]</code> Requirements live only in the help centre: a number already on the WhatsApp app must be removed from it first, it must receive an OTP, and display-name rules apply.<br><code>[Docs]</code> If setup fails, the only signal is a "Continue to feature setup" button instead of "Finish". The reason has to be found in Meta Business Suite.</td></tr>
 <tr><th align="left" valign="top">Who is affected</th><td>Trial sign-ups above, especially teams already using the WhatsApp Business app. Also agencies that connect channels for clients.</td></tr>
 <tr><th align="left" valign="top">Why it matters</th><td><b>User:</b> no channel means no messages in the Inbox and no first reply. Meta limits OTP attempts, so each retry uses up trial time <code>[Docs]</code>.<br><b>respond.io:</b> channel connection comes before trial-to-paid conversion and conversation-based revenue, so drop-off here costs revenue and adds support load <code>[Assumption]</code>.</td></tr>
@@ -98,7 +98,7 @@ How I'm using the five days, from finding the problem to making the fix reusable
 <img src="docs/roadmap.svg" width="100%" alt="Five-day plan: Thu 3 setup, Fri 4 Task 1 find, Sat 5 Task 2 system, Sun 6 Task 2 build, Mon 7 Task 3 reuse and submit.">
 
 <table>
-<tr><th align="left">Day</th><th align="left" width="100%">Output</th></tr>
+<tr><th align="left">Day</th><th align="left" width="2000">Output</th></tr>
 <tr><td>Thu&nbsp;3&nbsp;Dec</td><td>Repo, Storybook live on GitHub Pages</td></tr>
 <tr><td>Fri&nbsp;4&nbsp;Dec</td><td>Issues ranked, chosen issue, measurement plan, first tokens</td></tr>
 <tr><td>Sat&nbsp;5&nbsp;Dec</td><td>Tokens and 3–5 components with every state in Storybook</td></tr>
