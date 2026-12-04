@@ -31,8 +31,6 @@ export default defineMain({
         'Templates',
         'Pages',
         ['Before', 'After'],
-        'Configure your project',
-        'Example',
       ],
     },
   ],
