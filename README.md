@@ -20,7 +20,7 @@ Product Designer assessment for respond.io.
 > 1. **Channel connection** · confused → stuck. Two WhatsApp cards named after Meta products, the WhatsApp Business app path is a small link, and nothing checks you're ready before Meta's pop-up.
 > 2. **Setup before value** · confused, then slowed down. The checklist counts four setup tasks; none of them is a first conversation.
 >
-> **Fixing in Task 2:** Issue 1 · **Main metric:** new workspaces with an active channel in their first session.
+> **Fixing in Task 2:** Issue 1 · **Main metric:** share of new trial visitors who reach an active channel (Pendo funnel completion, current vs new flow).
 
 ### How I looked
 
@@ -110,35 +110,48 @@ A non-developer at a small B2C business who **already replies to customers in th
 
 Ranked by reach × severity × business impact. **Fixing in Task 2: Issue 1**, the part respond.io controls: the choice before Meta's pop-up and the result after it.
 
-- **Why not Issue 2:** it has more recent reviews, but it's spread across the checklist, settings and product concepts. Issue 1 blocks every new user at one step, so fixing it is the narrowest change that can move the first-session metric.
+- **Why not Issue 2:** it has more recent reviews, but it's spread across the checklist, settings and product concepts. Issue 1 blocks every new user at one step, so fixing it is the narrowest change that can move the channel-connection metric.
 - **Effort:** likely small `[Assumption]`. The fix changes only respond.io's own screens before and after Meta's pop-up, not Meta's flow.
 - **Direction:** recommend one WhatsApp path from the user's situation, check requirements before Meta's pop-up, and explain a failed sign-up in plain language with a next step.
 - **Not ranked:** the 24-hour window (after the Inbox, Meta's rule) and an empty first Inbox (no complaints).
 
-### How I'd measure it (PostHog)
+### How I'd measure it (Pendo)
 
-<img src="docs/measure.svg" width="100%" alt="Measurement plan: seven funnel steps from signup_completed to first_reply_sent, with a new whatsapp_requirements_checked event. The fix acts on steps 3 to 6. Primary metric: active channel in the first session divided by sign-ups. Guardrail: first reply within 7 days. Target +15% relative (assumption), 50/50 A/B test.">
+<img src="docs/measure-pendo.svg" width="100%" alt="Pendo funnel report, Unique Visitors, New trial workspaces, last 30 days. Five steps: Signup - Welcome (Page), Settings - Channels (Page), Channel card - WhatsApp (Feature), Connect WhatsApp - Continue (Feature), channel_connected (Track Event). Step 4 is where the fix acts. Grouped by connectFlow, completion goes from 30.0% (current) to 34.5% (v2), and step 4 conversion from 66% to 73%. Illustrative numbers.">
 
-**Primary:** active channels (`status = active`) in the first session ÷ `signup_completed`. **Guardrails:** 7-day disconnects, `first_reply_sent` within 7 days, setup tickets, trial → paid. **Baseline** from PostHog before launch.
+**Primary:** funnel completion from the *Signup - Welcome* page to the `channel_connected` Track Event, for the *New trial workspaces* segment, grouped by the visitor metadata `connectFlow` (current / v2). **Step to watch:** step 4, *Channel card - WhatsApp* → *Connect WhatsApp - Continue*, where the fix acts. **Guardrails:** `channel_disconnected` and `first_reply_sent` within 7 days (Data Explorer), setup tickets, trial → paid. **Target:** +15% relative on completion (a sizing assumption). **Baseline** from Pendo before launch.
+
+**How the A/B works:** Pendo reports on groups but doesn't split traffic. A feature flag gives each new workspace current or v2 (50/50, sample size fixed first), and the app passes it to Pendo as `connectFlow`. Ship v2 if completion and step 4 conversion go up and 7-day disconnects don't rise.
 
 <details>
-<summary>All events and properties</summary>
+<summary>Tags, events and metadata</summary>
 
-| # | Event | Key properties |
-|---|---|---|
-| 1 | `signup_completed` | `method` |
-| 2 | `onboarding_checklist_viewed` | |
-| 3 | `channel_catalog_viewed` | `entry` (checklist / settings) |
-| 4 | `channel_option_selected` | `channel`, `whatsapp_path` (coexistence / new number), `selected_via` (question / catalog) |
-| 5 | `whatsapp_requirements_checked` (new, from the fix) | `all_met`, `missing` |
-| 6 | `meta_signup_started` → `meta_signup_completed` / `meta_signup_abandoned` | `path`, `last_step` |
-| 7 | `channel_connected` / `channel_connect_failed` | `channel_type`, `status`, `error_code` |
-| 8 | `inbox_first_viewed` | `has_conversations` |
-| 9 | `first_message_received` → `first_reply_sent` | `minutes_since_signup` |
+**Funnel steps**
+
+| # | Step | Pendo type | Tag or event |
+|---|---|---|---|
+| 1 | Sign up | Page | Signup - Welcome |
+| 2 | Channel catalog | Page | Settings - Channels |
+| 3 | Pick an option | Feature | Channel card - WhatsApp |
+| 4 | Meta sign-up | Feature | Connect WhatsApp - Continue |
+| 5 | Channel active | Track Event | `channel_connected` (`channel_type`, `status`) |
+
+**Track Events for breakdowns and guardrails**
+
+| Event | Key properties |
+|---|---|
+| `channel_option_selected` | `channel`, `whatsapp_path` (coexistence / new number), `selected_via` (question / catalog) |
+| `whatsapp_requirements_checked` (new, from the fix) | `all_met`, `missing` |
+| `meta_signup_started` → `meta_signup_completed` / `meta_signup_abandoned` | `path`, `last_step` |
+| `channel_connect_failed` | `error_code` |
+| `channel_disconnected` | `days_since_connect` |
+| `first_reply_sent` | `minutes_since_signup` |
+
+**Metadata:** visitor `connectFlow` (current / v2); account `plan`, `trialStartDate`.
 
 </details>
 
-**Limits.** One evaluator; reviews show where people struggle, not how often; docs can differ from the live UI.
+**Limits.** One evaluator; reviews show where people struggle, not how often; docs can differ from the live UI. Pendo funnels count visitors, not workspaces, so a workspace-level rate needs grouping by account. Tag names and numbers in the image are my illustration.
 
 ## Task 2 · Build the improvement
 
@@ -188,14 +201,14 @@ Ranked by reach × severity × business impact. **Fixing in Task 2: Issue 1**, t
 - Check respond.io's Meta error codes: which failures are most common, and can each one be shown in plain words?
 - Add a "Not sure?" answer that explains the two paths in plain words.
 - Check the failure copy against real Meta errors. "The code expired" is an example, not from respond.io's data.
-- Measure with the plan in Task 1, comparing `meta_signup_completed` and `channel_connect_failed` for each `path`.
+- Measure with the Pendo plan in Task 1, comparing `meta_signup_completed` and `channel_connect_failed` for each `path`.
 
 <details>
 <summary>How the prototype works and how it's built</summary>
 
 - **Meta's step is a mock.** `?outcome=fail` or `?outcome=success` in the URL sets how it ends, so a session can show either without the participant seeing a switch. Without the parameter, the mock asks the reviewer.
 - **Before and After** are on the same page (the switch at the top).
-- **Events** from the Task 1 plan are logged to the browser console as `[event] <time> <name>`: `channel_option_selected`, `whatsapp_requirements_checked`, `meta_signup_started`, `meta_signup_abandoned`, `channel_connected`, `channel_connect_failed`, `first_reply_sent`.
+- **Events** from the Task 1 plan are logged to the browser console as `[event] <time> <name>` (in the product they'd be sent to Pendo as Track Events): `channel_option_selected`, `whatsapp_requirements_checked`, `meta_signup_started`, `meta_signup_abandoned`, `channel_connected`, `channel_connect_failed`, `first_reply_sent`.
 - **Reset:** an invisible button in the bottom-left corner (also reachable with Tab) starts the prototype again.
 - Checked at 360, 768 and 1280px wide.
 - **Tokens** (`tokens/tokens.css`): matched to respond.io's dark theme. I read the values from the live app's CSS variables (`--dls-*`) and computed styles, and noted the source variable next to each colour.
