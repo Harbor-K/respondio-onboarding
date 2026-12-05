@@ -163,6 +163,17 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 | **Build only WhatsApp** end to end | Other apps connect as they do today | Add the same check for the next most-picked apps |
 | **Check before Meta’s pop-up** | It can’t see your phone, so the error screen stays | Run the Task 1 Pendo A/B test and watch step 4. The prototype already logs these events. |
 
+<br>
+
+### User test
+
+> [!CAUTION]
+> $\color{red}{\textsf{\textbf{TODO: write up the user test here before submitting.}}}$
+>
+> Test the prototype with one trial user: what they did, where they got stuck and what I changed.
+
+<!-- TODO (Harbor): write up the user test here before submitting. -->
+
 <br><br>
 
 ## Task 3 · Making it reusable
