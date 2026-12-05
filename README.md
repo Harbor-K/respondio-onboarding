@@ -115,79 +115,32 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 ## Task 2 · Build the improvement
 
-<table>
-<tr><td>
-
-**TL;DR** Instead of choosing between two Meta product names, the user answers one question: how do you talk to customers right now? The answer recommends a path and shows why, a short check with fixes runs before Meta's pop-up, and the result either gives one reason and one button, or leads to a test message and the first conversation.
-
-**Try it:** [prototype](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/) · [ends in a failure](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=fail) · [ends in success](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=success) · [Storybook](https://harbor-k.github.io/respondio-onboarding/)
-
-</td></tr>
-</table>
+<img src="docs/task2/tldr.png" width="100%" alt="TL;DR: New users start with Connect Channel and see the apps they already use first. Start here: Connect Channel is the one first step on the checklist. Ask, then show: one question, “Where do customers message you now?”, puts those apps first. For WhatsApp, one more question picks the right option. Fewer failures: a short check runs before Meta’s pop-up, and the result gives one clear next step.">
 
 <table>
 <tr><th align="left">Asked for</th><th align="left" width="2000">Where</th></tr>
-<tr><td>Clickable prototype of the fixed step</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Prototype</a> · checklist → connect WhatsApp → Meta → result → Inbox, with a Before/After switch at the top</td></tr>
-<tr><td>Design tokens in one place</td><td><a href="tokens/tokens.css"><code>tokens/tokens.css</code></a> · colour, type, spacing, radius and size</td></tr>
-<tr><td>3–5 reusable components</td><td><a href="components/"><code>components/</code></a> · <b>Button, Badge, ChannelCard, RequirementChecklist, SetupAlert</b></td></tr>
-<tr><td>Storybook with each component's states</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Storybook</a> · one entry per component, plus <b>Pages / Before</b> and <b>Pages / After</b></td></tr>
+<tr><td>Prototype</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Open prototype →</a> · <a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=fail">ends in failure</a> · <a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=success">ends in success</a></td></tr>
+<tr><td>Design tokens</td><td><a href="tokens/tokens.css"><code>tokens/tokens.css</code></a></td></tr>
+<tr><td>5 components</td><td><a href="components/">Button, Badge, ChannelCard, RequirementChecklist, SetupAlert</a></td></tr>
+<tr><td>Storybook</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Open Storybook →</a> · every component and its states</td></tr>
+<tr><td>Desktop and mobile</td><td>Checked at 360, 768 and 1280px</td></tr>
 </table>
 
 <br>
 
 ### Before and after
 
-<p><img src="docs/task2/before-catalog.png" width="49%" alt="Before: the channel catalog with ten equal cards, including WhatsApp Business Platform (API) and WhatsApp Cloud API."> <img src="docs/task2/after-1-question.png" width="49%" alt="After: the question 'How do you talk to customers right now?' with two answers. 'In the WhatsApp Business app' is selected, and below it the recommendation 'Connect the app as it is' with the reason and a Continue button, next to the other path."></p>
-
-<p><img src="docs/task2/after-2-check.png" width="49%" alt="After: four checks for the Coexistence path before Meta's pop-up. Each unchecked item shows a one-line fix, and Continue to Meta is locked."> <img src="docs/task2/after-3-meta.png" width="49%" alt="After: a mock of Meta's pop-up, Connect WhatsApp to respond.io, over the checklist."></p>
-
-<p><img src="docs/task2/after-4-failed.png" width="49%" alt="After, failed: WhatsApp isn't connected yet. One reason (the code expired), two steps and one Try again button."> <img src="docs/task2/after-5-inbox.png" width="49%" alt="After, success: the Inbox with the test message and the reply, and 'Your first conversation is done'."></p>
-
-<sub>Top left: before. The rest: after, in order (question → check → Meta's pop-up → failure or first conversation).</sub>
-
-| | Before | After | Why |
-|---|---|---|---|
-| **Choose** | Ten equal cards; two WhatsApp options named after Meta products. The WhatsApp Business app path is a small link. | One question recommends **Coexistence** (keep the app and number) or **a new number** (API), with the reason. The other path and other channels stay on the same screen. | The persona knows how she talks to customers, not Meta's product names. A wrong pick can stop the number working in the app `[Docs]`. |
-| **Check** | Requirements only in the help centre. | The checks for the chosen path (4 or 3), each with a one-line fix. "Continue to Meta" unlocks when all are ticked. | A missing requirement otherwise only shows up as a failure inside Meta's pop-up `[Docs]`. |
-| **Result** | "Continue to feature setup", worked or not. | A calm failure with one reason, two steps and **Try again** (back to Meta's step), or a success that leads to a test message and the first reply in the Inbox. | A failed sign-up gave no reason `[Docs]`, and the trial only pays off with a first conversation. |
+<img src="docs/task2/before-after.png" width="100%" alt="Before and after, in three steps. Start (Issue 2): before, the respond.io checklist shows four setup tasks that look equally important; after, Connect Channel says Start here and the other three say Next. Find (Issue 1): before, the channel catalog shows 10+ cards, with two WhatsApp options; after, the question “Where do customers message you now?” asks which apps you use, then shows those first. Choose (Issue 1): before, the WhatsApp Business Platform (API) page with a video, two buttons and a small link for the WhatsApp Business app; after, a plain question, “Do you reply to customers from the WhatsApp Business app now?”, picks the WhatsApp option. Check and Result: a short check runs before Meta’s pop-up, and a failure gives one reason and one button.">
 
 <br>
 
-### Main decisions and trade-offs
+### Decisions, trade-offs and next steps
 
-- **A question instead of a recommended card.** It adds one click, but the answer decides the path. A user who already chats in the WhatsApp Business app isn't pushed into the API, where the number would stop working in the app.
-- **A rule, with its reason shown.** The recommendation is a plain rule, not AI, and says why. The other path stays on the same screen, so a user who disagrees can switch.
-- **Failure stays calm.** One reason, at most two steps, one button. Only the success screen uses the accent colour, because it's the goal.
-- **Check before, not only explain after.** The checklist is self-reported and can't verify the phone, so it lowers failures but doesn't remove them. The error state is still needed.
-- **Meta's pop-up stays as it is.** It's Meta's. The fix only changes respond.io's screens before and after it; the prototype uses a mock of it.
-- **Stays in the checklist flow.** Connect Channel no longer opens Workspace settings in a new tab. That also helps Issue 2.
-- **No new component for the question.** Its answers are ChannelCard's selectable state, so the set stays at five.
-- **Primary button colour.** I used respond.io's own dark-theme primary (#6BA4FF with black text, 8.38:1). An earlier draft used white on #1B70FF, which is 4.37:1 and fails WCAG 1.4.3.
-- **Real logos.** Channel logos come from Simple Icons so the catalog reads like the real one; the brands belong to their owners.
-
-<br>
-
-### What I'd do next
-
-- Test the question with 5 trial users who already use the WhatsApp Business app: do they pick the right answer without help?
-- Check respond.io's Meta error codes: which failures are most common, and can each one be shown in plain words?
-- Add a "Not sure?" answer that explains the two paths in plain words.
-- Check the failure copy against real Meta errors. "The code expired" is an example, not from respond.io's data.
-- Measure with the Pendo plan in Task 1, comparing `meta_signup_completed` and `channel_connect_failed` for each `path`.
-
-<details>
-<summary>How the prototype works and how it's built</summary>
-
-- **Meta's step is a mock.** `?outcome=fail` or `?outcome=success` in the URL sets how it ends, so a session can show either without the participant seeing a switch. Without the parameter, the mock asks the reviewer.
-- **Before and After** are on the same page (the switch at the top).
-- **Events** from the Task 1 plan are logged to the browser console as `[event] <time> <name>` (in the product they'd be sent to Pendo as Track Events): `channel_option_selected`, `whatsapp_requirements_checked`, `meta_signup_started`, `meta_signup_abandoned`, `channel_connected`, `channel_connect_failed`, `first_reply_sent`.
-- **Reset:** an invisible button in the bottom-left corner (also reachable with Tab) starts the prototype again.
-- Checked at 360, 768 and 1280px wide.
-- **Tokens** (`tokens/tokens.css`): matched to respond.io's dark theme. I read the values from the live app's CSS variables (`--dls-*`) and computed styles, and noted the source variable next to each colour.
-- **Components** (`components/`): organised by atomic design, from atoms (Button, Checkbox) to pages. Five carry the fix: Button, Badge, ChannelCard, RequirementChecklist, SetupAlert. The rest (channel icons, nav rail, settings menu, the Meta mock) make the prototype read like the real product.
-- **Storybook:** default, hover, focus, pressed, disabled, loading, completed and error states where they apply.
-
-</details>
+| Decision | Trade-off | Next |
+|---|---|---|
+| **Ask about apps**, not channel names | One more step | Test it with one trial user |
+| **Build only WhatsApp** end to end | Other apps connect as they do today | Add the same check for the next most-picked apps |
+| **Check before Meta’s pop-up** | It can’t see your phone, so the error screen stays | Run the Task 1 Pendo A/B test and watch step 4. The prototype already logs these events. |
 
 <br><br>
 
