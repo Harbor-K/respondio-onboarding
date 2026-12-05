@@ -1,6 +1,7 @@
-import { StrictMode, useState } from 'react';
+import { StrictMode, useCallback, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BannerSlot, BeforeResultPage, BeforeWhatsAppPage, CatalogPage, ChannelsPage, ConnectWhatsAppPage, InboxPage, MetaWindow, OnboardingPage } from '../../components';
+import { Intro } from './Intro';
 
 // Task 2 prototype. Before and After start on the same, recreated "Let's get started" page;
 // they only differ from "Connect Channel" on.
@@ -10,6 +11,8 @@ import { BannerSlot, BeforeResultPage, BeforeWhatsAppPage, CatalogPage, Channels
 // - ?outcome=fail or ?outcome=success sets how Meta's step ends. Without it, the Meta mock asks.
 // - Events are logged to the browser console as "[event] <time> <name>".
 // - The invisible button in the bottom-left corner resets everything (facilitator only).
+// - On every load, a short tip points at the Before / After switch and dims the rest; any click
+//   closes it. ?intro=off hides it (for test sessions).
 const params = new URLSearchParams(window.location.search);
 const outcome = ['fail', 'success'].includes(params.get('outcome')) ? params.get('outcome') : undefined;
 
@@ -47,6 +50,9 @@ function Before() {
 function Prototype() {
   const [version, setVersion] = useState(params.get('version') === 'before' ? 'before' : 'after');
   const [run, setRun] = useState(0);
+  const [intro, setIntro] = useState(params.get('intro') !== 'off');
+  const switchRef = useRef(null);
+  const closeIntro = useCallback(() => setIntro(false), []);
   const pick = (v) => {
     setVersion(v);
     setRun(run + 1);
@@ -55,7 +61,7 @@ function Prototype() {
   // The switch sits inside the trial banner, between the message and its buttons, so it never
   // covers the page or pushes the recreated app down.
   const sw = (
-    <div className="rio-proto-switch" role="group" aria-label="Prototype version">
+    <div ref={switchRef} className="rio-proto-switch" role="group" aria-label="Prototype version">
       <span className="rio-proto-switch__label">Prototype</span>
       <button type="button" aria-pressed={version === 'before'} onClick={() => pick('before')}>Before</button>
       <button type="button" aria-pressed={version === 'after'} onClick={() => pick('after')}>After</button>
@@ -70,6 +76,7 @@ function Prototype() {
         aria-label="Reset prototype"
         onClick={() => { setRun(run + 1); console.log('[prototype] reset'); }}
       />
+      {intro && <Intro target={switchRef} onClose={closeIntro} />}
     </BannerSlot.Provider>
   );
 }

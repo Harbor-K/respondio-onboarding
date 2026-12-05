@@ -8,7 +8,7 @@ import { Meta } from '@storybook/addon-docs/blocks';
 
 This Storybook holds the design tokens and components for one fix in respond.io's onboarding: **connecting a first WhatsApp channel**. It is part of a Product Designer assessment. The full write-up is in the [README on GitHub](https://github.com/Harbor-K/respondio-onboarding#readme), and the clickable prototype is [here](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/).
 
-The prototype is built from these same components, so every screen in it is a story here. Its **Before** and **After** start on the same "Let's get started" page and only differ from **Connect Channel** on; the Before / After switch sits in the trial banner, marked with a dashed outline.
+The prototype is built from these same components, so every screen in it is a story here. Its **Before** and **After** start on the same "Let's get started" page and only differ from **Connect Channel** on; the Before / After switch sits in the trial banner. On first load a short tip dims the page and points at the switch; any click closes it (`?intro=off` hides it for test sessions).
 
 A 7-day trial only pays off if a new user connects a channel and has a first customer conversation before it ends. This library:
 

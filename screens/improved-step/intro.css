@@ -1,0 +1,30 @@
+/* Prototype-only tip for the Before / After switch (see Intro.jsx). Not part of respond.io,
+   so it lives with the screen and not in components/. The dim and the white tooltip are
+   fixed values: respond.io's tokens have no light surface, and its dialog overlay is too
+   faint on a dark page to make the switch stand out. */
+.rio-intro { position: fixed; inset: 0; z-index: 30; pointer-events: none; }
+
+.rio-intro__catcher { position: absolute; inset: 0; pointer-events: auto; }
+
+.rio-intro__spotlight {
+  position: fixed; border-radius: var(--rio-radius-pill);
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.7);
+  animation: rio-intro-fade 150ms ease-out;
+}
+
+.rio-intro__tip {
+  position: fixed; max-width: 240px; padding: var(--rio-space-2) var(--rio-space-3);
+  border-radius: var(--rio-radius-md); background: #fff; color: var(--rio-color-bg);
+  font-size: var(--rio-font-size-sm); line-height: var(--rio-line-height-normal);
+  animation: rio-intro-fade 150ms ease-out;
+}
+/* Small arrow pointing up at the switch. */
+.rio-intro__tip::before {
+  content: ''; position: absolute; top: -5px; left: calc(var(--rio-intro-arrow) - 5px);
+  width: 10px; height: 10px; transform: rotate(45deg); border-radius: 2px; background: #fff;
+}
+
+@keyframes rio-intro-fade { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .rio-intro__spotlight, .rio-intro__tip { animation: none; }
+}
