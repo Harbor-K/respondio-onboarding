@@ -1,159 +1,122 @@
 # respond.io Onboarding Revamp
 
-Product Designer assessment for respond.io.
-
-**The problem.** A 7-day trial only pays off if a new user connects a channel and has a first customer conversation before it ends. My walkthrough, the docs and 133 coded review complaints point to two places where new users get stuck on the way.
-
-**My goal.** Get more new users to a first customer conversation, with reusable components that other teams and AI tools can build with.
+Product Designer assessment · Harbor Kim · Dec 3–7, 2026 (5 days)
 
 <table>
-<tr><th align="left" width="2000">Deliverable</th><th align="left">Link</th></tr>
-<tr><td><picture><source media="(prefers-color-scheme: dark)" srcset=".storybook/static/icon-github-white.svg"><img src=".storybook/static/icon-github-black.svg" width="20" height="20" align="absmiddle" alt="GitHub"></picture> <b>GitHub repo</b> · code, components and this write-up</td><td><a href="https://github.com/Harbor-K/respondio-onboarding">github.com/Harbor-K/respondio-onboarding</a></td></tr>
-<tr><td><img src=".storybook/static/icon-prototype.svg" width="20" height="20" align="absmiddle" alt="IH"> <b>Prototype</b> · the improved onboarding step (Task 2)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Open&nbsp;prototype</a></td></tr>
-<tr><td><img src=".storybook/static/favicon-h.png" width="20" height="20" align="absmiddle" alt="H"> <b>Storybook</b> · tokens and components with every state</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Open&nbsp;Storybook</a></td></tr>
-<tr><td><img src=".storybook/static/icon-ai-built.svg" width="20" height="20" align="absmiddle" alt="AI"> <b>AI-built screen</b> · made from my component guide (Task 3)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/second-screen/">Open&nbsp;screen</a></td></tr>
+<tr><td width="2000"><picture><source media="(prefers-color-scheme: dark)" srcset=".storybook/static/icon-github-white.svg"><img src=".storybook/static/icon-github-black.svg" width="20" height="20" align="absmiddle" alt="GitHub"></picture> <b>GitHub repo</b> · code, components and this write-up</td><td><a href="https://github.com/Harbor-K/respondio-onboarding">Copy&nbsp;repo&nbsp;link</a></td></tr>
+<tr><td><img src=".storybook/static/icon-prototype.svg" width="20" height="20" align="absmiddle" alt="IH"> <b>Prototype</b> · the improved onboarding step (Task 2)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Open&nbsp;prototype&nbsp;→</a></td></tr>
+<tr><td><img src=".storybook/static/favicon-h.png" width="20" height="20" align="absmiddle" alt="H"> <b>Storybook</b> · tokens and components with every state</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Open&nbsp;Storybook&nbsp;→</a></td></tr>
+<tr><td><img src=".storybook/static/icon-ai-built.svg" width="20" height="20" align="absmiddle" alt="AI"> <b>AI-built screen</b> · made from my component guide (Task 3)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/second-screen/">Open&nbsp;screen&nbsp;→</a></td></tr>
 </table>
+
+<br>
+
+### The problem
+
+- New users get 7 days to try respond.io. To see it work, they need to connect a channel (like WhatsApp) and reply to a customer.
+- When I tried it, connecting a channel was confusing: too many options, and two WhatsApp choices with technical names.
+- Reviews say the same. Of 21 complaints about getting started, 13 say setup is too much work.
+
+### My goal
+
+- Help new users connect a channel without having to learn how, so fewer quit during the trial and more subscribe after it.
+- Build parts that other designers, engineers and AI tools can reuse.
+
+<br>
 
 ## Task 1 · Find the problem
 
-> **TL;DR** Two issues stop new users before their first conversation.
-> 1. **Channel connection** · confused → stuck. Two WhatsApp cards named after Meta products, the WhatsApp Business app path is a small link, and nothing checks you're ready before Meta's pop-up.
-> 2. **Setup before value** · confused, then slowed down. The checklist counts four setup tasks; none of them is a first conversation.
->
-> **Fixing in Task 2:** Issue 1 · **Main metric:** share of new trial visitors who reach an active channel (Pendo funnel completion, current vs new flow).
+> **TL;DR: 2 problems stop new users before they reach the Inbox.**
+> - **Connecting a channel:** all 10+ channels show at once, so people can't tell which one they need. New users get confused, then stuck.
+> - **Too much setup first:** four setup tasks look equally important, so people don't know where to start. New users get confused, then slowed down.
+> - **What I fix in Task 2:** connecting a channel, because nothing else works until it's done. I'll measure how many new trial users connect a channel (Pendo funnel).
+
+<br>
 
 ### How I looked
 
-I signed up and walked sign-up → Inbox as a new user (recording), read respond.io's and Meta's docs, and coded 133 complaints from 89 public reviews.
-`[Observed]` walkthrough · `[Docs]` docs · `[Review]` reviews · `[Assumption]` my reading
+**I tried it myself first ([▶ watch my walkthrough](https://youtu.be/t-2APkKO8Lw)), then checked if other users felt the same.**
 
-<img src="docs/codebook.svg" width="100%" alt="133 review complaints from 6 sites (Capterra 80, TrustRadius 23, Trustpilot 22, G2 4, Google Play 3, App Store 1), coded into 10 themes. 21 are about sign-up to Inbox: Issue 1 (4), Issue 2 (8), not ranked (4), out of scope (5).">
+Picking a channel overwhelmed me, so I read respond.io's and Meta's help pages to see what each step needs. Was it just me? I broke 89 public reviews from 6 sites into 133 separate complaints and sorted them into 10 themes. 21 are about getting started. I counted 2026 reviews separately, since the app keeps changing.
 
-<details>
-<summary>Review sources</summary>
+<img src="docs/task1/research-board.png" width="100%" alt="Research board. Theme coding: every complaint got a theme, 133 complaints in 10 themes. Theme T1, 'Learning and setup take too much effort', covers 13 of the 21 getting-started complaints (7 direct, 6 indirect). Affinity map of the getting-started complaints: A1 'When I first log in, I don't know where to start' (4) and A3 'I got stuck connecting WhatsApp (API)' (4) match what I felt.">
 
-[Capterra](https://www.capterra.com/p/179311/Rocketbots/reviews/) · [Trustpilot](https://www.trustpilot.com/review/respond.io) · [TrustRadius](https://www.trustradius.com/products/respond.io/reviews) · [G2](https://www.g2.com/products/respond-io/reviews) · [Google Play](https://play.google.com/store/apps/details?id=com.respond.inbox.io) · [App Store (US)](https://apps.apple.com/us/app/respond-io-inbox/id1667772955?see-all=reviews) · [respond.io roadmap](https://roadmap.respond.io/feature-request/p/whatsapp-coexistence-import-chat-history-from-whatsapp-business-app). As of 4 Dec 2026; complaints are paraphrased, so check exact wording at the link.
+#### It wasn't just me
 
-</details>
+<table>
+<tr><th align="left" width="2000">What reviewers said</th><th align="left">Complaints</th></tr>
+<tr><td>"When I first log in, I don't know where to start." <kbd>same as me</kbd></td><td>4</td></tr>
+<tr><td>"I got stuck connecting WhatsApp (API)." <kbd>same as me</kbd></td><td>4</td></tr>
+<tr><td>"Setup isn't finished, so I still can't use it properly."</td><td>4</td></tr>
+<tr><td>"Connecting other tools needs technical skills."</td><td>2</td></tr>
+<tr><td colspan="2"><b>Sources</b> · complaints found on each site (133 in total), as of 4 Dec 2026<br>
+<a href="https://www.capterra.com/p/179311/Rocketbots/reviews/"><img src="docs/logos/capterra.png" height="27" align="absmiddle" alt="Capterra"></a> <a href="https://www.capterra.com/p/179311/Rocketbots/reviews/"><b>80</b></a> &nbsp;
+<a href="https://www.trustradius.com/products/respond.io/reviews"><img src="docs/logos/trustradius.png" height="25" align="absmiddle" alt="TrustRadius"></a> <a href="https://www.trustradius.com/products/respond.io/reviews"><b>23</b></a> &nbsp;
+<a href="https://www.trustpilot.com/review/respond.io"><img src="docs/logos/trustpilot.png" height="28" align="absmiddle" alt="Trustpilot"></a> <a href="https://www.trustpilot.com/review/respond.io"><b>22</b></a> &nbsp;
+<a href="https://www.g2.com/products/respond-io/reviews"><img src="docs/logos/g2.png" height="30" align="absmiddle" alt="G2"></a> <a href="https://www.g2.com/products/respond-io/reviews"><b>4</b></a> &nbsp;
+<a href="https://play.google.com/store/apps/details?id=com.respond.inbox.io"><img src="docs/logos/google-play.png" height="27" align="absmiddle" alt="Google Play"></a> <a href="https://play.google.com/store/apps/details?id=com.respond.inbox.io"><b>3</b></a> &nbsp;
+<a href="https://apps.apple.com/us/app/respond-io-inbox/id1667772955?see-all=reviews"><img src="docs/logos/app-store.png" height="30" align="absmiddle" alt="App Store"></a> <a href="https://apps.apple.com/us/app/respond-io-inbox/id1667772955?see-all=reviews"><b>1</b> (US)</a></td></tr>
+</table>
 
-### Who this is for
+<br>
 
-<img src="docs/persona.svg" width="100%" alt="Persona: a non-technical owner or marketing/sales lead at a small B2C business who signs up for the self-serve 7-day trial and already talks to customers on the WhatsApp Business app. What confuses her: too many choices, setup fails in the Meta step without a clear reason, and no clear path from the checklist to a first reply.">
+### Who gets stuck, and where
 
-A non-developer at a small B2C business who **already replies to customers in the WhatsApp Business app** `[Assumption]`.
+**I built this person and journey from the research above.**
 
-### The journey
+She runs or markets a small business and isn't a developer. She tries the trial alone, so no one helps when she gets stuck, and she likely already uses the WhatsApp Business app.
 
-<img src="docs/user-journey.svg" width="100%" alt="User journey from sign-up to a first reply. Checklist: users can't tell where to start and setup isn't finished (8 complaints), Issue 2. Connect channel: stuck connecting WhatsApp (4 complaints), Issue 1. Sign-up and Inbox: no review pattern. First reply: can't send when I want to (4 complaints, none from 2026), not ranked.">
+<img src="docs/task1/persona-journey.png" width="100%" alt="Persona: small-business owner or marketer, Malaysian, 30s. Not a developer, tries the trial alone, uses the WhatsApp Business app. Journey from sign-up to Inbox. Sign up: hopeful, no review pattern, no major issue. Checklist: unsure; reviewers said 'Where do I start? It's not set up yet.' (8 complaints); Issue 2, four setup tasks, no clear first step. Connect channel: stuck; reviewers said 'Stuck connecting WhatsApp (API).' (4 complaints); Issue 1, which one? why did it fail? Inbox: gave up; already left.">
 
----
+<br>
 
-### Issue 1 · Channel connection: the right WhatsApp is hard to find, and nothing checks you're ready
-**Confused → stuck** · 4 complaints (1 from 2026)
+### The two problems, up close
 
-<img src="docs/issue-1.svg" width="100%" alt="Issue 1 in three cards: the channel catalog has too many choices and two WhatsApp cards; the connect screen does not check requirements before you start; a failed Meta step shows no reason.">
+**Both happen before new users reach the Inbox.**
 
-<p><img src="docs/evidence/task1-02-channel-catalog.jpg" width="49%" alt="Channel catalog with two WhatsApp cards: WhatsApp Business Platform (API) and WhatsApp Cloud API."> <img src="docs/evidence/task1-03-connect-screen.jpg" width="49%" alt="WhatsApp Business Platform (API) connect screen: Get started, Skip and connect via Facebook, and a small 'Need to connect WhatsApp Business App? Click here' link."></p>
+<table>
+<tr><th></th><th align="left" width="50%">Issue 1 · Connecting a channel<br><sub>Confused → stuck</sub></th><th align="left" width="50%">Issue 2 · Too much setup first<br><sub>Confused → slowed down</sub></th></tr>
+<tr><th align="left">Screenshot</th><td><img src="docs/task1/issue-1-channel-catalog.png" width="100%" alt="Channel catalog: 10+ channel cards at once, with two WhatsApp options marked 1: WhatsApp Business Platform (API) and WhatsApp Cloud API."></td><td><img src="docs/task1/issue-2-checklist.png" width="100%" alt="Onboarding checklist: 1 the progress bar at 1 of 4, 2 four setup tasks that look equally important, 3 the Connect Channel button."></td></tr>
+<tr><th align="left">Where</th><td>Channel catalog → Meta's pop-up</td><td>Onboarding checklist</td></tr>
+<tr><th align="left">What goes wrong</th><td>10+ channels and two WhatsApp options with technical names. People can't tell which one they need.</td><td>Four setup tasks look equally important. I didn't even click Connect Channel at first.</td></tr>
+<tr><th align="left">Who it hurts</th><td>New users picking their first channel. No channel, no chats, no reason to pay.</td><td>Every new user. Trial days go to setup, not replies.</td></tr>
+<tr><th align="left">Fix idea</th><td>Ask which apps they already use to chat, then show those first instead of the full list.</td><td>Make Connect Channel the one clear first step (Hick's law: fewer choices, faster start).</td></tr>
+<tr><th align="left">Evidence</th><td>4 complaints (1 from 2026) · <a href="https://respond.io/help/whatsapp/whatsapp-coexistence">help pages</a> (I connected Messenger, not WhatsApp)</td><td>8 complaints (5 from 2026) · <a href="https://youtu.be/t-2APkKO8Lw">my walkthrough</a></td></tr>
+</table>
 
-<sub>① Two WhatsApp cards, both named after Meta products. ② Nothing on this screen says what you need before you start; the requirements are only in the help centre `[Docs]`. ③ If you already use the WhatsApp Business app, your path is one small link. `[Observed]`</sub>
+#### Ranking: which to fix first
 
-**Why it matters.** Nothing works until a channel is connected, and a wrong pick can cost the number in the phone app. No channel, no conversations, no conversion `[Assumption]`.
+| # | Problem | Why this rank |
+|:--|:--|:--|
+| 1 | Issue 1 · Connecting a channel | Without a channel, no messages come in and the Inbox stays empty. People can't use respond.io at all. |
+| 2 | Issue 2 · Too much setup first | Setup tasks slow people down, but they can still connect a channel and reach the Inbox. |
 
-<details>
-<summary>Details and sources</summary>
+**Task 2 fixes Issue 1.** Issue 2 has more complaints, but being stuck is worse than being slowed down. respond.io can also fix it on its own screens, without changing Meta's pop-up.
 
-- **Where:** Checklist → Connect Channel → *Workspace settings › Channels* → WhatsApp connect screen → Meta's pop-up.
-- `[Docs]` Coexistence needs app 2.24.17+, no Meta Business Agent, and opening the app every 14 days; the API path needs the number removed from the app. The connect screen shows none of this `[Observed]`.
-- `[Docs]` A failed Meta sign-up shows *Continue to feature setup* instead of *Finish*; the reason is only in Meta Business Suite.
-- `[Review]` Channel setup is complex, the API connection is confusing, and there's no help with Meta problems.
-- `[Docs]` respond.io · [WhatsApp Coexistence](https://respond.io/help/whatsapp/whatsapp-coexistence) · [Connecting channels](https://respond.io/help/quick-start/connecting-channels) · [WhatsApp API Quick Start](https://respond.io/help/whatsapp/whatsapp-api-quick-start) · [WhatsApp Cloud API](https://respond.io/help/whatsapp/whatsapp-cloud-api)
-- `[Docs]` Meta · [Embedded Signup errors](https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/errors/)
-- `[Review]` T1.3 · Capterra 2025-09-23: initial setup is complex when adding channels · Capterra 2025-09-23: the API connection is confusing at first → [page 2](https://www.capterra.com/p/179311/Rocketbots/reviews/?page=2) · Trustpilot 2026-01-19, 1★: no help with WhatsApp API and Meta issues → [review](https://www.trustpilot.com/reviews/696e13e84dc07e4f2b5cc0fe) (the profile carries an archive notice)
-- `[Review]` T2.4 · TrustRadius 2025-10-28: wants to connect the normal WhatsApp (Business app) → [reviews](https://www.trustradius.com/products/respond.io/reviews)
-- Same Meta step at competitors: Twilio [error 63110](https://www.twilio.com/docs/api/errors/63110) · Wati [Coexistence troubleshooting](https://support.wati.io/en/articles/11875544-troubleshooting-whatsapp-coexistence-signup-process-common-issues-and-how-to-resolve-them). The Meta pop-up is structural; the guidance around it is respond.io's.
+> **Problem statement**\
+> New users can't tell which setup task comes first, then have to find their channel in a list of 10+. Some give up before they reach the Inbox.
+>
+> **Hypothesis**\
+> If I make Connect Channel the clear first step, and show the apps people already use to chat instead of the full list, more new users will connect a channel.
 
-</details>
-
----
-
-### Issue 2 · Setup before value: four setup tasks come before a first conversation
-**Confused, then slowed down** · 8 complaints (5 from 2026)
-
-<img src="docs/issue-2.svg" width="100%" alt="Issue 2 in three cards: the checklist counts four setup tasks and none is a first conversation; Connect Channel leaves the checklist for Workspace settings; Lifecycle gives every new contact a stage; the stages start at New Lead.">
-
-<img src="docs/evidence/task1-01-checklist.jpg" width="100%" alt="Onboarding checklist at 1 of 4 after connecting Messenger, with Lifecycle open: default stages New Lead, Hot Lead, Payment, Customer, and Cold Lead as a lost stage.">
-
-<sub>① Progress counts four setup tasks (1 of 4 after I connected Messenger). ② None of the four is a first conversation. ③ Connect Channel opens Workspace settings in a new tab. `[Observed]`</sub>
-
-**Why it matters.** Trial days go into setup that doesn't produce a reply. It's the strongest recent pattern: 5 of the 9 sign-up → Inbox complaints from 2026.
-
-<details>
-<summary>Details and sources</summary>
-
-- **Where:** the onboarding checklist and the *Workspace settings* it opens.
-- `[Observed]` **Connect Channel** opens *Workspace settings › Channels* in a new tab, away from the checklist.
-- `[Review]` Complex and overwhelming at first; setup takes long; not plug-and-play.
-- `[Docs]` respond.io · [Getting started with respond.io](https://respond.io/help/quick-start/getting-started-with-respond-io) · [Lifecycle](https://respond.io/help/workspace-settings/workspace-settings-lifecycle) · FAQ [Is there a learning curve?](https://respond.io/faqs/is-there-a-learning-curve-in-using-respondio)
-- `[Review]` T1.2 (all 2026) · Capterra: Ryan C. 2026-01-23 (not plug-and-play) · Joel M. 2026-03-17 (three months setting up calling) · Eleneida T. 2026-07-01 (advanced setup takes time) · Capterra AI summary 2026-11-16 (implementation is complex and takes time) → [reviews](https://www.capterra.com/p/179311/Rocketbots/reviews/)
-- `[Review]` T1.1 · Capterra: Manuel R. 2026-11-28 (setup a bit complex at first) · Stef D. 2025-12-02 (overwhelming at first) · 2022 review (complex) → [reviews](https://www.capterra.com/p/179311/Rocketbots/reviews/) · Trustpilot 2023-10-17 (overcomplicated) → [review](https://www.trustpilot.com/reviews/652ec37ef9aa1756e5addc8e)
-
-</details>
-
----
-
-### Ranking and the Task 2 choice
-
-| # | Issue | Why this rank | Confidence |
-|---|---|---|---|
-| 1 | Channel connection | Blocks: nothing works until it passes | Medium · 4 reviews, 1 from 2026 |
-| 2 | Setup before value | Slows but doesn't stop | Medium–high · 8 reviews, 5 from 2026 |
-
-Ranked by reach × severity × business impact. **Fixing in Task 2: Issue 1**, the part respond.io controls: the choice before Meta's pop-up and the result after it.
-
-- **Why not Issue 2:** it has more recent reviews, but it's spread across the checklist, settings and product concepts. Issue 1 blocks every new user at one step, so fixing it is the narrowest change that can move the channel-connection metric.
-- **Effort:** likely small `[Assumption]`. The fix changes only respond.io's own screens before and after Meta's pop-up, not Meta's flow.
-- **Direction:** recommend one WhatsApp path from the user's situation, check requirements before Meta's pop-up, and explain a failed sign-up in plain language with a next step.
-- **Not ranked:** the 24-hour window (after the Inbox, Meta's rule) and an empty first Inbox (no complaints).
+<br>
 
 ### How I'd measure it (Pendo)
 
-<img src="docs/measure-pendo.svg" width="100%" alt="Pendo funnel report, Unique Visitors, New trial workspaces, last 30 days. Five steps: Signup - Welcome (Page), Settings - Channels (Page), Channel card - WhatsApp (Feature), Connect WhatsApp - Continue (Feature), channel_connected (Track Event). Step 4 is where the fix acts. Grouped by connectFlow, completion goes from 30.0% (current) to 34.5% (v2), and step 4 conversion from 66% to 73%. Illustrative numbers.">
+**To test my hypothesis, I'd check if more new users connect a channel.**
 
-<sub>Pendo funnel report, laid out like the Funnels report in the Pendo Help Center. Illustrative numbers, not respond.io data; tag names are my proposal.</sub>
+<img src="docs/task1/measure-pendo.png" width="100%" alt="Example Pendo Funnels report with made-up numbers: new trial workspaces, last 30 days, unique visitors. Five steps: 1 Signup - Welcome (page), 2 Settings - Channels (page), 3 Channel card - Click (feature), 4 Channel sign-in - Continue (feature, where the fix acts), 5 channel_connected (track event). Completed by version: 30.0% current to 34.5% new. Step 4 conversion: 66% current, 73% new.">
 
-**Primary:** funnel completion from the *Signup - Welcome* page to the `channel_connected` Track Event, for the *New trial workspaces* segment, grouped by the visitor metadata `connectFlow` (current / v2). **Step to watch:** step 4, *Channel card - WhatsApp* → *Connect WhatsApp - Continue*, where the fix acts. **Guardrails:** `channel_disconnected` and `first_reply_sent` within 7 days (Data Explorer), setup tickets, trial → paid. **Target:** +15% relative on completion (a sizing assumption). **Baseline** from Pendo before launch.
+<sub>Example of a Pendo Funnels report. The numbers are made up; I'd get the real starting numbers from Pendo before launch. Tag names are my suggestion.</sub>
 
-**How the A/B works:** Pendo reports on groups but doesn't split traffic. A feature flag gives each new workspace current or v2 (50/50, sample size fixed first), and the app passes it to Pendo as `connectFlow`. Ship v2 if completion and step 4 conversion go up and 7-day disconnects don't rise.
+<table>
+<tr><th align="left">Count</th><td width="2000">How many new trial users connect a channel: the 5 steps above, from sign-up to <code>channel_connected</code>.</td></tr>
+<tr><th align="left">Success</th><td>More people connect in the new version, e.g. 30% → 34.5% (15% more). Step 4, where people get stuck signing in, should improve most.</td></tr>
+<tr><th align="left">Compare</th><td>Half of new workspaces get the new version, half keep the current one. Pendo shows the two side by side.</td></tr>
+<tr><th align="left">Watch&nbsp;for</th><td>More people disconnecting their channel within 7 days, or asking for setup help.</td></tr>
+</table>
 
-<details>
-<summary>Tags, events and metadata</summary>
-
-**Funnel steps**
-
-| # | Step | Pendo type | Tag or event |
-|---|---|---|---|
-| 1 | Sign up | Page | Signup - Welcome |
-| 2 | Channel catalog | Page | Settings - Channels |
-| 3 | Pick an option | Feature | Channel card - WhatsApp |
-| 4 | Meta sign-up | Feature | Connect WhatsApp - Continue |
-| 5 | Channel active | Track Event | `channel_connected` (`channel_type`, `status`) |
-
-**Track Events for breakdowns and guardrails**
-
-| Event | Key properties |
-|---|---|
-| `channel_option_selected` | `channel`, `whatsapp_path` (coexistence / new number), `selected_via` (question / catalog) |
-| `whatsapp_requirements_checked` (new, from the fix) | `all_met`, `missing` |
-| `meta_signup_started` → `meta_signup_completed` / `meta_signup_abandoned` | `path`, `last_step` |
-| `channel_connect_failed` | `error_code` |
-| `channel_disconnected` | `days_since_connect` |
-| `first_reply_sent` | `minutes_since_signup` |
-
-**Metadata:** visitor `connectFlow` (current / v2); account `plan`, `trialStartDate`.
-
-</details>
-
-**Limits.** One evaluator; reviews show where people struggle, not how often; docs can differ from the live UI. Pendo funnels count visitors, not workspaces, so a workspace-level rate needs grouping by account.
+**Limits.** I did this alone, so one person sorted all the complaints. Reviews show where people struggle, not how often, and 80 of the 133 complaints come from one site (Capterra). Help pages can differ from the live app.
 
 ## Task 2 · Build the improvement
 
