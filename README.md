@@ -3,10 +3,10 @@
 Product Designer assessment · Harbor Kim · Dec 3–7, 2026 (5 days)
 
 <table>
-<tr><td width="2000">🗂️ <b>GitHub repo</b> · code, components and this write-up</td><td><a href="https://github.com/Harbor-K/respondio-onboarding">Copy&nbsp;repo&nbsp;link</a></td></tr>
-<tr><td><img src=".storybook/static/favicon-hh.svg" width="20" height="20" align="absmiddle" alt="HH"> <b>Prototype</b> · the improved onboarding step (Task 2)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Open&nbsp;prototype&nbsp;→</a></td></tr>
+<tr><td width="2000"><picture><source media="(prefers-color-scheme: dark)" srcset=".storybook/static/icon-github-white.svg"><img src=".storybook/static/icon-github-black.svg" width="20" height="20" align="absmiddle" alt="GitHub"></picture> <b>GitHub repo</b> · code, components and this write-up</td><td><a href="https://github.com/Harbor-K/respondio-onboarding">Copy&nbsp;repo&nbsp;link</a></td></tr>
+<tr><td><img src=".storybook/static/icon-prototype.svg" width="20" height="20" align="absmiddle" alt="IH"> <b>Prototype</b> · the improved onboarding step (Task 2)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Open&nbsp;prototype&nbsp;→</a></td></tr>
 <tr><td><img src=".storybook/static/favicon-h.png" width="20" height="20" align="absmiddle" alt="H"> <b>Storybook</b> · tokens and components with every state</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Open&nbsp;Storybook&nbsp;→</a></td></tr>
-<tr><td>🤖 <b>AI-built screen</b> · made from my component guide (Task 3)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/second-screen/">Open&nbsp;screen&nbsp;→</a></td></tr>
+<tr><td><img src=".storybook/static/icon-ai-built.svg" width="20" height="20" align="absmiddle" alt="AI"> <b>AI-built screen</b> · made from my component guide (Task 3)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/second-screen/">Open&nbsp;screen&nbsp;→</a></td></tr>
 </table>
 
 <br>
@@ -26,17 +26,7 @@ Product Designer assessment · Harbor Kim · Dec 3–7, 2026 (5 days)
 
 ## Task 1 · Find the problem
 
-<table>
-<tr><td>
-
-**TL;DR: 2 problems stop new users before they reach the Inbox.**
-
-- **Connecting a channel:** all 10+ channels show at once, so people can't tell which one they need. New users get confused, then stuck.
-- **Too much setup first:** four setup tasks look equally important, so people don't know where to start. New users get confused, then slowed down.
-- **What I fix in Task 2:** connecting a channel, because nothing else works until it's done. I'll measure how many new trial users connect a channel (Pendo funnel).
-
-</td></tr>
-</table>
+<img src="docs/task1/tldr.png" width="100%" alt="TL;DR: 2 problems stop new users before they reach the Inbox. Connecting a channel: all 10+ channels show at once, so people can't tell which one they need. New users get confused, then stuck. Too much setup first: four setup tasks look equally important, so people don't know where to start. New users get confused, then slowed down. What I fix in Task 2: connecting a channel, because nothing else works until it's done. I'll measure how many new trial users connect a channel (Pendo funnel).">
 
 <br>
 
@@ -100,17 +90,7 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 **Task 2 fixes Issue 1.** Issue 2 has more complaints, but being stuck is worse than being slowed down. respond.io can also fix it on its own screens, without changing Meta's pop-up.
 
-<table>
-<tr><td>
-
-**Problem statement**\
-New users can't tell which setup task comes first, then have to find their channel in a list of 10+. Some give up before they reach the Inbox.
-
-**Hypothesis**\
-If I make Connect Channel the clear first step, and show the apps people already use to chat instead of the full list, more new users will connect a channel.
-
-</td></tr>
-</table>
+<img src="docs/task1/problem-hypothesis.png" width="100%" alt="Problem statement: New users can't tell which setup task comes first, then have to find their channel in a list of 10+. Some give up before they reach the Inbox. Hypothesis: If I make Connect Channel the clear first step, and show the apps people already use to chat instead of the full list, more new users will connect a channel.">
 
 <br>
 
