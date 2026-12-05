@@ -166,16 +166,14 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 ## Roadmap
 
-How I'm using the five days, from finding the problem to making the fix reusable.
-
 <img src="docs/roadmap.svg" width="100%" alt="Five-day plan: Thu 3 first interview and setup, Fri 4 Task 1 find, Sat 5 to Sun 6 Task 2 build (tokens, components, prototype, 1 user test), Mon 7 Task 3 reuse and submit.">
 
 <table>
 <tr><th align="left">Day</th><th align="left" width="1000">Decision</th><th align="left" width="1000">AI use</th></tr>
 <tr><td>Thu&nbsp;3&nbsp;Dec<br>Setup</td><td>Set up Storybook and the deploy first, so every later step is live</td><td>Claude Code set up the repo, Storybook and the GitHub Pages deploy</td></tr>
 <tr><td>Fri&nbsp;4&nbsp;Dec<br>Task&nbsp;1&nbsp;·&nbsp;Find</td><td>Fix Issue 1 (channel connection): it blocks the first reply</td><td>Claude for research, review coding and visuals; every claim tagged and linked to a source</td></tr>
-<tr><td>Sat&nbsp;5&#8288;–&#8288;Sun&nbsp;6&nbsp;Dec<br>Task&nbsp;2&nbsp;·&nbsp;Build</td><td>–</td><td>–</td></tr>
-<tr><td>Mon&nbsp;7&nbsp;Dec<br>Task&nbsp;3&nbsp;·&nbsp;Reuse</td><td>–</td><td>–</td></tr>
+<tr><td>Sat&nbsp;5&#8288;–&#8288;Sun&nbsp;6&nbsp;Dec<br>Task&nbsp;2&nbsp;·&nbsp;Build</td><td>Ask which apps people use, then show those first. Build only WhatsApp end to end: it’s the app the persona uses</td><td>Claude Code built the components, stories and prototype, tested every story and checked spacing on the 8px grid. Claude also drafted the user test plan</td></tr>
+<tr><td>Mon&nbsp;7&nbsp;Dec<br>Task&nbsp;3&nbsp;·&nbsp;Reuse</td><td><i>Planned:</i> one guide for both people and AI tools, so everyone builds from the same parts</td><td><i>Planned:</i> an AI tool builds a second screen from the guide, and I note what I had to correct</td></tr>
 <tr><td><b>If&nbsp;shipped</b></td><td colspan="2">Release behind a feature flag as an A/B test, measure the funnel for a few weeks, then keep or iterate based on the result.</td></tr>
 </table>
 
