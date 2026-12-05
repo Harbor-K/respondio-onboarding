@@ -293,7 +293,7 @@
 
 /* SettingsSidebar: the Workspace settings menu */
 .rio-settings-nav {
-  flex: none; width: 215px; padding: var(--rio-space-2) 10px var(--rio-space-6) 10px;
+  flex: none; width: var(--rio-size-sidebar); padding: var(--rio-space-2) 10px var(--rio-space-6) 10px;
   background: var(--rio-color-surface); border-right: 1px solid var(--rio-color-border); overflow-y: auto;
 }
 .rio-settings-nav__title { padding: 5px var(--rio-space-2) 15px; font-size: var(--rio-font-size-md); font-weight: var(--rio-font-weight-semibold); line-height: 20px; }
@@ -552,7 +552,7 @@
 
 /* BeforeWhatsAppPage: respond.io's WhatsApp connect page today */
 .rio-channel-panel {
-  flex: none; width: 215px; padding: 64px 18px var(--rio-space-6) 18px; overflow-y: auto;
+  flex: none; width: var(--rio-size-sidebar); padding: 64px 18px var(--rio-space-6) 18px; overflow-y: auto;
   background: var(--rio-color-surface); border-right: 1px solid var(--rio-color-border);
 }
 .rio-channel-panel .rio-channel-icon { width: 128px; height: 128px; margin-left: 12px; }

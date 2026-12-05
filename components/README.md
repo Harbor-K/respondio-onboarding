@@ -5,11 +5,11 @@ Components for the improved "connect WhatsApp" step (Issue 1 fix), organised by 
 ```
 atoms/       Button, Badge, Checkbox, ChannelIcon, Icon, ProgressBar
 molecules/   ChannelCard, SetupAlert, ChecklistTask, NavItem
-organisms/   RequirementChecklist, NavRail, TrialBanner, SettingsSidebar, MetaWindow (mock of Meta's pop-up)
+organisms/   RequirementChecklist, NavRail, TrialBanner (+ BannerSlot), SettingsSidebar, MetaWindow (mock of Meta's pop-up)
 templates/   AppLayout, SettingsLayout
-pages/       OnboardingPage, CatalogPage (before), BeforeResultPage (before), ConnectWhatsAppPage (after), InboxPage (after)
+pages/       OnboardingPage (both), CatalogPage (before), BeforeWhatsAppPage (before), BeforeResultPage (before), ConnectWhatsAppPage (after), InboxPage (after)
 styles.css   styles for all levels (imports tokens/tokens.css)
-data.js      illustrative copy, the question's answers, the two paths and their checks
+data.js      respond.io's catalog copy, the question's answers, the two paths and their checks
 analytics.js track(event, props): logs measurement events to the console
 index.js     exports everything
 ```

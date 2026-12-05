@@ -14,16 +14,16 @@ Use the token, never the hex value.
 <ColorTable tokens={[
   { name: '--rio-color-bg', use: 'App background, nav rail, channel cards' },
   { name: '--rio-color-surface', use: 'Settings menu, checklist panel, dialogs' },
-  { name: '--rio-color-surface-raised', use: 'Onboarding tasks, checkbox rows, path options, active settings item' },
-  { name: '--rio-color-surface-hover', use: 'Pressed secondary button; disabled primary button; progress track' },
-  { name: '--rio-color-surface-info', use: 'Trial banner' },
+  { name: '--rio-color-surface-raised', use: 'Onboarding tasks, checkbox rows, workspace button, search field' },
+  { name: '--rio-color-surface-hover', use: 'Pressed secondary button; disabled primary button; Lifecycle stage chips' },
+  { name: '--rio-color-surface-info', use: 'Trial banner, help bar, active settings item, selected answer' },
   { name: '--rio-color-secondary-hover', use: 'Hovered secondary and tertiary buttons' },
 ]} />
 
 ## Borders
 
 <ColorTable tokens={[
-  { name: '--rio-color-border', use: 'Default border on cards, panels and dividers' },
+  { name: '--rio-color-border', use: 'Default border on cards, panels and dividers; progress track' },
   { name: '--rio-color-border-strong', use: 'Checkbox and radio outlines; hovered cards and rows' },
   { name: '--rio-color-border-selected', use: 'Selected path option, recommended card' },
 ]} />
@@ -34,6 +34,7 @@ Use the token, never the hex value.
   { name: '--rio-color-text', use: 'Titles and body text' },
   { name: '--rio-color-text-muted', use: 'Descriptions, helper text, group labels' },
   { name: '--rio-color-text-disabled', use: 'Disabled labels' },
+  { name: '--rio-color-icon-muted', use: 'Settings-menu icons, unticked checklist ticks' },
   { name: '--rio-color-text-on-primary', use: 'Text on the primary button (black, as in respond.io)' },
 ]} />
 
@@ -51,6 +52,8 @@ Use the token, never the hex value.
   { name: '--rio-color-danger', use: 'Failed step, error border' },
   { name: '--rio-color-danger-soft', use: 'Error background' },
   { name: '--rio-color-focus', use: 'Keyboard focus ring' },
+  { name: '--rio-color-onboarding', use: 'Onboarding icon in the rail and its active bar' },
+  { name: '--rio-color-onboarding-progress', use: "Fill of the rail's small onboarding progress bar" },
 ]} />
 
 ## Contrast

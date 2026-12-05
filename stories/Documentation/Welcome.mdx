@@ -8,6 +8,8 @@ import { Meta } from '@storybook/addon-docs/blocks';
 
 This Storybook holds the design tokens and components for one fix in respond.io's onboarding: **connecting a first WhatsApp channel**. It is part of a Product Designer assessment. The full write-up is in the [README on GitHub](https://github.com/Harbor-K/respondio-onboarding#readme), and the clickable prototype is [here](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/).
 
+The prototype is built from these same components, so every screen in it is a story here. Its **Before** and **After** start on the same "Let's get started" page and only differ from **Connect Channel** on; the Before / After switch sits in the trial banner, marked with a dashed outline.
+
 A 7-day trial only pays off if a new user connects a channel and has a first customer conversation before it ends. This library:
 
 - shows the fix for the step where new users get stuck (Issue 1, from Task 1),
@@ -35,7 +37,7 @@ Components follow **atomic design**: small parts combine into bigger ones, and e
     <tr><td><b>Molecules</b></td><td>Atoms combined into one job: ChannelCard (also the selectable answers to the first question), SetupAlert, ChecklistTask, NavItem.</td></tr>
     <tr><td><b>Organisms</b></td><td>Sections of a screen: RequirementChecklist, and the app frame (nav rail, trial banner, settings menu, a mock of Meta's pop-up).</td></tr>
     <tr><td><b>Templates</b></td><td>Page layouts without content: the app layout and the Workspace settings layout.</td></tr>
-    <tr><td><b>Pages</b></td><td>Real screens: <b>Before</b> (today's flow) and <b>After</b> (the fix), step by step, ending in the first conversation in the Inbox.</td></tr>
+    <tr><td><b>Pages</b></td><td>Real screens: <b>Before</b> (today's flow: checklist, Channel Catalog, WhatsApp page, result after Meta) and <b>After</b> (the fix), step by step, ending in the first conversation in the Inbox.</td></tr>
   </tbody>
 </table>
 
@@ -72,4 +74,4 @@ npm run dev          # prototype at http://localhost:5173/improved-step/ (add ?o
 
 ## Status
 
-Work in progress for the assessment. Copy and the channel list are illustrative, not respond.io's. Channel logos are from Simple Icons and belong to their brands.
+Work in progress for the assessment. The app frame, checklist, Channel Catalog and today's WhatsApp page were checked side by side against the live app on 5 Dec 2026: sizes, colours and copy were read from it, and the icons are respond.io's own glyphs. The pictures inside cards (channel collage, video thumbnail) are stand-ins. The After screens and their copy are the proposal. Channel logos are from Simple Icons and belong to their brands.
