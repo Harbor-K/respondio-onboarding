@@ -26,17 +26,12 @@ Product Designer assessment · Harbor Kim · Dec 3–7, 2026 (5 days)
 
 ## Task 1 · Find the problem
 
-<table>
-<tr><td>
-
-**TL;DR: 2 problems stop new users before they reach the Inbox.**
-
-- **Connecting a channel:** all 10+ channels show at once, so people can't tell which one they need. New users get confused, then stuck.
-- **Too much setup first:** four setup tasks look equally important, so people don't know where to start. New users get confused, then slowed down.
-- **What I fix in Task 2:** connecting a channel, because nothing else works until it's done. I'll measure how many new trial users connect a channel (Pendo funnel).
-
-</td></tr>
-</table>
+> [!NOTE]
+> **TL;DR: 2 problems stop new users before they reach the Inbox.**
+>
+> - **Connecting a channel:** all 10+ channels show at once, so people can't tell which one they need. New users get confused, then stuck.
+> - **Too much setup first:** four setup tasks look equally important, so people don't know where to start. New users get confused, then slowed down.
+> - **What I fix in Task 2:** connecting a channel, because nothing else works until it's done. I'll measure how many new trial users connect a channel (Pendo funnel).
 
 <br>
 
@@ -100,17 +95,12 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 **Task 2 fixes Issue 1.** Issue 2 has more complaints, but being stuck is worse than being slowed down. respond.io can also fix it on its own screens, without changing Meta's pop-up.
 
-<table>
-<tr><td>
-
-**Problem statement**\
-New users can't tell which setup task comes first, then have to find their channel in a list of 10+. Some give up before they reach the Inbox.
-
-**Hypothesis**\
-If I make Connect Channel the clear first step, and show the apps people already use to chat instead of the full list, more new users will connect a channel.
-
-</td></tr>
-</table>
+> [!NOTE]
+> **Problem statement**\
+> New users can't tell which setup task comes first, then have to find their channel in a list of 10+. Some give up before they reach the Inbox.
+>
+> **Hypothesis**\
+> If I make Connect Channel the clear first step, and show the apps people already use to chat instead of the full list, more new users will connect a channel.
 
 <br>
 
@@ -135,17 +125,12 @@ If I make Connect Channel the clear first step, and show the apps people already
 
 ## Task 2 · Build the improvement
 
-<table>
-<tr><td>
-
-**TL;DR: New users start with Connect Channel and see the apps they already use first.**
-
-- **Start here:** Connect Channel is the one first step on the checklist.
-- **Ask, then show:** one question, “Where do customers message you now?”, puts those apps first. For WhatsApp, one more question picks the right option.
-- **Fewer failures:** a short check runs before Meta’s pop-up, and the result gives one clear next step.
-
-</td></tr>
-</table>
+> [!NOTE]
+> **TL;DR: New users start with Connect Channel and see the apps they already use first.**
+>
+> - **Start here:** Connect Channel is the one first step on the checklist.
+> - **Ask, then show:** one question, “Where do customers message you now?”, puts those apps first. For WhatsApp, one more question picks the right option.
+> - **Fewer failures:** a short check runs before Meta’s pop-up, and the result gives one clear next step.
 
 <table>
 <tr><th align="left">Asked for</th><th align="left" width="2000">Where</th></tr>
