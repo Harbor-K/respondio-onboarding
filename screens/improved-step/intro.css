@@ -1,0 +1,55 @@
+/* Prototype-only coach mark for the Before / After switch (see Intro.jsx). Not part of respond.io,
+   so it lives with the screen and not in components/. Uses the design tokens, except the dim,
+   which is darker than respond.io's dialog overlay so the lit switch stands out on a dark page. */
+.rio-intro {
+  --rio-intro-dim: rgba(0, 0, 0, 0.72);
+  --rio-intro-halo: color-mix(in srgb, var(--rio-color-primary) 35%, transparent);
+  position: fixed; inset: 0; z-index: 30; pointer-events: none;
+}
+
+.rio-intro__catcher { position: absolute; inset: 0; pointer-events: auto; }
+
+.rio-intro__spotlight {
+  position: fixed; border-radius: var(--rio-radius-pill);
+  /* Same three layers in every frame (ring, halo, dim), so the pulse never touches the dim. */
+  box-shadow: 0 0 0 2px var(--rio-color-primary), 0 0 0 2px transparent, 0 0 0 9999px var(--rio-intro-dim);
+  animation: rio-intro-fade 200ms ease-out, rio-intro-pulse 1.8s ease-in-out 300ms infinite;
+}
+
+.rio-intro__tip {
+  position: fixed; padding: var(--rio-space-4); pointer-events: auto;
+  border: 1px solid var(--rio-color-border-selected); border-radius: var(--rio-radius-lg);
+  background: var(--rio-color-surface-raised); color: var(--rio-color-text);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  animation: rio-intro-rise 240ms ease-out;
+}
+/* Arrow pointing up at the switch. */
+.rio-intro__tip::before {
+  content: ''; position: absolute; top: -7px; left: calc(var(--rio-intro-arrow) - 6px);
+  width: 12px; height: 12px; transform: rotate(45deg);
+  background: var(--rio-color-surface-raised);
+  border-top: 1px solid var(--rio-color-border-selected); border-left: 1px solid var(--rio-color-border-selected);
+}
+
+.rio-intro__eyebrow {
+  margin-bottom: var(--rio-space-1);
+  color: var(--rio-color-primary); font-size: var(--rio-font-size-xs); font-weight: var(--rio-font-weight-semibold);
+  letter-spacing: 0.04em; text-transform: uppercase;
+}
+.rio-intro__title { margin-bottom: var(--rio-space-2); font-size: var(--rio-font-size-md); font-weight: var(--rio-font-weight-semibold); line-height: var(--rio-line-height-tight); }
+.rio-intro__body { display: flex; flex-direction: column; gap: var(--rio-space-2); color: var(--rio-color-text-muted); }
+.rio-intro__body strong { color: var(--rio-color-text); font-weight: var(--rio-font-weight-semibold); }
+.rio-intro__footer {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--rio-space-3);
+  margin-top: var(--rio-space-4);
+}
+.rio-intro__hint { color: var(--rio-color-text-muted); font-size: var(--rio-font-size-xs); }
+
+@keyframes rio-intro-fade { from { opacity: 0; } }
+@keyframes rio-intro-rise { from { opacity: 0; transform: translateY(-4px); } }
+@keyframes rio-intro-pulse {
+  50% { box-shadow: 0 0 0 2px var(--rio-color-primary), 0 0 0 8px var(--rio-intro-halo), 0 0 0 9999px var(--rio-intro-dim); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rio-intro__spotlight, .rio-intro__tip { animation: none; }
+}
