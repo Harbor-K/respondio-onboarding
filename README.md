@@ -22,14 +22,21 @@ Product Designer assessment · Harbor Kim · Dec 3–7, 2026 (5 days)
 - Help new users connect a channel without having to learn how, so fewer quit during the trial and more subscribe after it.
 - Build parts that other designers, engineers and AI tools can reuse.
 
-<br>
+<br><br>
 
 ## Task 1 · Find the problem
 
-> **TL;DR: 2 problems stop new users before they reach the Inbox.**
-> - **Connecting a channel:** all 10+ channels show at once, so people can't tell which one they need. New users get confused, then stuck.
-> - **Too much setup first:** four setup tasks look equally important, so people don't know where to start. New users get confused, then slowed down.
-> - **What I fix in Task 2:** connecting a channel, because nothing else works until it's done. I'll measure how many new trial users connect a channel (Pendo funnel).
+<table>
+<tr><td>
+
+**TL;DR: 2 problems stop new users before they reach the Inbox.**
+
+- **Connecting a channel:** all 10+ channels show at once, so people can't tell which one they need. New users get confused, then stuck.
+- **Too much setup first:** four setup tasks look equally important, so people don't know where to start. New users get confused, then slowed down.
+- **What I fix in Task 2:** connecting a channel, because nothing else works until it's done. I'll measure how many new trial users connect a channel (Pendo funnel).
+
+</td></tr>
+</table>
 
 <br>
 
@@ -93,11 +100,17 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 **Task 2 fixes Issue 1.** Issue 2 has more complaints, but being stuck is worse than being slowed down. respond.io can also fix it on its own screens, without changing Meta's pop-up.
 
-> **Problem statement**\
-> New users can't tell which setup task comes first, then have to find their channel in a list of 10+. Some give up before they reach the Inbox.
->
-> **Hypothesis**\
-> If I make Connect Channel the clear first step, and show the apps people already use to chat instead of the full list, more new users will connect a channel.
+<table>
+<tr><td>
+
+**Problem statement**\
+New users can't tell which setup task comes first, then have to find their channel in a list of 10+. Some give up before they reach the Inbox.
+
+**Hypothesis**\
+If I make Connect Channel the clear first step, and show the apps people already use to chat instead of the full list, more new users will connect a channel.
+
+</td></tr>
+</table>
 
 <br>
 
@@ -118,11 +131,19 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 **Limits.** I did this alone, so one person sorted all the complaints. Reviews show where people struggle, not how often, and 80 of the 133 complaints come from one site (Capterra). Help pages can differ from the live app.
 
+<br><br>
+
 ## Task 2 · Build the improvement
 
-> **TL;DR** Instead of choosing between two Meta product names, the user answers one question: how do you talk to customers right now? The answer recommends a path and shows why, a short check with fixes runs before Meta's pop-up, and the result either gives one reason and one button, or leads to a test message and the first conversation.
->
-> **Try it:** [prototype](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/) · [ends in a failure](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=fail) · [ends in success](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=success) · [Storybook](https://harbor-k.github.io/respondio-onboarding/)
+<table>
+<tr><td>
+
+**TL;DR** Instead of choosing between two Meta product names, the user answers one question: how do you talk to customers right now? The answer recommends a path and shows why, a short check with fixes runs before Meta's pop-up, and the result either gives one reason and one button, or leads to a test message and the first conversation.
+
+**Try it:** [prototype](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/) · [ends in a failure](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=fail) · [ends in success](https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=success) · [Storybook](https://harbor-k.github.io/respondio-onboarding/)
+
+</td></tr>
+</table>
 
 <table>
 <tr><th align="left">Asked for</th><th align="left" width="2000">Where</th></tr>
@@ -131,6 +152,8 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 <tr><td>3–5 reusable components</td><td><a href="components/"><code>components/</code></a> · <b>Button, Badge, ChannelCard, RequirementChecklist, SetupAlert</b></td></tr>
 <tr><td>Storybook with each component's states</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Storybook</a> · one entry per component, plus <b>Pages / Before</b> and <b>Pages / After</b></td></tr>
 </table>
+
+<br>
 
 ### Before and after
 
@@ -148,6 +171,8 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 | **Check** | Requirements only in the help centre. | The checks for the chosen path (4 or 3), each with a one-line fix. "Continue to Meta" unlocks when all are ticked. | A missing requirement otherwise only shows up as a failure inside Meta's pop-up `[Docs]`. |
 | **Result** | "Continue to feature setup", worked or not. | A calm failure with one reason, two steps and **Try again** (back to Meta's step), or a success that leads to a test message and the first reply in the Inbox. | A failed sign-up gave no reason `[Docs]`, and the trial only pays off with a first conversation. |
 
+<br>
+
 ### Main decisions and trade-offs
 
 - **A question instead of a recommended card.** It adds one click, but the answer decides the path. A user who already chats in the WhatsApp Business app isn't pushed into the API, where the number would stop working in the app.
@@ -159,6 +184,8 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 - **No new component for the question.** Its answers are ChannelCard's selectable state, so the set stays at five.
 - **Primary button colour.** I used respond.io's own dark-theme primary (#6BA4FF with black text, 8.38:1). An earlier draft used white on #1B70FF, which is 4.37:1 and fails WCAG 1.4.3.
 - **Real logos.** Channel logos come from Simple Icons so the catalog reads like the real one; the brands belong to their owners.
+
+<br>
 
 ### What I'd do next
 
@@ -182,11 +209,15 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 </details>
 
+<br><br>
+
 ## Task 3 · Making it reusable
 
 - Component guide for people and AI tools: [`docs/components.md`](docs/components.md)
 - Prompt used and what I corrected: [`docs/prompt.md`](docs/prompt.md)
 - Screen built by an AI tool from that guide: [`screens/second-screen/`](screens/second-screen/)
+
+<br>
 
 ### How another team would use the components
 
@@ -197,6 +228,8 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 **Ask for a change.** Open a [GitHub issue](https://github.com/Harbor-K/respondio-onboarding/issues/new/choose) with the **Component change** or **New component** template. It asks what the screen needs and why an existing component doesn't cover it. Changes land in the library first, with stories for every state, and then in screens, so one-off styles don't build up in product code.
 
 **Next step.** Copying folders is fine for one or two teams. With more, publish the folders as a versioned npm package so updates are one command.
+
+<br><br>
 
 ## Roadmap
 
@@ -212,6 +245,8 @@ How I'm using the five days, from finding the problem to making the fix reusable
 <tr><td>Mon&nbsp;7&nbsp;Dec<br>Task&nbsp;3&nbsp;·&nbsp;Reuse</td><td>–</td><td>–</td></tr>
 <tr><td><b>If&nbsp;shipped</b></td><td colspan="2">Release behind a feature flag as an A/B test, measure the funnel for a few weeks, then keep or iterate based on the result.</td></tr>
 </table>
+
+<br><br>
 
 ## Repo structure and running locally
 
