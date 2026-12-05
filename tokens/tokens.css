@@ -23,6 +23,7 @@
   /* colour · text */
   --rio-color-text: #cfd3d8;            /* body and titles               (text-primary)      */
   --rio-color-text-muted: #97a0aa;      /* descriptions, helper text     (text-secondary)    */
+  --rio-color-icon-muted: #808b99;      /* settings-menu icons, unticked checklist ticks     */
   --rio-color-text-disabled: #7a7a7f;   /* disabled labels               (button-disabled)   */
   --rio-color-text-on-primary: #000000; /* text on the primary button    (text-neutral)      */
 
@@ -37,6 +38,8 @@
   --rio-color-warning-soft: #3f3322;    /*                               (bg-warning)        */
   --rio-color-danger: #ff5f57;          /*                               (text-danger)       */
   --rio-color-danger-soft: #3a2222;     /* error background, darkened so text keeps 4.5:1 */
+  --rio-color-onboarding: #c076e5;    /* Onboarding rail icon and its bar (rail, 5 Dec)      */
+  --rio-color-onboarding-progress: #a031d8; /* fill of the rail's small onboarding bar      */
   --rio-color-focus: #bdd6ff;           /* keyboard focus ring                               */
   --rio-color-secondary-hover: rgba(206, 206, 208, 0.16); /*             (button-secondary-on-hover) */
 
@@ -77,7 +80,7 @@
   --rio-size-nav-rail: 48px;
   --rio-size-sidebar: 216px;
   --rio-size-icon: 16px;
-  --rio-size-channel-icon: 44px;
+  --rio-size-channel-icon: 48px;
 
   /* motion */
   --rio-duration-fast: 120ms;

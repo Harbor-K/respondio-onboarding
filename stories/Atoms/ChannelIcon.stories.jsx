@@ -8,6 +8,7 @@ const meta = preview.meta({ title: 'Atoms/ChannelIcon', component: ChannelIcon, 
 
 export const WhatsApp = meta.story({});
 export const Small = meta.story({ args: { size: 'sm' } });
+export const OnDisc = meta.story({ name: 'On a disc (onboarding picture)', args: { size: 'sm', disc: true } });
 export const AllChannels = meta.story({
   render: () => (
     <div style={{ display: 'flex', flexWrap: 'wrap', gap: 16 }}>

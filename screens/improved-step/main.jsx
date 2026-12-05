@@ -1,10 +1,11 @@
 import { StrictMode, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { BeforeResultPage, CatalogPage, ConnectWhatsAppPage, InboxPage, OnboardingPage } from '../../components';
+import { BannerSlot, BeforeResultPage, BeforeWhatsAppPage, CatalogPage, ConnectWhatsAppPage, InboxPage, MetaWindow, OnboardingPage } from '../../components';
 
-// Task 2 prototype.
+// Task 2 prototype. Before and After start on the same, recreated "Let's get started" page;
+// they only differ from "Connect Channel" on.
 // - After (default): checklist → connect WhatsApp (question, check, Meta, result) → Inbox → checklist.
-// - Before: checklist → today's channel catalog → today's result screen.
+// - Before: checklist → today's Channel Catalog → today's WhatsApp page → Meta → today's result screen.
 // - ?outcome=fail or ?outcome=success sets how Meta's step ends. Without it, the Meta mock asks.
 // - Events are logged to the browser console as "[event] <time> <name>".
 // - The invisible button in the bottom-left corner resets everything (facilitator only).
@@ -20,14 +21,25 @@ function After() {
   };
   if (view === 'connect') return <ConnectWhatsAppPage outcome={outcome} onExit={exit} />;
   if (view === 'inbox') return <InboxPage onBackToChecklist={() => setView('onboarding')} />;
-  return <OnboardingPage key={String(connected)} channelConnected={connected} onConnectChannel={() => setView('connect')} />;
+  return <OnboardingPage key={String(connected)} channelConnected={connected} onConnectChannel={() => setView('connect')} onNavigate={(l) => l === 'Inbox' && connected && setView('inbox')} />;
 }
 
 function Before() {
   const [view, setView] = useState('onboarding');
-  if (view === 'catalog') return <CatalogPage onBack={() => setView('onboarding')} onConnect={(name) => name.startsWith('WhatsApp') && setView('result')} />;
-  if (view === 'result') return <BeforeResultPage onBack={() => setView('catalog')} />;
-  return <OnboardingPage onConnectChannel={() => setView('catalog')} />;
+  const home = () => setView('onboarding');
+  if (view === 'catalog') return <CatalogPage onBack={home} onConnect={(name) => name.startsWith('WhatsApp Business') && setView('whatsapp')} />;
+  if (view === 'whatsapp' || view === 'meta') {
+    return (
+      <>
+        <BeforeWhatsAppPage onBack={() => setView('catalog')} onStart={() => setView('meta')} onChecklist={home} />
+        <div className="rio-scope">
+          <MetaWindow open={view === 'meta'} outcome={outcome} onFinish={() => setView('result')} onClose={() => setView('whatsapp')} />
+        </div>
+      </>
+    );
+  }
+  if (view === 'result') return <BeforeResultPage onBack={() => setView('whatsapp')} />;
+  return <OnboardingPage onConnectChannel={() => setView('catalog')} onNavigate={(l) => l === 'Settings' && setView('catalog')} />;
 }
 
 function Prototype() {
@@ -38,15 +50,17 @@ function Prototype() {
     setRun(run + 1);
     console.log(`[prototype] showing ${v}`);
   };
+  // The switch sits inside the trial banner, between the message and its buttons, so it never
+  // covers the page or pushes the recreated app down.
+  const sw = (
+    <div className="rio-proto-switch" role="group" aria-label="Prototype version">
+      <span className="rio-proto-switch__label">Prototype</span>
+      <button type="button" aria-pressed={version === 'before'} onClick={() => pick('before')}>Before</button>
+      <button type="button" aria-pressed={version === 'after'} onClick={() => pick('after')}>After</button>
+    </div>
+  );
   return (
-    <>
-      <div className="rio-scope rio-proto-bar">
-        <span className="rio-proto-bar__label" id="proto-version">Prototype</span>
-        <div className="rio-proto-bar__switch" role="group" aria-labelledby="proto-version">
-          <button type="button" aria-pressed={version === 'before'} onClick={() => pick('before')}>Before</button>
-          <button type="button" aria-pressed={version === 'after'} onClick={() => pick('after')}>After</button>
-        </div>
-      </div>
+    <BannerSlot.Provider value={sw}>
       {version === 'before' ? <Before key={run} /> : <After key={run} />}
       <button
         type="button"
@@ -54,7 +68,7 @@ function Prototype() {
         aria-label="Reset prototype"
         onClick={() => { setRun(run + 1); console.log('[prototype] reset'); }}
       />
-    </>
+    </BannerSlot.Provider>
   );
 }
 

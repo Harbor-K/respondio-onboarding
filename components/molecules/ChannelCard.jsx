@@ -3,6 +3,14 @@ import { Badge } from '../atoms/Badge';
 import { Button } from '../atoms/Button';
 import { ChannelIcon } from '../atoms/ChannelIcon';
 
+// The brand-coloured glow in each card's top-right corner, as on respond.io's catalog.
+const TINT = {
+  whatsapp: 'rgba(33, 211, 102, 0.08)', tiktok: 'rgba(0, 0, 0, 0.1)', messenger: 'rgba(0, 132, 255, 0.08)',
+  instagram: 'rgba(191, 1, 162, 0.08)', telegram: 'rgba(39, 165, 231, 0.08)', viber: 'rgba(102, 92, 172, 0.08)',
+  line: 'rgba(0, 185, 0, 0.08)', wechat: 'rgba(26, 173, 25, 0.08)', meta: 'rgba(0, 129, 251, 0.08)', custom: 'rgba(255, 160, 36, 0.1)',
+  calls: 'rgba(81, 210, 113, 0.08)',
+};
+
 /**
  * A channel, or a way to connect one, shown as a card. Built from Badge, ChannelIcon and Button.
  *
@@ -16,6 +24,7 @@ import { ChannelIcon } from '../atoms/ChannelIcon';
  * @param {string} props.channel ChannelIcon key, for example "telegram".
  * @param {string} [props.badge] Badge text above the card, for example "Popular".
  * @param {'info' | 'success' | 'warning' | 'neutral'} [props.badgeTone='success']
+ * @param {string} [props.badgeIcon] Icon in the badge, for example "medal-star" on Popular.
  * @param {'idle' | 'recommended' | 'connected' | 'disabled'} [props.status='idle']
  * @param {string} [props.actionLabel] Defaults to "Connect", or "Manage" when connected.
  * @param {() => void} [props.onAction]
@@ -31,6 +40,7 @@ export const ChannelCard = ({
   channel,
   badge,
   badgeTone = 'success',
+  badgeIcon,
   status = 'idle',
   actionLabel,
   onAction,
@@ -42,7 +52,7 @@ export const ChannelCard = ({
 }) => {
   const head = (
     <>
-      {badge && <span className="rio-channel-card__badge"><Badge tone={badgeTone}>{badge}</Badge></span>}
+      {badge && <span className="rio-channel-card__badge"><Badge tone={badgeTone} icon={badgeIcon}>{badge}</Badge></span>}
       <span className="rio-channel-card__body">
         <span className="rio-channel-card__text">
           <span className="rio-channel-card__name">{name}</span>
@@ -68,8 +78,9 @@ export const ChannelCard = ({
 
   const label = actionLabel ?? (status === 'connected' ? 'Manage' : 'Connect');
   return (
-    <article className={`rio-channel-card rio-channel-card--${status}`} aria-label={name} data-force-state={forceState}>
+    <article className={`rio-channel-card rio-channel-card--${status}`} aria-label={name} data-force-state={forceState} style={{ '--rio-card-tint': TINT[channel] }}>
       {head}
+      <span className="rio-channel-card__spacer" />
       <div className="rio-channel-card__foot">
         {status === 'connected' && <Badge tone="success" icon="check">Connected</Badge>}
         <Button

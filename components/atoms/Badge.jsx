@@ -10,7 +10,7 @@ import { Icon } from './Icon';
  */
 export const Badge = ({ tone = 'neutral', icon, children }) => (
   <span className={`rio-badge rio-badge--${tone}`}>
-    {icon && <Icon name={icon} size={12} />}
+    {icon && <Icon name={icon} size={16} />}
     {children}
   </span>
 );

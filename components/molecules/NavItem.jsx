@@ -14,7 +14,7 @@ import { Badge } from '../atoms/Badge';
  */
 export const NavItem = ({ icon, label, active = false, badge, href = '#', onClick }) => (
   <a className={`rio-nav-item${active ? ' rio-nav-item--active' : ''}`} href={href} aria-current={active ? 'page' : undefined} onClick={onClick}>
-    <Icon name={icon} />
+    <Icon name={icon} size={18} />
     <span className="rio-nav-item__label">{label}</span>
     {badge && <Badge tone="warning">{badge}</Badge>}
   </a>

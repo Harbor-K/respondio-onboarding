@@ -9,7 +9,11 @@ import '../../components/styles.css';
 const meta = preview.meta({ title: 'Organisms/App frame', parameters: { layout: 'fullscreen' } });
 
 export const NavigationRail = meta.story({
-  render: () => <div className="rio-scope" style={{ height: 640, display: 'flex' }}><NavRail active="Settings" /></div>,
+  render: () => <div className="rio-scope" style={{ height: 905, display: 'flex' }}><NavRail active="Settings" /></div>,
+});
+export const NavigationRailOnboarding = meta.story({
+  name: 'Navigation rail (Onboarding, 1 of 4 done)',
+  render: () => <div className="rio-scope" style={{ height: 905, display: 'flex' }}><NavRail active="Onboarding" onboardingDone={1} /></div>,
 });
 export const TrialBannerBar = meta.story({
   name: 'Trial banner',

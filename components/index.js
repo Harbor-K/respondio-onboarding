@@ -21,11 +21,13 @@ export { NavRail } from './organisms/NavRail';
 export { RequirementChecklist } from './organisms/RequirementChecklist';
 export { SettingsSidebar } from './organisms/SettingsSidebar';
 export { TrialBanner } from './organisms/TrialBanner';
+export { BannerSlot } from './organisms/BannerSlot';
 // Templates
 export { AppLayout } from './templates/AppLayout';
 export { SettingsLayout } from './templates/SettingsLayout';
 // Pages
 export { BeforeResultPage } from './pages/BeforeResultPage';
+export { BeforeWhatsAppPage } from './pages/BeforeWhatsAppPage';
 export { CatalogPage } from './pages/CatalogPage';
 export { ConnectWhatsAppPage } from './pages/ConnectWhatsAppPage';
 export { InboxPage } from './pages/InboxPage';

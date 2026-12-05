@@ -1,17 +1,18 @@
-// Content for the stories, screens and prototype. Copy is illustrative, not respond.io's.
+// Content for the stories, screens and prototype. Catalog copy is respond.io's (read from the app on 5 Dec 2026);
+// the After copy is the proposal.
 // WhatsApp requirements come from respond.io's help centre (see README, Task 1, Issue 1).
 
 export const CATALOG = [
-  { name: 'WhatsApp Business Platform (API)', channel: 'whatsapp', badge: 'Popular', description: 'Connect WhatsApp Business API via Facebook to enable seamless customer conversations.' },
-  { name: 'TikTok', channel: 'tiktok', badge: 'Beta', badgeTone: 'info', description: 'Connect TikTok Business Messaging to engage with a whole new audience.' },
-  { name: 'Facebook Messenger', channel: 'messenger', badge: 'Popular', description: 'Connect Facebook Messenger to engage with your customers.' },
-  { name: 'Instagram', channel: 'instagram', description: 'Connect Instagram to reply to private messages.' },
-  { name: 'Telegram', channel: 'telegram', description: 'Connect a Telegram Bot to support customers in real time.' },
-  { name: 'Viber', channel: 'viber', description: 'Connect a Viber Bot for customer support on Viber.' },
-  { name: 'LINE', channel: 'line', description: 'Connect a LINE Official Account to reply on LINE.' },
-  { name: 'WeChat', channel: 'wechat', description: 'Connect a WeChat Official Account.' },
-  { name: 'WhatsApp Cloud API', channel: 'whatsapp', description: 'Connect WhatsApp Cloud API and manage messages in one inbox.' },
-  { name: 'Custom Channel', channel: 'custom', description: 'Connect any channel not natively available in respond.io.' },
+  { name: 'WhatsApp Business Platform (API)', channel: 'whatsapp', badge: 'Popular', badgeIcon: 'medal-star', description: 'Connect WhatsApp Business API via Facebook to enable seamless customer engagement and support.' },
+  { name: 'TikTok', channel: 'tiktok', badge: 'Beta', badgeTone: 'info', description: 'Connect TikTok Business Messaging to engage with a whole new audience from TikTok.' },
+  { name: 'Facebook Messenger', channel: 'messenger', badge: 'Popular', badgeIcon: 'medal-star', description: 'Connect Facebook Messenger to engage with your customers on the world\u2019s largest social media platform.' },
+  { name: 'Instagram', channel: 'instagram', description: 'Connect Instagram to reply to private messages and build strong brand connections.' },
+  { name: 'Telegram', channel: 'telegram', description: 'Connect Telegram Bot to provide real-time support when customers reach out.' },
+  { name: 'Viber', channel: 'viber', description: 'Connect Viber Bot to enable customer support and engagement on Viber.' },
+  { name: 'LINE', channel: 'line', description: 'Connect LINE Official Account to provide timely support to your customers on LINE.' },
+  { name: 'WeChat', channel: 'wechat', description: 'Connect WeChat Official Account for customer engagement, brand promotion, and seamless communication.' },
+  { name: 'WhatsApp Cloud API', channel: 'meta', description: 'Connect WhatsApp Cloud API and manage your messages easily in one centralized inbox.' },
+  { name: 'Custom Channel', channel: 'custom', description: 'Connect any channels not natively available in respond.io to expand your messaging capabilities.' },
 ];
 
 export const OTHER_CHANNELS = CATALOG.filter((c) => !c.name.startsWith('WhatsApp'));
