@@ -167,20 +167,63 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 ### User test
 
-> [!CAUTION]
-> $\color{red}{\textsf{\textbf{TODO: write up the user test here before submitting.}}}$
->
-> Test the prototype with one trial user: what they did, where they got stuck and what I changed.
+<img src="docs/task2/user-test-plan.png" width="100%" alt="Usability test plan for Task 2: Where does the Task 2 fix break? 1 person, 30 minutes, thinks aloud; shows where she gets stuck, not how often. Who: Korean woman in her 30s, office job plus a small side business, never used an all-in-one inbox. Her role: sells skincare; customers message her on WhatsApp and Instagram, and she replies from the WhatsApp Business app. Session: 3 min intro, 2 min role, 20 min tasks, 5 min questions. Task 1, get set up: H1 Start, clicks Connect Channel first in under 30 seconds; H2 Find, picks her apps and connects WhatsApp in under 60 seconds; H3 Choose, picks Keep using the app and is 4 to 5 out of 5 sure. Task 2, fix it: Meta fails on purpose; H4 Fix it, she says why it failed and tries again without help. Task 3, reply: sends a first reply without help. Ask after: What was the hardest part? How are the two WhatsApp options different? Then: if all pass, run the Pendo A/B test for real numbers; if any fail, fix that step and test 1 more person.">
 
-<!-- TODO (Harbor): write up the user test here before submitting. -->
+<!-- TODO (Harbor): write up the user test here before submitting: what she did, where she got stuck and what I changed. -->
 
 <br><br>
 
 ## Task 3 · Making it reusable
 
-- Component guide for people and AI tools: [`docs/components.md`](docs/components.md)
-- Prompt used and what I corrected: [`docs/prompt.md`](docs/prompt.md)
-- Screen built by an AI tool from that guide: [`screens/second-screen/`](screens/second-screen/)
+<!-- DRAFT (Harbor): copied from Figma "TASK 2_README v7" to check the layout. docs/components.md, docs/prompt.md and screens/second-screen/ are still placeholders, so check every claim below before submitting. -->
+
+> **TL;DR: A new AI session built a second screen from my guide alone, with no new styles.**
+>
+> - **Guide:** what each part is for, when not to use it, its props and an example, plus the rules.
+> - **Test:** I gave a new Claude Code session one prompt. It built Connect Instagram from my parts only.
+> - **Result:** build and lint pass, and it looks like the hand-built page. The AI found 4 gaps in the guide. I fixed 1.
+
+<table>
+<tr><th align="left">Asked for</th><th align="left" width="2000">Where</th></tr>
+<tr><td>Component&nbsp;guide</td><td><a href="docs/components.md"><code>docs/components.md</code></a> · purpose, when not to use, props, example</td></tr>
+<tr><td>General&nbsp;rules</td><td><a href="docs/components.md"><code>docs/components.md</code></a> · tokens only, existing parts only</td></tr>
+<tr><td>Second&nbsp;screen</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/second-screen/">Open screen →</a> · <a href="screens/second-screen/"><code>screens/second-screen/</code></a></td></tr>
+<tr><td>Prompt&nbsp;and&nbsp;fixes</td><td><a href="docs/prompt.md"><code>docs/prompt.md</code></a> · the exact prompt and what I corrected</td></tr>
+<tr><td>Plan&nbsp;for&nbsp;other&nbsp;teams</td><td>Below · start, get updates, ask for a change</td></tr>
+</table>
+
+<br>
+
+### How I tested the guide
+
+<table>
+<tr>
+<td width="25%"><sub>1 · Write</sub><br><b>The guide</b><br>What each part is for, its props and the rules</td>
+<td>→</td>
+<td width="25%"><sub>2 · Hand off</sub><br><b>A new AI session</b><br>One prompt. It never saw how I built it.</td>
+<td>→</td>
+<td width="25%"><sub>3 · Build</sub><br><b>Connect Instagram</b><br>Made only from my parts</td>
+<td>→</td>
+<td width="25%"><sub>4 · Check</sub><br><b>Test and fix</b><br>Build, lint, both screen sizes, side by side</td>
+</tr>
+</table>
+
+<table>
+<tr><th align="left" width="50%">By hand · <sub>Connect WhatsApp, Task 2</sub></th><th align="left" width="50%">AI-built · <sub>Connect Instagram, from the guide only</sub></th></tr>
+<tr><td><i>Image to come</i><!-- <img src="docs/task3/by-hand-whatsapp.png" width="100%" alt=""> --></td><td><i>Image to come</i><!-- <img src="docs/task3/ai-built-instagram.png" width="100%" alt=""> --></td></tr>
+</table>
+
+Same checklist card, checkboxes, button and app frame. The AI used 3 of my components and 2 layout classes, and wrote no CSS.
+
+<br>
+
+### What I checked and fixed
+
+| Check | Result | What I did |
+|:---|:---|:---|
+| **Only my parts** and tokens | 3 components, 2 layout classes. No new CSS, colours or style= | Nothing to fix |
+| **Works** and looks the same | Build and lint pass. Every step works at 1440 and 390px. | Nothing to fix |
+| **Built without** asking me | The AI listed 4 places it had to guess | Fixed a rule that said two things. Next: an Instagram sign-in mock, where the exit buttons go, a Back button. |
 
 <br>
 
