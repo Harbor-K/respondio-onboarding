@@ -120,10 +120,10 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 <table>
 <tr><th align="left">Asked for</th><th align="left" width="2000">Where</th></tr>
 <tr><td>Prototype</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Open prototype →</a> · <a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=fail">ends in failure</a> · <a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=success">ends in success</a></td></tr>
-<tr><td>Design tokens</td><td><a href="tokens/tokens.css"><code>tokens/tokens.css</code></a></td></tr>
-<tr><td>5 components</td><td><a href="components/">Button, Badge, ChannelCard, RequirementChecklist, SetupAlert</a></td></tr>
+<tr><td>Design&nbsp;tokens</td><td><a href="tokens/tokens.css"><code>tokens/tokens.css</code></a></td></tr>
+<tr><td>5&nbsp;components</td><td><a href="components/">Button, Badge, ChannelCard, RequirementChecklist, SetupAlert</a></td></tr>
 <tr><td>Storybook</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Open Storybook →</a> · every component and its states</td></tr>
-<tr><td>Desktop and mobile</td><td>Checked at 360, 768 and 1280px</td></tr>
+<tr><td>Desktop&nbsp;and&nbsp;mobile</td><td>Checked at 360, 768 and 1280px</td></tr>
 </table>
 
 <br>
@@ -137,7 +137,7 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 ### Decisions, trade-offs and next steps
 
 | Decision | Trade-off | Next |
-|---|---|---|
+|:---|:---|:---|
 | **Ask about apps**, not channel names | One more step | Test it with one trial user |
 | **Build only WhatsApp** end to end | Other apps connect as they do today | Add the same check for the next most-picked apps |
 | **Check before Meta’s pop-up** | It can’t see your phone, so the error screen stays | Run the Task 1 Pendo A/B test and watch step 4. The prototype already logs these events. |
