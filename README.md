@@ -26,7 +26,6 @@ Product Designer assessment · Harbor Kim · Dec 3–7, 2026 (5 days)
 
 ## Task 1 · Find the problem
 
-> [!NOTE]
 > **TL;DR: 2 problems stop new users before they reach the Inbox.**
 >
 > - **Connecting a channel:** all 10+ channels show at once, so people can't tell which one they need. New users get confused, then stuck.
@@ -95,7 +94,6 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 **Task 2 fixes Issue 1.** Issue 2 has more complaints, but being stuck is worse than being slowed down. respond.io can also fix it on its own screens, without changing Meta's pop-up.
 
-> [!NOTE]
 > **Problem statement**\
 > New users can't tell which setup task comes first, then have to find their channel in a list of 10+. Some give up before they reach the Inbox.
 >
@@ -125,7 +123,6 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 ## Task 2 · Build the improvement
 
-> [!NOTE]
 > **TL;DR: New users start with Connect Channel and see the apps they already use first.**
 >
 > - **Start here:** Connect Channel is the one first step on the checklist.
