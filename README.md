@@ -63,7 +63,7 @@ Picking a channel overwhelmed me, so I read respond.io's and Meta's help pages t
 
 She runs or markets a small business and isn't a developer. She tries the trial alone, so no one helps when she gets stuck, and she likely already uses the WhatsApp Business app.
 
-<img src="docs/task1/persona-journey.png" width="100%" alt="Persona: small-business owner or marketer, Malaysian, 30s. Not a developer, tries the trial alone, uses the WhatsApp Business app. Journey from sign-up to Inbox. Sign up: hopeful, no review pattern, no major issue. Checklist: unsure; reviewers said 'Where do I start? It's not set up yet.' (8 complaints); Issue 2, four setup tasks, no clear first step. Connect channel: stuck; reviewers said 'Stuck connecting WhatsApp (API).' (4 complaints); Issue 1, which one? why did it fail? Inbox: gave up; already left.">
+<img src="docs/task1/persona-journey-v2.png" width="100%" alt="Persona: small-business owner or marketer, Malaysian, 30s. Not a developer, tries the trial alone, uses the WhatsApp Business app. Journey from sign-up to Inbox. Sign up: hopeful, no review pattern, no major issue. Checklist: unsure; reviewers said 'Where do I start? It's not set up yet.' (8 complaints); Issue 2, four setup tasks, no clear first step. Connect channel: stuck; reviewers said 'Stuck connecting WhatsApp (API).' (4 complaints); Issue 1, which one? why did it fail? Inbox: gave up; already left.">
 
 <br>
 
