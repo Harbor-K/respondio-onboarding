@@ -167,7 +167,10 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 ### User test
 
-> **Coming soon.** I'm testing the prototype with one trial user. What they did, where they got stuck and what I changed will go here.
+> [!CAUTION]
+> $\color{red}{\textsf{\textbf{TODO: write up the user test here before submitting.}}}$
+>
+> Test the prototype with one trial user: what they did, where they got stuck and what I changed.
 
 <!-- TODO (Harbor): write up the user test here before submitting. -->
 
