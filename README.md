@@ -26,7 +26,17 @@ Product Designer assessment · Harbor Kim · Dec 3–7, 2026 (5 days)
 
 ## Task 1 · Find the problem
 
-<img src="docs/task1/tldr.png" width="100%" alt="TL;DR: 2 problems stop new users before they reach the Inbox. Connecting a channel: all 10+ channels show at once, so people can't tell which one they need. New users get confused, then stuck. Too much setup first: four setup tasks look equally important, so people don't know where to start. New users get confused, then slowed down. What I fix in Task 2: connecting a channel, because nothing else works until it's done. I'll measure how many new trial users connect a channel (Pendo funnel).">
+<table>
+<tr><td>
+
+**TL;DR: 2 problems stop new users before they reach the Inbox.**
+
+- **Connecting a channel:** all 10+ channels show at once, so people can't tell which one they need. New users get confused, then stuck.
+- **Too much setup first:** four setup tasks look equally important, so people don't know where to start. New users get confused, then slowed down.
+- **What I fix in Task 2:** connecting a channel, because nothing else works until it's done. I'll measure how many new trial users connect a channel (Pendo funnel).
+
+</td></tr>
+</table>
 
 <br>
 
@@ -42,8 +52,8 @@ Picking a channel overwhelmed me, so I read respond.io's and Meta's help pages t
 
 <table>
 <tr><th align="left" width="2000">What reviewers said</th><th align="left">Complaints</th></tr>
-<tr><td>"When I first log in, I don't know where to start." <kbd>same as me</kbd></td><td>4</td></tr>
-<tr><td>"I got stuck connecting WhatsApp (API)." <kbd>same as me</kbd></td><td>4</td></tr>
+<tr><td>"When I first log in, I don't know where to start." <img src="docs/task1/same-as-me.svg" height="20" align="absmiddle" alt="same as me"></td><td>4</td></tr>
+<tr><td>"I got stuck connecting WhatsApp (API)." <img src="docs/task1/same-as-me.svg" height="20" align="absmiddle" alt="same as me"></td><td>4</td></tr>
 <tr><td>"Setup isn't finished, so I still can't use it properly."</td><td>4</td></tr>
 <tr><td>"Connecting other tools needs technical skills."</td><td>2</td></tr>
 <tr><td colspan="2"><b>Sources</b> · complaints found on each site (133 in total), as of 4 Dec 2026<br>
@@ -90,7 +100,17 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 **Task 2 fixes Issue 1.** Issue 2 has more complaints, but being stuck is worse than being slowed down. respond.io can also fix it on its own screens, without changing Meta's pop-up.
 
-<img src="docs/task1/problem-hypothesis.png" width="100%" alt="Problem statement: New users can't tell which setup task comes first, then have to find their channel in a list of 10+. Some give up before they reach the Inbox. Hypothesis: If I make Connect Channel the clear first step, and show the apps people already use to chat instead of the full list, more new users will connect a channel.">
+<table>
+<tr><td>
+
+**Problem statement**\
+New users can't tell which setup task comes first, then have to find their channel in a list of 10+. Some give up before they reach the Inbox.
+
+**Hypothesis**\
+If I make Connect Channel the clear first step, and show the apps people already use to chat instead of the full list, more new users will connect a channel.
+
+</td></tr>
+</table>
 
 <br>
 
@@ -115,7 +135,17 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 ## Task 2 · Build the improvement
 
-<img src="docs/task2/tldr.png" width="100%" alt="TL;DR: New users start with Connect Channel and see the apps they already use first. Start here: Connect Channel is the one first step on the checklist. Ask, then show: one question, “Where do customers message you now?”, puts those apps first. For WhatsApp, one more question picks the right option. Fewer failures: a short check runs before Meta’s pop-up, and the result gives one clear next step.">
+<table>
+<tr><td>
+
+**TL;DR: New users start with Connect Channel and see the apps they already use first.**
+
+- **Start here:** Connect Channel is the one first step on the checklist.
+- **Ask, then show:** one question, “Where do customers message you now?”, puts those apps first. For WhatsApp, one more question picks the right option.
+- **Fewer failures:** a short check runs before Meta’s pop-up, and the result gives one clear next step.
+
+</td></tr>
+</table>
 
 <table>
 <tr><th align="left">Asked for</th><th align="left" width="2000">Where</th></tr>
@@ -130,7 +160,16 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 ### Before and after
 
-<img src="docs/task2/before-after.png" width="100%" alt="Before and after, in three steps. Start (Issue 2): before, the respond.io checklist shows four setup tasks that look equally important; after, Connect Channel says Start here and the other three say Next. Find (Issue 1): before, the channel catalog shows 10+ cards, with two WhatsApp options; after, the question “Where do customers message you now?” asks which apps you use, then shows those first. Choose (Issue 1): before, the WhatsApp Business Platform (API) page with a video, two buttons and a small link for the WhatsApp Business app; after, a plain question, “Do you reply to customers from the WhatsApp Business app now?”, picks the WhatsApp option. Check and Result: a short check runs before Meta’s pop-up, and a failure gives one reason and one button.">
+<table>
+<tr><th align="left" width="33%"><sub>Issue 2</sub><br>Start</th><th align="left" width="33%"><sub>Issue 1</sub><br>Find</th><th align="left" width="33%"><sub>Issue 1</sub><br>Choose</th></tr>
+<tr><td colspan="3"><b>Before</b> · respond.io today, from Task 1</td></tr>
+<tr><td><img src="docs/task2/before-after/before-1-start.jpg" width="100%" alt="Before: the checklist shows four setup tasks that look equally important."></td><td><img src="docs/task2/before-after/before-2-find.jpg" width="100%" alt="Before: the channel catalog shows 10+ cards, with two WhatsApp options."></td><td><img src="docs/task2/before-after/before-3-choose.jpg" width="100%" alt="Before: the WhatsApp Business Platform (API) page, with a small link for the WhatsApp Business app."></td></tr>
+<tr><td colspan="3"><b>After</b> · Task 2 prototype</td></tr>
+<tr><td><img src="docs/task2/before-after/after-1-start.jpg" width="100%" alt="After: the checklist with Start here on Connect Channel."></td><td><img src="docs/task2/before-after/after-2-find.jpg" width="100%" alt="After: the question Where do customers message you now, with the picked apps shown first."></td><td><img src="docs/task2/before-after/after-3-choose.jpg" width="100%" alt="After: the question Do you reply to customers from the WhatsApp Business app now, with the recommended option."></td></tr>
+<tr><td>Connect Channel says Start here. The other three say Next.</td><td>Asks which apps you use, then shows those first.</td><td>A plain question picks the WhatsApp option.</td></tr>
+</table>
+
+**Check and Result:** a short check runs before Meta’s pop-up, and a failure gives one reason and one button.
 
 <br>
 
