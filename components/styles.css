@@ -519,11 +519,11 @@
 .rio-composer__input::placeholder { color: var(--rio-color-text-muted); }
 .rio-composer .rio-button { height: var(--rio-size-control-lg); }
 
-/* Prototype screen: Before / After switch, inside the trial banner (dashed, so it reads as a
-   prototype control, not part of respond.io). Nothing is pushed down or covered. */
+/* Prototype screen: Before / After switch, inside the trial banner (a prototype control, not part
+   of respond.io). Nothing is pushed down or covered. */
 .rio-proto-switch {
   flex: none; display: flex; align-items: center; height: 32px; padding: 0 var(--rio-space-2);
-  border: 1px dashed var(--rio-color-border-strong); border-radius: var(--rio-radius-pill); font-size: var(--rio-font-size-xs);
+  border-radius: var(--rio-radius-pill); font-size: var(--rio-font-size-xs);
 }
 .rio-proto-switch__label { margin-right: var(--rio-space-2); color: var(--rio-color-text-muted); white-space: nowrap; }
 .rio-proto-switch button {
