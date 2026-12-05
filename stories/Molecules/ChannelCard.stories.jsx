@@ -23,12 +23,12 @@ export const WithBadge = meta.story({
 export const Recommended = meta.story({
   args: { name: 'WhatsApp', channel: 'whatsapp', badge: 'Recommended', badgeTone: 'info', status: 'recommended', description: 'Answer one question and we’ll pick the right setup.' },
 });
-// Selectable: the answers to "How do you talk to customers right now?" are ChannelCards too.
-const selectable = { selectable: true, group: 'situation', name: 'In the WhatsApp Business app', channel: 'whatsapp', description: 'I already reply to customers from the app on my phone.' };
+// Selectable: the answers to "Do you reply to customers from the WhatsApp Business app now?" are ChannelCards too.
+const selectable = { selectable: true, group: 'situation', name: 'Yes, from the app on my phone', channel: 'whatsapp', description: 'Keep my number and chats.' };
 export const Selectable = meta.story({
   args: { ...selectable, onSelect: fn() },
   play: async ({ args, canvas, userEvent }) => {
-    await userEvent.click(canvas.getByRole('radio', { name: /In the WhatsApp Business app/ }));
+    await userEvent.click(canvas.getByRole('radio', { name: /Yes, from the app on my phone/ }));
     await expect(args.onSelect).toHaveBeenCalledTimes(1);
   },
 });
@@ -39,6 +39,24 @@ export const Selected = meta.story({
   },
 });
 export const SelectableFocus = meta.story({ name: 'Selectable (focus)', args: { ...selectable, forceState: 'focus' } });
+// Answer (multiple, compact): one line per app for "Where do customers message you now?".
+const answer = { selectable: true, multiple: true, compact: true, name: 'WhatsApp', channel: 'whatsapp' };
+export const Answer = meta.story({
+  args: { ...answer, onSelect: fn() },
+  play: async ({ args, canvas, userEvent }) => {
+    await userEvent.click(canvas.getByRole('checkbox', { name: 'WhatsApp' }));
+    await expect(args.onSelect).toHaveBeenCalledTimes(1);
+  },
+});
+export const AnswerChecked = meta.story({
+  name: 'Answer (checked)',
+  args: { ...answer, checked: true },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByRole('checkbox', { name: 'WhatsApp' })).toBeChecked();
+  },
+});
+export const AnswerNone = meta.story({ name: 'Answer (no logo)', args: { ...answer, name: 'None of these yet', channel: undefined } });
+export const AnswerFocus = meta.story({ name: 'Answer (focus)', args: { ...answer, forceState: 'focus' } });
 export const Connected = meta.story({
   args: { status: 'connected' },
   play: async ({ canvas }) => {

@@ -8,17 +8,18 @@ import { MetaWindow } from '../organisms/MetaWindow';
 import { Button } from '../atoms/Button';
 import { Badge } from '../atoms/Badge';
 import { track } from '../analytics';
-import { OTHER_CHANNELS, PATHS, REQUIREMENTS, RESULTS, SITUATIONS } from '../data';
+import { PATHS, REQUIREMENTS, RESULTS, SITUATIONS } from '../data';
 
 /**
- * After: connect WhatsApp. One question recommends a path (with the reason), a check runs
- * before Meta's pop-up, and the result says what happened and what to do next.
+ * After: connect WhatsApp, opened from the WhatsApp card on the Channels page. One plain-words
+ * question recommends a path (with the reason; Meta's product name is small grey text), a check
+ * runs before Meta's pop-up, and the result says what happened and what to do next.
  *
  * @param {object} props
  * @param {'question' | 'check' | 'meta' | 'failed' | 'connected'} [props.initialStep='question']
  * @param {'app' | 'none'} [props.initialAnswer]
  * @param {'success' | 'fail'} [props.outcome] How Meta's step ends (?outcome= in the prototype).
- * @param {(where: 'checklist' | 'inbox', connected: boolean) => void} [props.onExit]
+ * @param {(where: 'channels' | 'checklist' | 'inbox', connected: boolean) => void} [props.onExit]
  */
 export const ConnectWhatsAppPage = ({ initialStep = 'question', initialAnswer, outcome, onExit }) => {
   const group = useId();
@@ -34,7 +35,7 @@ export const ConnectWhatsAppPage = ({ initialStep = 'question', initialAnswer, o
     setAnswer(value);
     const next = SITUATIONS.find((s) => s.value === value).path;
     setPath(next);
-    track('channel_option_selected', { channel: 'whatsapp', answer: value, whatsapp_path: next, selected_via: 'question' });
+    track('whatsapp_option_selected', { answer: value, whatsapp_path: next, selected_via: 'question' });
   };
   const startMeta = () => {
     track('meta_signup_started', { path: current, attempt: attempt + 1 });
@@ -54,15 +55,15 @@ export const ConnectWhatsAppPage = ({ initialStep = 'question', initialAnswer, o
   return (
     <SettingsLayout
       title="Connect WhatsApp"
-      description="Tell us how you talk to customers, and we’ll show the right way to connect."
-      onBack={() => onExit?.('checklist', step === 'connected')}
+      description="Answer one question and we’ll show the best way to connect."
+      onBack={() => onExit?.('channels', step === 'connected')}
       onChecklist={() => onExit?.('checklist', step === 'connected')}
     >
       <div className="rio-flow">
         {step === 'question' && (
           <>
             <section className="rio-question" aria-labelledby={`${group}-q`}>
-              <h2 id={`${group}-q`} className="rio-question__title">How do you talk to customers right now?</h2>
+              <h2 id={`${group}-q`} className="rio-question__title">Do you reply to customers from the WhatsApp Business app now?</h2>
               <div className="rio-question__options" role="radiogroup" aria-labelledby={`${group}-q`}>
                 {SITUATIONS.map((s) => (
                   <ChannelCard key={s.value} selectable group={group} {...s} checked={answer === s.value} onSelect={() => choose(s.value)} />
@@ -74,34 +75,30 @@ export const ConnectWhatsAppPage = ({ initialStep = 'question', initialAnswer, o
               <section className="rio-recommend" aria-live="polite">
                 <div className="rio-recommend__main">
                   <Badge tone="info">Recommended for you</Badge>
-                  <h2 className="rio-recommend__name">{PATHS[current].name} <span>· {PATHS[current].tech}</span></h2>
+                  <h2 className="rio-recommend__name">{PATHS[current].name} <span>{PATHS[current].tech}</span></h2>
                   <p className="rio-recommend__keeps">{PATHS[current].keeps}</p>
                   <p className="rio-recommend__reason">{PATHS[current].reason}</p>
                   <Button onClick={() => setStep('check')}>Continue</Button>
                 </div>
                 <div className="rio-recommend__other">
-                  <p><strong>{PATHS[other].name}</strong> · {PATHS[other].tech}</p>
+                  <p><strong>{PATHS[other].name}</strong></p>
+                  <p className="rio-recommend__tech">{PATHS[other].tech}</p>
                   <p>{PATHS[other].keeps}</p>
-                  <Button variant="secondary" size="sm" onClick={() => { setPath(other); track('channel_option_selected', { channel: 'whatsapp', whatsapp_path: other, selected_via: 'other_option' }); setStep('check'); }}>
+                  <Button variant="secondary" size="sm" onClick={() => { setPath(other); track('whatsapp_option_selected', { whatsapp_path: other, selected_via: 'other_option' }); setStep('check'); }}>
                     Use this instead
                   </Button>
                 </div>
               </section>
             )}
 
-            <section className="rio-flow__others" aria-labelledby={`${group}-others`}>
-              <h2 id={`${group}-others`} className="rio-section-label">Other channels</h2>
-              <div className="rio-channel-grid">
-                {OTHER_CHANNELS.map((c) => <ChannelCard key={c.name} {...c} />)}
-              </div>
-            </section>
+            <p className="rio-flow__next">Next: a short check, then Meta’s pop-up.</p>
           </>
         )}
 
         {(step === 'check' || step === 'meta') && current && (
           <>
             <p className="rio-flow__path">
-              <span>Connecting: <strong>{PATHS[current].name}</strong> · {PATHS[current].tech}</span>
+              <span>Connecting: <strong>{PATHS[current].name}</strong> ({PATHS[current].short})</span>
               <Button variant="tertiary" size="sm" onClick={() => setStep('question')} disabled={step === 'meta'}>Change</Button>
             </p>
             <RequirementChecklist

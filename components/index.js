@@ -29,6 +29,7 @@ export { SettingsLayout } from './templates/SettingsLayout';
 export { BeforeResultPage } from './pages/BeforeResultPage';
 export { BeforeWhatsAppPage } from './pages/BeforeWhatsAppPage';
 export { CatalogPage } from './pages/CatalogPage';
+export { ChannelsPage } from './pages/ChannelsPage';
 export { ConnectWhatsAppPage } from './pages/ConnectWhatsAppPage';
 export { InboxPage } from './pages/InboxPage';
 export { OnboardingPage } from './pages/OnboardingPage';
