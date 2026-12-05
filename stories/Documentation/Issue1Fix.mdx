@@ -27,27 +27,38 @@ Today's flow, as in the prototype's **Before**: the checklist's **Connect Channe
 
 ## After
 
-### 1 · One question, a recommendation and its reason
+### 1 · Connect Channel is the one first step
 
-Instead of choosing between Meta product names, the user says how they talk to customers now. The answer recommends a path, and the reason is shown next to it. It's a plain rule, not AI. The other path stays on the same screen, and other channels stay below.
+On the checklist, Connect Channels says **Start here** (green) and the other three tasks say **Next**. Connect Channel opens the Channels page in the same tab.
 
-<Canvas of={AfterStories.Question} />
+<Canvas of={AfterStories.Checklist} />
+
+### 2 · Ask, then show the apps people already use
+
+One question, "Where do customers message you now?", with one line per app. The apps picked show first as cards; the full list is one click away. WhatsApp is one card; its two Meta options come on the next screen.
+
+<Canvas of={AfterStories.YourAppsFirst} />
+
+### 3 · One plain-words question picks the WhatsApp option
+
+"Do you reply to customers from the WhatsApp Business app now?" The answer recommends a path, and the reason is shown next to it. It's a plain rule, not AI. Meta's product name is small grey text, and the other option stays on the same screen.
+
 <Canvas of={AfterStories.Recommendation} />
 
-### 2 · Check before Meta's pop-up
+### 4 · Check before Meta's pop-up
 
 The checks for the chosen path (four for Coexistence, three for a new number). Each unchecked item shows a one-line fix, and "Continue to Meta" stays locked until all are ticked.
 
 <Canvas of={AfterStories.Check} />
 
-### 3 · Meta's step, then a result that says what happened
+### 5 · Meta's step, then a result that says what happened
 
 Meta's pop-up is mocked so the flow can be clicked through. In the prototype, `?outcome=fail` or `?outcome=success` sets how it ends. A failure gives one reason, two steps and one button, and **Try again** goes back to Meta's step.
 
 <Canvas of={AfterStories.Failed} />
 <Canvas of={AfterStories.Connected} />
 
-### 4 · The first conversation
+### 6 · The first conversation
 
 "Send a test message" opens the Inbox with a test message waiting, so the first reply happens right after connecting.
 
@@ -61,8 +72,13 @@ Meta's pop-up is mocked so the flow can be clicked through. In the prototype, `?
   </thead>
   <tbody>
     <tr>
+      <td>Four setup tasks look the same; Connect Channel opens Workspace settings in a new tab.</td>
+      <td>Connect Channel says Start here; the others say Next. It opens in the same tab.</td>
+      <td>Badge</td>
+    </tr>
+    <tr>
       <td>Ten equal cards; two WhatsApp options named after Meta products; the app path is a small link.</td>
-      <td>One question recommends Coexistence or a new number, with the reason. The other path and other channels stay on the same screen.</td>
+      <td>"Where do customers message you now?" puts those apps first. For WhatsApp, one plain-words question recommends keeping the app (Coexistence) or a new number, with the reason.</td>
       <td>ChannelCard (selectable), Badge, Button</td>
     </tr>
     <tr>
@@ -80,10 +96,12 @@ Meta's pop-up is mocked so the flow can be clicked through. In the prototype, `?
 
 ## Decisions and trade-offs
 
+- **Ask about apps, not channel names.** People know which apps their customers use, not respond.io's channel list. The full list stays one click away.
 - **A question instead of a recommended card.** It adds one click, but the answer decides the path, so a user who already uses the app isn't pushed into the API and can't lose the number in the app by picking the wrong card. The reason is shown so the user can disagree and pick the other path.
 - **The checklist is self-reported.** It can't verify the phone, so it lowers failures but doesn't remove them. The error state is still needed.
 - **Meta's pop-up isn't redesigned.** It's Meta's. The fix only changes respond.io's screens before and after it. In the prototype a mock of it ends the way `?outcome=` says; without the parameter, it asks the reviewer.
-- **Stays inside the checklist flow.** Connect Channel no longer opens Workspace settings in a new tab, which also touches Issue 2.
+- **Stays inside the checklist flow.** Connect Channel is marked Start here and no longer opens Workspace settings in a new tab, which also touches Issue 2.
+- **Only WhatsApp is built end to end.** It's the hardest case in Task 1. Other apps show first when picked; in the prototype their Connect button says they aren't built.
 
 ## Assumptions to check
 

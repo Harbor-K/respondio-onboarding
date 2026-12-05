@@ -35,3 +35,11 @@ export const Collapsed = meta.story({
 });
 export const Open = meta.story({ args: { open: true } });
 export const Done = meta.story({ args: { done: true } });
+// After: tags say which task comes first.
+export const StartHere = meta.story({
+  args: { open: true, tag: { label: 'Start here', tone: 'success' } },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText('Start here')).toBeVisible();
+  },
+});
+export const Next = meta.story({ args: { title: 'Learn how Lifecycle helps turn potential buyers into customers', tag: { label: 'Next' } } });

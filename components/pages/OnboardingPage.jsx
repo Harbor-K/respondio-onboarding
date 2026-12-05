@@ -87,15 +87,17 @@ const InviteBody = () => (
 /**
  * respond.io's "Let's get started" page with the onboarding checklist, laid out as in the app
  * (5 Dec 2026): greeting and progress, four expandable tasks, and the Resources column.
- * Before and After both start here, so the only difference is what "Connect Channel" opens.
+ * Before and After both start here. After (`guided`) marks Connect Channels "Start here" and the
+ * other three "Next", so the first step is clear (Task 1, Issue 2).
  *
  * @param {object} props
  * @param {string} [props.name='Harbor'] Name in the greeting.
+ * @param {boolean} [props.guided=false] After: "Start here" on the first task, "Next" on the others.
  * @param {boolean} [props.channelConnected=false] Marks the first task done.
  * @param {() => void} [props.onConnectChannel] Called by the first task's button.
  * @param {(label: string) => void} [props.onNavigate] Rail clicks.
  */
-export const OnboardingPage = ({ name = 'Harbor', channelConnected = false, onConnectChannel, onNavigate }) => {
+export const OnboardingPage = ({ name = 'Harbor', guided = false, channelConnected = false, onConnectChannel, onNavigate }) => {
   const [open, setOpen] = useState(channelConnected ? 'lifecycle' : 'channels');
   const done = channelConnected ? 1 : 0;
   return (
@@ -112,6 +114,7 @@ export const OnboardingPage = ({ name = 'Harbor', channelConnected = false, onCo
                 key={t.id}
                 title={t.title}
                 done={i === 0 && channelConnected}
+                tag={guided && !channelConnected ? (i === 0 ? { label: 'Start here', tone: 'success' } : { label: 'Next' }) : undefined}
                 open={open === t.id}
                 onToggle={() => setOpen(open === t.id ? null : t.id)}
               >

@@ -17,36 +17,56 @@ export const CATALOG = [
 
 export const OTHER_CHANNELS = CATALOG.filter((c) => !c.name.startsWith('WhatsApp'));
 
-// Screen 1: "How do you talk to customers right now?" Each answer recommends one path.
+// After, Channels page: "Where do customers message you now?" One answer per app people know.
+// WhatsApp is one answer and one card; its two Meta options come on the next screen.
+export const APPS = [
+  { value: 'whatsapp', name: 'WhatsApp', channel: 'whatsapp', description: 'Reply to WhatsApp messages from respond.io. Next, we help you pick how to connect.' },
+  { value: 'messenger', name: 'Facebook Messenger', channel: 'messenger', description: CATALOG[2].description },
+  { value: 'instagram', name: 'Instagram', channel: 'instagram', description: CATALOG[3].description },
+  { value: 'tiktok', name: 'TikTok', channel: 'tiktok', description: CATALOG[1].description },
+  { value: 'telegram', name: 'Telegram', channel: 'telegram', description: CATALOG[4].description },
+  { value: 'line', name: 'LINE', channel: 'line', description: CATALOG[6].description },
+  { value: 'viber', name: 'Viber', channel: 'viber', description: CATALOG[5].description },
+  { value: 'wechat', name: 'WeChat', channel: 'wechat', description: CATALOG[7].description },
+];
+export const NO_APP = { value: 'none', name: 'None of these yet' };
+// Channels that aren't an answer to the question still show under "All channels".
+export const MORE_CHANNELS = [CATALOG[9]];
+
+// After, Connect WhatsApp: "Do you reply to customers from the WhatsApp Business app now?"
+// Each answer recommends one path.
 export const SITUATIONS = [
   {
     value: 'app',
-    name: 'In the WhatsApp Business app',
-    description: 'I already reply to customers from the app on my phone.',
+    name: 'Yes, from the app on my phone',
+    description: 'Keep my number and chats.',
     channel: 'whatsapp',
     path: 'coexistence',
   },
   {
     value: 'none',
-    name: 'Not on WhatsApp yet',
-    description: 'I don’t talk to customers on WhatsApp today.',
+    name: 'No, not on WhatsApp yet',
+    description: 'I’ll use a new number.',
     channel: 'calls',
     path: 'api',
   },
 ];
 
+// Meta's product names stay, but only as small grey text under plain words.
 export const PATHS = {
   coexistence: {
-    name: 'Connect the app as it is',
-    tech: 'Coexistence',
-    keeps: 'Keeps your number and chats. You can still reply from the app.',
-    reason: 'You chat with customers in the WhatsApp Business app, so we recommend this. Your number and chats stay as they are.',
+    name: 'Keep using the app',
+    short: 'Coexistence',
+    tech: 'Meta calls this Coexistence',
+    keeps: 'Your number and chats stay. You can still reply from the app.',
+    reason: 'You said you reply from the app, so this keeps everything as it is.',
   },
   api: {
-    name: 'Connect a new number',
-    tech: 'WhatsApp Business Platform (API)',
+    name: 'Use a new number',
+    short: 'API',
+    tech: 'Meta calls this the WhatsApp Business Platform (API)',
     keeps: 'Needs a number that isn’t in a WhatsApp app. Replies only from respond.io.',
-    reason: 'You don’t use WhatsApp with customers yet, so we recommend a new number. Nothing on your phone changes.',
+    reason: 'You don’t use WhatsApp with customers yet, so a new number is simplest. Nothing on your phone changes.',
   },
 };
 

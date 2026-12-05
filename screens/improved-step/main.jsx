@@ -1,10 +1,11 @@
 import { StrictMode, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { BannerSlot, BeforeResultPage, BeforeWhatsAppPage, CatalogPage, ConnectWhatsAppPage, InboxPage, MetaWindow, OnboardingPage } from '../../components';
+import { BannerSlot, BeforeResultPage, BeforeWhatsAppPage, CatalogPage, ChannelsPage, ConnectWhatsAppPage, InboxPage, MetaWindow, OnboardingPage } from '../../components';
 
 // Task 2 prototype. Before and After start on the same, recreated "Let's get started" page;
 // they only differ from "Connect Channel" on.
-// - After (default): checklist → connect WhatsApp (question, check, Meta, result) → Inbox → checklist.
+// - After (default): checklist (Start here) → Channels (where do customers message you? your apps first)
+//   → connect WhatsApp (question, check, Meta, result) → Inbox → checklist.
 // - Before: checklist → today's Channel Catalog → today's WhatsApp page → Meta → today's result screen.
 // - ?outcome=fail or ?outcome=success sets how Meta's step ends. Without it, the Meta mock asks.
 // - Events are logged to the browser console as "[event] <time> <name>".
@@ -17,11 +18,12 @@ function After() {
   const [connected, setConnected] = useState(false);
   const exit = (where, isConnected) => {
     if (isConnected) setConnected(true);
-    setView(where === 'inbox' ? 'inbox' : 'onboarding');
+    setView({ inbox: 'inbox', channels: 'channels' }[where] ?? 'onboarding');
   };
+  if (view === 'channels') return <ChannelsPage onConnect={() => setView('connect')} onBack={() => setView('onboarding')} />;
   if (view === 'connect') return <ConnectWhatsAppPage outcome={outcome} onExit={exit} />;
   if (view === 'inbox') return <InboxPage onBackToChecklist={() => setView('onboarding')} />;
-  return <OnboardingPage key={String(connected)} channelConnected={connected} onConnectChannel={() => setView('connect')} onNavigate={(l) => l === 'Inbox' && connected && setView('inbox')} />;
+  return <OnboardingPage key={String(connected)} guided channelConnected={connected} onConnectChannel={() => setView('channels')} onNavigate={(l) => l === 'Inbox' && connected && setView('inbox')} />;
 }
 
 function Before() {

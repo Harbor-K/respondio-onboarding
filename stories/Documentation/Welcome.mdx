@@ -43,11 +43,11 @@ Components follow **atomic design**: small parts combine into bigger ones, and e
 
 ### The five core components of the fix
 
-Task 2 asks for 3–5 reusable components. These five carry the fix, and no new component was added for it: the question's two answers are a state of ChannelCard. The rest are supporting parts and the app frame.
+Task 2 asks for 3–5 reusable components. These five carry the fix, and no new component was added for it: the answers to both questions are states of ChannelCard. The rest are supporting parts and the app frame.
 
 1. **Button** (atom): every action, with hover, focus, pressed, loading and disabled states.
 2. **Badge** (atom): short labels such as "Recommended for you" and "Connected".
-3. **ChannelCard** (molecule): a channel in the catalog, or, in its selectable state, one answer to "How do you talk to customers right now?".
+3. **ChannelCard** (molecule): a channel in the catalog, or, in its selectable state, one answer: a checkbox line for "Where do customers message you now?", or a radio card for "Do you reply to customers from the WhatsApp Business app now?".
 4. **RequirementChecklist** (organism): the checks for the chosen path, each with a one-line fix while it's unchecked. "Continue to Meta" stays locked until all are ticked.
 5. **SetupAlert** (molecule): the result after Meta's step. A failure gives one reason, at most two steps and one button; only success uses the accent colour.
 
