@@ -19,10 +19,10 @@ index.js     exports everything
 | Component | Level | What it does | States in Storybook |
 |---|---|---|---|
 | `Button` | atom | Every action | primary, hover, focus, pressed, secondary, tertiary, small, large, loading, disabled |
-| `Badge` | atom | Short labels: "Recommended for you", "Connected" | info, success, warning, danger, neutral, with icon |
-| `ChannelCard` | molecule | A channel in the catalog, or (selectable) one answer: a checkbox line for "Where do customers message you now?" or a radio card for "Do you reply to customers from the WhatsApp Business app now?" | default, hover, badge, recommended, connected, disabled, selectable, selected, focus, answer, answer checked, answer focus |
-| `RequirementChecklist` | organism | The checks for the chosen path; each unchecked item shows a one-line fix | empty, partial, all checked, loading, new-number path |
-| `SetupAlert` | molecule | The result after Meta's step | error (one reason, one button), success, info, warning |
+| `Badge` | atom | Short labels: "Recommended", "Connected" | info, success, warning, danger, neutral, with icon |
+| `ChannelCard` | molecule | A channel in the catalog, or (selectable) one answer: a checkbox line for "Where do customers message you now?" or a one-line radio for "Do you reply to customers from the WhatsApp Business app now?" | default, hover, badge, recommended, connected, disabled, selectable, selected, focus, answer, answer checked, answer focus |
+| `RequirementChecklist` | organism | The checks for the chosen path; each unchecked item shows a one-line fix. Optional "Good to know" (folded) and "What happens next" | empty, partial, all checked, loading, new-number path, with notes |
+| `SetupAlert` | molecule | The result after Meta's step; can hold extra detail, such as what was connected | error (one reason, one button), success, success with details, info, warning |
 
 No new component was added for the questions: their answers are ChannelCard's selectable states. Checkbox is an atom inside RequirementChecklist. The other parts (icons, the app frame, the Meta mock) make the screens read like the real product.
 

@@ -455,24 +455,28 @@
 .rio-question__options { display: grid; grid-template-columns: repeat(auto-fit, minmax(264px, 1fr)); gap: var(--rio-space-4); }
 .rio-question__head { display: flex; flex-direction: column; gap: var(--rio-space-2); }
 .rio-question__hint { color: var(--rio-color-text-muted); line-height: 20px; }
-.rio-recommend {
-  display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); overflow: hidden;
-  background: var(--rio-color-surface); border: 1px solid var(--rio-color-border-selected); border-radius: var(--rio-radius-md);
+/* Iteration 1: both ways side by side, with the same three lines */
+.rio-answers--two { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); max-width: 640px; }
+.rio-flow > .rio-compare { max-width: 880px; }
+.rio-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--rio-space-4); align-items: stretch; }
+.rio-path {
+  display: flex; flex-direction: column; align-items: flex-start; gap: var(--rio-space-2);
+  padding: var(--rio-space-5) var(--rio-space-6) var(--rio-space-6);
+  background: var(--rio-color-surface); border: 1px solid var(--rio-color-border); border-radius: var(--rio-radius-md);
 }
-.rio-recommend__main { display: flex; flex-direction: column; align-items: flex-start; gap: var(--rio-space-2); padding: var(--rio-space-6); }
-.rio-recommend__name { font-size: var(--rio-font-size-md); font-weight: var(--rio-font-weight-semibold); line-height: var(--rio-line-height-tight); }
-.rio-recommend__name span { margin-left: var(--rio-space-2); font-size: var(--rio-font-size-xs); font-weight: var(--rio-font-weight-regular); color: var(--rio-color-text-muted); }
-.rio-recommend__tech { font-size: var(--rio-font-size-xs); }
-.rio-recommend__keeps { font-weight: var(--rio-font-weight-medium); }
-.rio-recommend__reason { color: var(--rio-color-text-muted); }
-.rio-recommend__main > .rio-button { margin-top: var(--rio-space-2); }
-.rio-recommend__other {
-  display: flex; flex-direction: column; align-items: flex-start; gap: var(--rio-space-2); padding: var(--rio-space-6);
-  background: var(--rio-color-bg); border-left: 1px solid var(--rio-color-border); color: var(--rio-color-text-muted);
-}
-.rio-recommend__other strong { color: var(--rio-color-text); }
+.rio-path--recommended { border: 2px solid var(--rio-color-primary); }
+.rio-path__badge { min-height: 24px; }
+.rio-path__basis { margin-top: calc(-1 * var(--rio-space-1)); font-size: var(--rio-font-size-sm); color: var(--rio-color-primary); }
+.rio-path__name { font-size: var(--rio-font-size-lg); font-weight: var(--rio-font-weight-bold); line-height: var(--rio-line-height-tight); }
+.rio-path__rows { width: 100%; margin: var(--rio-space-2) 0 0; border-top: 1px solid var(--rio-color-border); }
+.rio-path__rows > div { display: flex; justify-content: space-between; gap: var(--rio-space-3); padding: var(--rio-space-2) 0; border-bottom: 1px solid var(--rio-color-border); }
+.rio-path__rows dt { color: var(--rio-color-text-muted); }
+.rio-path__rows dd { margin: 0; font-weight: var(--rio-font-weight-medium); text-align: right; }
+.rio-path__good { color: var(--rio-color-success); }
+.rio-path__tech { font-size: var(--rio-font-size-xs); color: var(--rio-color-text-muted); }
+.rio-path > .rio-button { margin-top: auto; }
+.rio-path__tech + .rio-button { margin-top: var(--rio-space-2); }
 .rio-flow__path span { flex: 1; min-width: 0; }
-.rio-flow__next { color: var(--rio-color-text-muted); line-height: 20px; }
 
 /* ChannelsPage (after): question, your apps first, the rest one click away */
 .rio-channels { max-width: 1124px; display: flex; flex-direction: column; gap: var(--rio-space-8); }
@@ -570,18 +574,17 @@
   .rio-settings__body, .rio-page-header { padding-left: var(--rio-space-4); padding-right: var(--rio-space-4); }
   .rio-onboarding { padding: var(--rio-space-6) var(--rio-space-4); }
   /* Main actions become full-width 44px touch targets. */
-  .rio-recommend__main > .rio-button, .rio-checklist__actions, .rio-checklist__actions .rio-button:last-child,
+  .rio-checklist__actions, .rio-checklist__actions .rio-button:last-child,
   .rio-alert__actions .rio-button, .rio-task__content .rio-button {
     width: 100%; height: var(--rio-size-control-lg);
   }
   .rio-checklist { padding: var(--rio-space-4); }
   .rio-alert { padding: var(--rio-space-4); }
   .rio-channel-grid { grid-template-columns: 1fr; }
-  .rio-recommend { grid-template-columns: 1fr; }
+  .rio-compare { grid-template-columns: 1fr; }
+  .rio-path { padding: var(--rio-space-4); }
   .rio-answers { grid-template-columns: 1fr; gap: var(--rio-space-2); }
   .rio-channels { gap: var(--rio-space-6); }
-  .rio-recommend__other { border-left: 0; border-top: 1px solid var(--rio-color-border); }
-  .rio-recommend__main, .rio-recommend__other { padding: var(--rio-space-4); }
   .rio-inbox__list { display: none; }
   .rio-inbox__thread { padding: var(--rio-space-4); }
   .rio-bubble { max-width: 85%; }
@@ -629,3 +632,26 @@
 .rio-wa-before__app { color: var(--rio-color-text); }
 .rio-wa-before__app button { padding: 0; background: none; border: 0; font: inherit; font-weight: var(--rio-font-weight-medium); color: #4287ff; cursor: pointer; }
 .rio-wa-before__foot { align-self: center; margin-top: auto; padding-top: var(--rio-space-6); font-size: 13px; line-height: 20px; text-align: center; color: #ffffff; }
+
+/* Iteration 1: RequirementChecklist "Good to know" and "What happens next" */
+.rio-checklist__notes { padding: var(--rio-space-3) var(--rio-space-4); border: 1px solid var(--rio-color-border); border-radius: var(--rio-radius-md); color: var(--rio-color-text-muted); }
+.rio-checklist__notes summary { cursor: pointer; font-weight: var(--rio-font-weight-medium); color: var(--rio-color-text); }
+.rio-checklist__notes ul { margin: var(--rio-space-2) 0 0; padding-left: var(--rio-space-5); list-style: disc; display: flex; flex-direction: column; gap: var(--rio-space-1); }
+.rio-checklist__next { padding: var(--rio-space-3) var(--rio-space-4); border-radius: var(--rio-radius-md); background: var(--rio-color-primary-soft); }
+.rio-checklist__next-title { margin-bottom: var(--rio-space-1); font-weight: var(--rio-font-weight-semibold); }
+.rio-checklist__next ol { margin: 0; padding-left: var(--rio-space-5); list-style: decimal; display: flex; flex-direction: column; gap: var(--rio-space-1); }
+
+/* Iteration 1: what was connected (SetupAlert children) and the Inbox hint */
+.rio-alert__facts { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--rio-space-3); padding: var(--rio-space-3) var(--rio-space-4); background: var(--rio-color-surface); border-radius: var(--rio-radius-md); }
+.rio-alert__facts dt { font-size: var(--rio-font-size-xs); color: var(--rio-color-text-muted); }
+.rio-alert__facts dd { margin: 0; font-weight: var(--rio-font-weight-semibold); }
+.rio-alert__done { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: var(--rio-space-4); }
+.rio-alert__done li { display: inline-flex; align-items: center; gap: var(--rio-space-1); color: var(--rio-color-success); font-weight: var(--rio-font-weight-medium); }
+.rio-inbox__hint { margin: var(--rio-space-3) var(--rio-space-4) 0; padding: var(--rio-space-3) var(--rio-space-4); border: 1px solid var(--rio-color-primary); border-radius: var(--rio-radius-md); background: var(--rio-color-primary-soft); line-height: 20px; }
+
+@media (max-width: 640px) {
+  .rio-alert__facts { grid-template-columns: 1fr; }
+  /* Stacked, the other way needs no empty badge row to line up with. */
+  .rio-path:not(.rio-path--recommended) .rio-path__badge,
+  .rio-path:not(.rio-path--recommended) .rio-path__basis { display: none; }
+}

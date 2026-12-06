@@ -5,7 +5,8 @@ import { Checkbox } from '../atoms/Checkbox';
 
 /**
  * What the user needs before Meta's pop-up. The start button stays locked until every item
- * is ticked, and each item that isn't ticked shows how to fix it in one line.
+ * is ticked, and each item that isn't ticked shows how to fix it in one line. Rare cases can sit
+ * folded under "Good to know", and "What happens next" can say what the next window does.
  *
  * @param {object} props
  * @param {string} [props.title='Before you connect']
@@ -17,6 +18,8 @@ import { Checkbox } from '../atoms/Checkbox';
  * @param {(checkedIds: string[]) => void} [props.onChange]
  * @param {() => void} [props.onStart]
  * @param {() => void} [props.onBack]
+ * @param {string[]} [props.notes] Folded under "Good to know": things only needed in rare cases.
+ * @param {string[]} [props.whatHappens] Numbered "What happens next" lines, shown above the buttons.
  */
 export const RequirementChecklist = ({
   title = 'Before you connect',
@@ -28,6 +31,8 @@ export const RequirementChecklist = ({
   onChange,
   onStart,
   onBack,
+  notes,
+  whatHappens,
 }) => {
   const [checked, setChecked] = useState(() => new Set(defaultChecked));
   const toggle = (id, on) => {
@@ -51,13 +56,25 @@ export const RequirementChecklist = ({
           <li key={it.id}>
             <Checkbox
               label={it.label}
-              description={checked.has(it.id) ? undefined : `Not yet? ${it.fix}`}
+              description={checked.has(it.id) ? undefined : it.fix}
               checked={checked.has(it.id)}
               onChange={(on) => toggle(it.id, on)}
             />
           </li>
         ))}
       </ul>
+      {notes?.length > 0 && (
+        <details className="rio-checklist__notes">
+          <summary>Good to know ({notes.length})</summary>
+          <ul>{notes.map((n) => <li key={n}>{n}</li>)}</ul>
+        </details>
+      )}
+      {whatHappens?.length > 0 && (
+        <div className="rio-checklist__next">
+          <p className="rio-checklist__next-title">What happens next</p>
+          <ol>{whatHappens.map((w) => <li key={w}>{w}</li>)}</ol>
+        </div>
+      )}
       <footer className="rio-checklist__foot">
         <span className="rio-checklist__count" aria-live="polite">
           {ready ? 'All set. You can start.' : `${done} of ${items.length} ready`}

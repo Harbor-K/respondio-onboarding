@@ -41,6 +41,11 @@ export const InboxPage = ({ onBackToChecklist }) => {
             <ChannelIcon channel="whatsapp" size="sm" />
             <span>Test contact (you) · WhatsApp</span>
           </header>
+          {replies.length === 0 && (
+            <p className="rio-inbox__hint" role="note">
+              This test message checks the connection. From now on, WhatsApp customer messages arrive here too, in the <strong>Inbox</strong> (left menu). Try sending a reply.
+            </p>
+          )}
           <ol className="rio-inbox__messages">
             <li className="rio-bubble rio-bubble--in">Hi! This is a test message.</li>
             {replies.map((r, i) => <li key={i} className="rio-bubble rio-bubble--out">{r}</li>)}
@@ -49,7 +54,7 @@ export const InboxPage = ({ onBackToChecklist }) => {
             <SetupAlert
               tone="success"
               title="Your first conversation is done"
-              reason="Customer messages on WhatsApp will arrive here, just like this one."
+              reason="You can find customer messages any time in the Inbox, in the left menu."
               actionLabel="Back to checklist"
               onAction={onBackToChecklist}
             />

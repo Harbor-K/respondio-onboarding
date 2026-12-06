@@ -39,30 +39,34 @@ One question, "Where do customers message you now?", with one line per app. The 
 
 <Canvas of={AfterStories.YourAppsFirst} />
 
-### 3 · One plain-words question picks the WhatsApp option
+### 3 · Both ways side by side, and one question marks the right one
 
-"Do you reply to customers from the WhatsApp Business app now?" The answer recommends a path, and the reason is shown next to it. It's a plain rule, not AI. Meta's product name is small grey text, and the other option stays on the same screen.
+"Do you reply to customers from the WhatsApp Business app now?" Both ways to connect sit side by side with the same three lines: number, old chats, replying from the phone app. The answer marks one **Recommended** and says which answer it came from. It's a plain rule, not AI. Meta's product name is small grey text.
 
-<Canvas of={AfterStories.Recommendation} />
+<Canvas of={AfterStories.ConnectWhatsApp} />
 
-### 4 · Check before Meta's pop-up
+### 4 · Check 2 things before Meta's pop-up
 
-The checks for the chosen path (four for Coexistence, three for a new number). Each unchecked item shows a one-line fix, and "Continue to Meta" stays locked until all are ticked.
+Only the two checks people can say yes to right now, in plain words. Rare cases are folded under **Good to know**, and **What happens next** says that Meta's window opens on this page, not the WhatsApp app. "Continue to Meta" stays locked until both are ticked.
 
 <Canvas of={AfterStories.Check} />
 
 ### 5 · Meta's step, then a result that says what happened
 
-Meta's pop-up is mocked so the flow can be clicked through. In the prototype, `?outcome=fail` or `?outcome=success` sets how it ends. A failure gives one reason, two steps and one button, and **Try again** goes back to Meta's step.
+Meta's pop-up is mocked so the flow can be clicked through. In the prototype, `?outcome=fail` or `?outcome=success` sets how it ends. A failure gives one reason, two steps and one button, and **Try again** goes back to Meta's step. A success shows the number, the way and the status, and what was done.
 
 <Canvas of={AfterStories.Failed} />
-<Canvas of={AfterStories.Connected} />
+<Canvas of={AfterStories.AfterMeta} />
 
 ### 6 · The first conversation
 
-"Send a test message" opens the Inbox with a test message waiting, so the first reply happens right after connecting.
+"Send a test message" opens the Inbox with a test message waiting. A note says what the test message is for and that customer messages will arrive in this Inbox.
 
 <Canvas of={AfterStories.Inbox} />
+
+### Iteration 1 · what the usability test changed
+
+Two people tested the first version. Step 3 had too much text and "Recommended for you" didn't feel personal, so both ways are now side by side with the same lines and the reason. Step 4 asked about the app version and Meta's Business Agent, which people didn't know, so it now has two checks and says what happens next. The connected result and the Inbox now say what was connected and what the test message is for.
 
 ## What changed and why
 
@@ -78,12 +82,12 @@ Meta's pop-up is mocked so the flow can be clicked through. In the prototype, `?
     </tr>
     <tr>
       <td>Ten equal cards; two WhatsApp options named after Meta products; the app path is a small link.</td>
-      <td>"Where do customers message you now?" puts those apps first. For WhatsApp, one plain-words question recommends keeping the app (Coexistence) or a new number, with the reason.</td>
+      <td>"Where do customers message you now?" puts those apps first. For WhatsApp, both ways sit side by side, and one plain-words question marks keeping the app (Coexistence) or a new number as recommended, with the reason.</td>
       <td>ChannelCard (selectable), Badge, Button</td>
     </tr>
     <tr>
       <td>Requirements only in the help centre.</td>
-      <td>The checks for the chosen path, each with a fix, before Meta's pop-up.</td>
+      <td>Two checks for the chosen path, each with a fix, and what happens next, before Meta's pop-up.</td>
       <td>RequirementChecklist, Button</td>
     </tr>
     <tr>
@@ -97,7 +101,7 @@ Meta's pop-up is mocked so the flow can be clicked through. In the prototype, `?
 ## Decisions and trade-offs
 
 - **Ask about apps, not channel names.** People know which apps their customers use, not respond.io's channel list. The full list stays one click away.
-- **A question instead of a recommended card.** It adds one click, but the answer decides the path, so a user who already uses the app isn't pushed into the API and can't lose the number in the app by picking the wrong card. The reason is shown so the user can disagree and pick the other path.
+- **A question instead of a recommended card.** The answer decides which way is marked, so a user who already uses the app isn't pushed into the API and can't lose the number in the app by picking the wrong card. Both ways stay side by side and the reason is shown, so the user can disagree and pick the other one.
 - **The checklist is self-reported.** It can't verify the phone, so it lowers failures but doesn't remove them. The error state is still needed.
 - **Meta's pop-up isn't redesigned.** It's Meta's. The fix only changes respond.io's screens before and after it. In the prototype a mock of it ends the way `?outcome=` says; without the parameter, it asks the reviewer.
 - **Stays inside the checklist flow.** Connect Channel is marked Start here and no longer opens Workspace settings in a new tab, which also touches Issue 2.

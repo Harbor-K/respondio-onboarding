@@ -27,5 +27,22 @@ export const Success = meta.story({
     await expect(args.onAction).toHaveBeenCalledTimes(1);
   },
 });
+export const SuccessWithDetails = meta.story({
+  name: 'Success with details',
+  args: {
+    tone: 'success',
+    ...RESULTS.success,
+    children: (
+      <dl className="rio-alert__facts">
+        <div><dt>Number</dt><dd>+65 •••• 4821</dd></div>
+        <div><dt>Way</dt><dd>Keep using the app</dd></div>
+        <div><dt>Status</dt><dd className="rio-path__good">Ready for messages</dd></div>
+      </dl>
+    ),
+  },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByRole('status')).toHaveTextContent('Ready for messages');
+  },
+});
 export const Info = meta.story({ args: { tone: 'info', title: 'Meta’s window is open', reason: 'Finish the steps there. This page updates when Meta is done.' } });
 export const Warning = meta.story({ args: { tone: 'warning', title: 'Open the WhatsApp Business app soon', reason: 'Coexistence needs the app to stay in use. Open it at least every 14 days.' } });

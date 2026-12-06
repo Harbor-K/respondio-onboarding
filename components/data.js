@@ -38,7 +38,7 @@ export const MORE_CHANNELS = [CATALOG[9]];
 export const SITUATIONS = [
   {
     value: 'app',
-    name: 'Yes, from the app on my phone',
+    name: 'Yes, I reply from the app',
     description: 'Keep my number and chats.',
     channel: 'whatsapp',
     path: 'coexistence',
@@ -58,33 +58,64 @@ export const PATHS = {
     name: 'Keep using the app',
     short: 'Coexistence',
     tech: 'Meta calls this Coexistence',
-    keeps: 'Your number and chats stay. You can still reply from the app.',
-    reason: 'You said you reply from the app, so this keeps everything as it is.',
+    oneLine: 'Connect the number you use now.',
+    compare: [
+      { label: 'Number', value: 'Same number', good: true },
+      { label: 'Old chats', value: 'They stay', good: true },
+      { label: 'Reply from the phone app', value: 'Still works', good: true },
+    ],
   },
   api: {
     name: 'Use a new number',
     short: 'API',
     tech: 'Meta calls this the WhatsApp Business Platform (API)',
-    keeps: 'Needs a number that isn’t in a WhatsApp app. Replies only from respond.io.',
-    reason: 'You don’t use WhatsApp with customers yet, so a new number is simplest. Nothing on your phone changes.',
+    oneLine: 'Connect a new number that isn’t on WhatsApp.',
+    compare: [
+      { label: 'Number', value: 'New number needed', good: false },
+      { label: 'Old chats', value: 'None (fresh start)', good: false },
+      { label: 'Reply from the phone app', value: 'No, only in respond.io', good: false },
+    ],
   },
 };
 
-// Requirements from respond.io's help centre (README, Task 1, Issue 1 [Docs]).
+// Iteration 1: the answer marks one way "Recommended" and says which answer it came from
+// (a tester didn't know who "Recommended for you" was for).
+export const RECOMMEND_BASIS = {
+  app: 'Because you said “Yes, I reply from the app”',
+  none: 'Because you said “No, not on WhatsApp yet”',
+};
+
+// Iteration 1: only the checks people can say yes to right now, in plain words. Version numbers,
+// Meta's Business Agent and the 14-day rule confused a tester; they moved to GOOD_TO_KNOW.
 // Each item has a one-line fix that shows while it isn't ticked.
 export const REQUIREMENTS = {
   coexistence: [
-    { id: 'version', label: 'WhatsApp Business app is version 2.24.17 or later', fix: 'Update WhatsApp Business from the App Store or Google Play, then come back.' },
-    { id: 'agent', label: 'No Meta Business Agent is turned on for this number', fix: 'Turn the Business Agent off first. Coexistence can’t start while it’s on.' },
-    { id: 'open', label: 'You’ll open the app at least once every 14 days', fix: 'Coexistence needs the app in use. If you can’t, connect a new number instead.' },
-    { id: 'otp', label: 'This number can get an SMS or a call', fix: 'Meta sends a code to this number. Keep the phone with you.' },
+    { id: 'update', label: 'I updated the WhatsApp Business app on my phone', fix: 'Just update it in the App Store or Google Play.' },
+    { id: 'otp', label: 'My phone with this number is with me', fix: 'The code comes by SMS.' },
   ],
   api: [
-    { id: 'removed', label: 'This number isn’t registered in a WhatsApp app', fix: 'Delete the account in WhatsApp on your phone first, or use another number.' },
-    { id: 'otp', label: 'This number can get an SMS or a call', fix: 'Meta sends a code to this number. Keep the phone with you.' },
-    { id: 'name', label: 'Your display name follows Meta’s rules', fix: 'Use your business name, not a person’s name or a generic word.' },
+    { id: 'removed', label: 'This number isn’t used on WhatsApp', fix: 'If you use it now, pick “Keep using the app”.' },
+    { id: 'otp', label: 'My phone with this number is with me', fix: 'The code comes by SMS.' },
   ],
 };
+
+// Folded under "Good to know": only needed when something goes wrong.
+export const GOOD_TO_KNOW = {
+  coexistence: [
+    'After you connect, open the phone app at least once every 2 weeks, or the connection can stop.',
+    'If Meta Business AI (auto-reply) is on in the phone app, turn it off first.',
+  ],
+  api: ['Use your shop or company name for the profile, not a person’s name.'],
+};
+
+// Said before Meta's pop-up (a tester expected the WhatsApp app to open and wasn't sure it worked).
+export const WHAT_HAPPENS = [
+  'Meta’s window opens on top of this page. The WhatsApp app won’t open.',
+  'Enter the 6-digit code from the SMS on your phone, and you’re done.',
+];
+
+// What Meta's mock shows, reused on the "connected" result.
+export const META_FACTS = { business: 'My Online Shop', phone: '+65 •••• 4821' };
 
 export const RESULTS = {
   failed: {
@@ -95,9 +126,9 @@ export const RESULTS = {
   },
   success: {
     title: 'WhatsApp is connected',
-    reason: 'Send yourself a test message to see how a customer conversation arrives in your Inbox.',
+    reason: 'Last step: check that messages arrive in your Inbox.',
     actionLabel: 'Send a test message',
-    secondaryLabel: 'Back to checklist',
+    secondaryLabel: 'I’ll do it later',
   },
 };
 

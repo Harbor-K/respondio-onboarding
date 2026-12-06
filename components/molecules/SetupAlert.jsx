@@ -18,8 +18,9 @@ const ICON = { error: 'alert', success: 'check-circle', info: 'info', warning: '
  * @param {() => void} [props.onAction]
  * @param {string} [props.secondaryLabel] Second action.
  * @param {() => void} [props.onSecondary]
+ * @param {import('react').ReactNode} [props.children] Extra detail under the reason, such as what was connected.
  */
-export const SetupAlert = ({ tone = 'info', title, reason, steps, actionLabel, onAction, secondaryLabel, onSecondary }) => (
+export const SetupAlert = ({ tone = 'info', title, reason, steps, actionLabel, onAction, secondaryLabel, onSecondary, children }) => (
   <div className={`rio-alert rio-alert--${tone}`} role={tone === 'error' ? 'alert' : 'status'}>
     <span className="rio-alert__icon"><Icon name={ICON[tone]} size={20} /></span>
     <div className="rio-alert__body">
@@ -30,6 +31,7 @@ export const SetupAlert = ({ tone = 'info', title, reason, steps, actionLabel, o
           {steps.map((s) => <li key={s}>{s}</li>)}
         </ol>
       )}
+      {children}
       {(actionLabel || secondaryLabel) && (
         <div className="rio-alert__actions">
           {actionLabel && <Button onClick={onAction}>{actionLabel}</Button>}

@@ -7,13 +7,40 @@ import { RequirementChecklist } from '../organisms/RequirementChecklist';
 import { MetaWindow } from '../organisms/MetaWindow';
 import { Button } from '../atoms/Button';
 import { Badge } from '../atoms/Badge';
+import { Icon } from '../atoms/Icon';
 import { track } from '../analytics';
-import { PATHS, REQUIREMENTS, RESULTS, SITUATIONS } from '../data';
+import { GOOD_TO_KNOW, META_FACTS, PATHS, RECOMMEND_BASIS, REQUIREMENTS, RESULTS, SITUATIONS, WHAT_HAPPENS } from '../data';
+
+/** One of the two ways to connect, with the same three lines as the other so they compare. */
+const PathOption = ({ id, recommended, basis, onPick }) => {
+  const p = PATHS[id];
+  return (
+    <article className={`rio-path${recommended ? ' rio-path--recommended' : ''}`} aria-label={p.name}>
+      <div className="rio-path__badge">{recommended && <Badge tone="info" icon="check">Recommended</Badge>}</div>
+      {basis && <p className="rio-path__basis">{recommended ? basis : '\u00a0'}</p>}
+      <h3 className="rio-path__name">{p.name}</h3>
+      <p>{p.oneLine}</p>
+      <dl className="rio-path__rows">
+        {p.compare.map((r) => (
+          <div key={r.label}>
+            <dt>{r.label}</dt>
+            <dd className={r.good ? 'rio-path__good' : undefined}>{r.value}</dd>
+          </div>
+        ))}
+      </dl>
+      <p className="rio-path__tech">{p.tech}</p>
+      <Button variant={recommended ? 'primary' : 'secondary'} fullWidth onClick={onPick}>Connect this way</Button>
+    </article>
+  );
+};
 
 /**
- * After: connect WhatsApp, opened from the WhatsApp card on the Channels page. One plain-words
- * question recommends a path (with the reason; Meta's product name is small grey text), a check
- * runs before Meta's pop-up, and the result says what happened and what to do next.
+ * After: connect WhatsApp, opened from the WhatsApp card on the Channels page. Both ways to
+ * connect sit side by side with the same three lines; one plain-words question marks one
+ * "Recommended" and says why (Meta's product name is small grey text). A short check runs before
+ * Meta's pop-up and says what happens next, and the result shows what was connected.
+ * Iteration 1 (after the usability test): side-by-side ways, 2 checks, "What happens next",
+ * the connected summary.
  *
  * @param {object} props
  * @param {'question' | 'check' | 'meta' | 'failed' | 'connected'} [props.initialStep='question']
@@ -29,7 +56,6 @@ export const ConnectWhatsAppPage = ({ initialStep = 'question', initialAnswer, o
   const [path, setPath] = useState(recommended);
   const [attempt, setAttempt] = useState(0);
   const current = path ?? recommended;
-  const other = current === 'api' ? 'coexistence' : 'api';
 
   const choose = (value) => {
     setAnswer(value);
@@ -55,7 +81,7 @@ export const ConnectWhatsAppPage = ({ initialStep = 'question', initialAnswer, o
   return (
     <SettingsLayout
       title="Connect WhatsApp"
-      description="Answer one question and we’ll show the best way to connect."
+      description="There are 2 ways to connect. Compare them and pick one."
       onBack={() => onExit?.('channels', step === 'connected')}
       onChecklist={() => onExit?.('checklist', step === 'connected')}
     >
@@ -64,34 +90,29 @@ export const ConnectWhatsAppPage = ({ initialStep = 'question', initialAnswer, o
           <>
             <section className="rio-question" aria-labelledby={`${group}-q`}>
               <h2 id={`${group}-q`} className="rio-question__title">Do you reply to customers from the WhatsApp Business app now?</h2>
-              <div className="rio-question__options" role="radiogroup" aria-labelledby={`${group}-q`}>
+              <div className="rio-answers rio-answers--two" role="radiogroup" aria-labelledby={`${group}-q`}>
                 {SITUATIONS.map((s) => (
-                  <ChannelCard key={s.value} selectable group={group} {...s} checked={answer === s.value} onSelect={() => choose(s.value)} />
+                  <ChannelCard key={s.value} selectable compact group={group} {...s} checked={answer === s.value} onSelect={() => choose(s.value)} />
                 ))}
               </div>
+              <p className="rio-question__hint">Answer, and we’ll mark the right one “Recommended”.</p>
             </section>
 
-            {current && (
-              <section className="rio-recommend" aria-live="polite">
-                <div className="rio-recommend__main">
-                  <Badge tone="info">Recommended for you</Badge>
-                  <h2 className="rio-recommend__name">{PATHS[current].name} <span>{PATHS[current].tech}</span></h2>
-                  <p className="rio-recommend__keeps">{PATHS[current].keeps}</p>
-                  <p className="rio-recommend__reason">{PATHS[current].reason}</p>
-                  <Button onClick={() => setStep('check')}>Continue</Button>
-                </div>
-                <div className="rio-recommend__other">
-                  <p><strong>{PATHS[other].name}</strong></p>
-                  <p className="rio-recommend__tech">{PATHS[other].tech}</p>
-                  <p>{PATHS[other].keeps}</p>
-                  <Button variant="secondary" size="sm" onClick={() => { setPath(other); track('whatsapp_option_selected', { whatsapp_path: other, selected_via: 'other_option' }); setStep('check'); }}>
-                    Use this instead
-                  </Button>
-                </div>
-              </section>
-            )}
-
-            <p className="rio-flow__next">Next: a short check, then Meta’s pop-up.</p>
+            <section className="rio-compare" aria-live="polite" aria-label="The 2 ways to connect">
+              {['coexistence', 'api'].map((id) => (
+                <PathOption
+                  key={id}
+                  id={id}
+                  recommended={recommended === id}
+                  basis={RECOMMEND_BASIS[answer]}
+                  onPick={() => {
+                    setPath(id);
+                    track('whatsapp_option_selected', { whatsapp_path: id, selected_via: recommended === id ? 'recommended' : answer ? 'other_option' : 'no_answer' });
+                    setStep('check');
+                  }}
+                />
+              ))}
+            </section>
           </>
         )}
 
@@ -103,6 +124,10 @@ export const ConnectWhatsAppPage = ({ initialStep = 'question', initialAnswer, o
             </p>
             <RequirementChecklist
               key={current}
+              title="Check 2 things before you connect"
+              intro=""
+              notes={GOOD_TO_KNOW[current]}
+              whatHappens={WHAT_HAPPENS}
               items={REQUIREMENTS[current]}
               defaultChecked={step === 'meta' ? REQUIREMENTS[current].map((r) => r.id) : []}
               loading={step === 'meta'}
@@ -134,7 +159,18 @@ export const ConnectWhatsAppPage = ({ initialStep = 'question', initialAnswer, o
             {...RESULTS.success}
             onAction={() => onExit?.('inbox', true)}
             onSecondary={() => onExit?.('checklist', true)}
-          />
+          >
+            <dl className="rio-alert__facts">
+              <div><dt>Number</dt><dd>{META_FACTS.phone}</dd></div>
+              <div><dt>Way</dt><dd>{PATHS[current]?.name}</dd></div>
+              <div><dt>Status</dt><dd className="rio-path__good">Ready for messages</dd></div>
+            </dl>
+            <ul className="rio-alert__done" aria-label="Done">
+              <li><Icon name="check" size={16} /> Signed in to Meta</li>
+              <li><Icon name="check" size={16} /> Number checked by SMS code</li>
+              <li><Icon name="check" size={16} /> Connected to respond.io</li>
+            </ul>
+          </SetupAlert>
         )}
       </div>
     </SettingsLayout>

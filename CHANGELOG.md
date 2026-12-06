@@ -2,7 +2,18 @@
 
 Changes to `tokens/` and `components/`. Versions follow [semantic versioning](https://semver.org): patch for fixes, minor for new props or components, major for changes that break existing screens.
 
-## 1.1.0 · unreleased
+## 1.2.0 · unreleased
+
+Iteration 1, from the usability test with two people (README, Task 2).
+
+- ConnectWhatsAppPage: both ways to connect sit side by side with the same three lines (number, old chats, phone app). The answer marks one "Recommended" and says which answer it came from. The answers are one-line ChannelCards.
+- RequirementChecklist: new props `notes` (folded "Good to know") and `whatHappens` ("What happens next"). Fixes show without the "Not yet?" prefix. The WhatsApp checks are now two plain-words items; version, Business Agent and the 14-day rule moved to "Good to know".
+- SetupAlert: new `children` for extra detail. The connected result shows the number, the way, the status and what was done.
+- InboxPage: a note says what the test message is for and that customer messages arrive in the Inbox.
+- Storybook: Pages/After shows the same four steps as Pages/Before; the other states are still tested but hidden from the sidebar.
+- Meta's pop-up mock is unchanged: it's Meta's, so respond.io can't change it.
+
+## 1.1.0
 
 Prototype screens now match the live app (checked side by side on 5 Dec 2026).
 
