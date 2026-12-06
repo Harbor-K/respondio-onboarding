@@ -78,10 +78,10 @@ He runs or markets a small business and isn't a developer. He tries the trial al
 <table>
 <tr><th></th><th align="left" width="50%">Issue 1 · Connecting a channel<br><sub>Confused → stuck</sub></th><th align="left" width="50%">Issue 2 · Too much setup first<br><sub>Confused → slowed down</sub></th></tr>
 <tr><th align="left">Screenshot</th><td><img src="docs/task1/issue-1-channel-catalog-v2.png" width="100%" alt="Channel catalog: 10+ channel cards at once, including two WhatsApp options: WhatsApp Business Platform (API) and WhatsApp Cloud API."></td><td><img src="docs/task1/issue-2-checklist-v2.png" width="100%" alt="Onboarding checklist: four setup tasks that look equally important, and the Connect Channel button."></td></tr>
-<tr><th align="left">Where</th><td>Channel catalog → Meta's pop-up</td><td>Onboarding checklist</td></tr>
-<tr><th align="left">What goes wrong</th><td>10+ channels and two WhatsApp options with technical names. People can't tell which one they need.</td><td>Four setup tasks look equally important. I didn't even click Connect Channel at first.</td></tr>
-<tr><th align="left">Who it hurts</th><td>New users picking their first channel. No channel, no chats, no reason to pay.</td><td>Every new user. Trial days go to setup, not replies.</td></tr>
-<tr><th align="left">Fix idea</th><td>Ask which apps they already use to chat, then show those first instead of the full list.</td><td>Make Connect Channel the one clear first step (Hick's law: fewer choices, faster start).</td></tr>
+<tr><th align="left">Where</th><td>Channel catalog</td><td>Onboarding checklist</td></tr>
+<tr><th align="left">What goes wrong</th><td>10+ channels show at once, so people feel overwhelmed.</td><td>Even with a checklist and a Connect Channel button, people can't tell where to start.</td></tr>
+<tr><th align="left">Who it hurts</th><td>New users. Too many channels confuse them.</td><td>New users on their first visit. They don't know what to do first.</td></tr>
+<tr><th align="left">Fix idea</th><td>Don't show every channel. Show only the few that matter most (the apps they already use).</td><td>Put a "Start here" label on Connect Channel, so people see the first step again.</td></tr>
 <tr><th align="left">Evidence</th><td>4 complaints (1 from 2026) · <a href="https://respond.io/help/whatsapp/whatsapp-coexistence">help pages</a> (I connected Messenger, not WhatsApp)</td><td>8 complaints (5 from 2026) · <a href="https://youtu.be/t-2APkKO8Lw">my walkthrough</a></td></tr>
 </table>
 
