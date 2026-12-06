@@ -173,9 +173,11 @@ She runs or markets a small business and isn't a developer. She tries the trial 
 
 <table>
 <tr><th align="left" width="50%">Participant 1</th><th align="left" width="50%">Participant 2</th></tr>
-<tr><td><img src="docs/task2/user-test/session-1.jpg" width="100%" alt="Participant 1 in the session, on the Channels step: she picks WhatsApp and Instagram, and both show under My apps."></td><td><img src="docs/task2/user-test/session-2.jpg" width="100%" alt="Participant 2 in the session, on the onboarding checklist with Start here on Connect Channel."></td></tr>
+<tr><td><img src="docs/task2/user-test/session-1.jpg" width="100%" alt="Participant 1 in the session, on the onboarding checklist with Start here on Connect Channel."></td><td><img src="docs/task2/user-test/session-2.jpg" width="100%" alt="Participant 2 in the session, on the Channels step: she picks WhatsApp and Instagram, and both show under My apps."></td></tr>
 <tr><td>Product designer · Korean woman in her 20s · no channels yet</td><td>Office worker with a side business · Korean woman in her 30s · 5 channels</td></tr>
 </table>
+
+#### Iteration
 
 <!-- TODO (Harbor): write up the user test here before submitting: what she did, where she got stuck and what I changed. -->
 
