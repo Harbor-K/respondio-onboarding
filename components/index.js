@@ -17,9 +17,11 @@ export { NavItem } from './molecules/NavItem';
 export { SetupAlert } from './molecules/SetupAlert';
 // Organisms
 export { MetaWindow } from './organisms/MetaWindow';
+export { MobileTopBar } from './organisms/MobileTopBar';
 export { NavRail } from './organisms/NavRail';
 export { RequirementChecklist } from './organisms/RequirementChecklist';
 export { SettingsSidebar } from './organisms/SettingsSidebar';
+export { TabBar } from './organisms/TabBar';
 export { TrialBanner } from './organisms/TrialBanner';
 export { BannerSlot } from './organisms/BannerSlot';
 // Templates

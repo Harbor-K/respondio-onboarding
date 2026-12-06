@@ -18,3 +18,19 @@ export const Settings = meta.story({
     </SettingsLayout>
   ),
 });
+
+// The same layouts on a phone: top bar, page, tab bar at the bottom.
+export const AppPhone = meta.story({
+  name: 'App (phone)',
+  globals: { viewport: { value: 'mobile2', isRotated: false } },
+  render: () => <AppLayout active="Onboarding"><Slot label="Page content" /></AppLayout>,
+});
+export const SettingsPhone = meta.story({
+  name: 'Settings (phone)',
+  globals: { viewport: { value: 'mobile2', isRotated: false } },
+  render: () => (
+    <SettingsLayout title="Channels" description="Manage your messaging channels and discover new ones." onBack={() => {}}>
+      <Slot label="Settings page content" />
+    </SettingsLayout>
+  ),
+});

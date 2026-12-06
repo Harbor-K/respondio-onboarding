@@ -13,6 +13,9 @@
   -webkit-font-smoothing: antialiased;
 }
 :where(.rio-app, .rio-scope) :where(h1, h2, h3, p) { margin: 0; }
+/* A screen in screens/ (the app frame right under <div id="root">) fills the page: no browser margin
+   around it. Storybook renders into other roots, so its pages keep their own background. */
+body:has(> #root > .rio-app) { margin: 0; background: var(--rio-color-bg); }
 .rio-visually-hidden {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
@@ -184,8 +187,8 @@
 .rio-task { background: var(--rio-color-surface-raised); border: 1px solid var(--rio-color-border); border-radius: var(--rio-radius-md); }
 .rio-task__heading { font-size: inherit; }
 .rio-task__header {
-  display: flex; align-items: center; gap: var(--rio-space-2); width: 100%; height: 56px;
-  padding: 0 var(--rio-space-6); background: none; border: 0; border-radius: inherit;
+  display: flex; align-items: center; gap: var(--rio-space-2); width: 100%; min-height: 56px;
+  padding: var(--rio-space-2) var(--rio-space-6); background: none; border: 0; border-radius: inherit;
   font: inherit; color: var(--rio-color-text); text-align: left; cursor: pointer;
 }
 .rio-task__status { line-height: 0; color: var(--rio-color-icon-muted); }
@@ -302,6 +305,46 @@
 .rio-banner__text { flex: 1; min-width: 0; font-weight: var(--rio-font-weight-semibold); line-height: 22px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .rio-banner__short { display: none; }
 .rio-banner__actions { display: flex; gap: var(--rio-space-2); }
+.rio-banner__slot { display: contents; }
+
+/* MobileTopBar: respond.io's top bar on phones (page name, then workspace or search) */
+.rio-topbar {
+  flex: none; display: flex; align-items: center; justify-content: space-between; gap: var(--rio-space-3);
+  height: var(--rio-size-top-bar); padding: 0 var(--rio-space-4);
+  background: var(--rio-color-bg); border-bottom: 1px solid var(--rio-color-border);
+}
+.rio-topbar__title { min-width: 0; font-weight: var(--rio-font-weight-medium); line-height: 22px; color: var(--rio-color-text-bright); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rio-topbar__back {
+  display: flex; align-items: center; gap: var(--rio-space-1); min-width: 0; height: var(--rio-size-control-md);
+  margin-left: calc(-1 * var(--rio-space-2)); padding: 0 var(--rio-space-2);
+  background: none; border: 0; border-radius: var(--rio-radius-md); font: inherit; color: var(--rio-color-text-bright); cursor: pointer;
+}
+.rio-topbar__back:hover, .rio-topbar__workspace:hover { background: var(--rio-color-secondary-hover); }
+.rio-topbar__workspace {
+  display: flex; align-items: center; gap: var(--rio-space-2); min-width: 0; max-width: 60%; height: var(--rio-size-control-md);
+  padding: 0 14px 0 var(--rio-space-2); background: none; border: 1px solid var(--rio-color-border); border-radius: var(--rio-radius-md);
+  font: inherit; font-weight: var(--rio-font-weight-medium); line-height: 16px; color: var(--rio-color-text); cursor: pointer;
+}
+.rio-topbar__workspace span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rio-topbar__search { width: var(--rio-size-control-md); color: var(--rio-color-text); }
+
+/* TabBar: respond.io's seven tabs at the bottom of a phone screen */
+.rio-tabbar { flex: none; display: flex; height: var(--rio-size-tab-bar); background: var(--rio-color-bg); }
+.rio-tabbar__item {
+  position: relative; flex: 1; display: grid; place-items: center; min-width: 0;
+  border-radius: var(--rio-radius-md); color: var(--rio-color-text); text-decoration: none;
+}
+.rio-tabbar__item--active { color: var(--rio-color-primary); }
+.rio-tabbar__item--active::before {
+  content: ''; position: absolute; left: 0; top: 10px; width: 4px; height: 36px;
+  border-radius: var(--rio-radius-md); background: var(--rio-color-primary);
+}
+/* The active Onboarding tab is a filled blue square instead. */
+.rio-tabbar__item--onboarding.rio-tabbar__item--active { background: var(--rio-color-nav-active); color: var(--rio-color-text-bright); }
+.rio-tabbar__item--onboarding.rio-tabbar__item--active::before { display: none; }
+
+/* Inside the app frame, the phone bars only show on small screens (see SMALL SCREENS). */
+.rio-app > .rio-tabbar, .rio-app__main > .rio-topbar { display: none; }
 
 /* SettingsSidebar: the Workspace settings menu */
 .rio-settings-nav {
@@ -427,6 +470,7 @@
 .rio-onboarding__title { display: flex; align-items: center; gap: var(--rio-space-2); font-size: var(--rio-font-size-lg); font-weight: var(--rio-font-weight-bold); line-height: 24px; }
 .rio-onboarding__wave { font-size: 34px; line-height: 40px; }
 .rio-onboarding__tasks { display: flex; flex-direction: column; gap: var(--rio-space-4); padding-top: var(--rio-space-4); }
+.rio-onboarding__phone-note { display: none; }
 .rio-onboarding__aside { flex: 0 0 230px; }
 .rio-onboarding__aside-title { padding: var(--rio-space-2) 0 var(--rio-space-2) var(--rio-space-2); margin-bottom: var(--rio-space-4); font-size: var(--rio-font-size-lg); font-weight: var(--rio-font-weight-bold); line-height: 24px; }
 .rio-resource-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--rio-space-2); }
@@ -437,7 +481,7 @@
 .rio-resource-list a:hover { background: var(--rio-color-secondary-hover); }
 
 .rio-flow { max-width: 1124px; display: flex; flex-direction: column; gap: var(--rio-space-6); }
-.rio-flow > :not(.rio-flow__others) { max-width: 720px; }
+.rio-flow > :not(.rio-flow__others, .rio-dialog-backdrop) { max-width: 720px; }
 .rio-flow__path { display: flex; align-items: center; flex-wrap: wrap; gap: var(--rio-space-2); color: var(--rio-color-text-muted); }
 .rio-flow__path strong { color: var(--rio-color-text); }
 .rio-flow__others { padding-top: var(--rio-space-4); border-top: 1px solid var(--rio-color-border); }
@@ -552,25 +596,35 @@
   .rio-settings-nav { display: none; }
 }
 @media (max-width: 640px) {
-  .rio-app { flex-direction: column; }
-  .rio-rail {
-    flex-direction: row; width: 100%; height: 48px; padding: 0 var(--rio-space-4); overflow-x: auto;
-    border-right: 0; border-bottom: 1px solid var(--rio-color-border);
-  }
-  .rio-rail__list { flex-direction: row; }
-  .rio-rail { flex-direction: row; align-items: center; }
-  .rio-rail__workspace { margin: 0 var(--rio-space-2) 0 0; }
-  .rio-rail__item { width: 40px; }
-  .rio-rail__item--onboarding { margin: 0; }
-  .rio-rail__item--active::before { top: auto; bottom: 0; left: 6px; width: 28px; height: 3px; }
-  .rio-app { height: auto; min-height: 100vh; overflow: visible; }
+  /* respond.io's phone layout: top bar, page, tab bar. No rail, trial banner or chat button.
+     The page fills the screen and only the middle scrolls, as in the app. */
+  .rio-app { flex-direction: column; height: 100vh; height: 100dvh; }
+  .rio-app__main { min-height: 0; }
+  .rio-rail, .rio-support-chat { display: none; }
+  .rio-app > .rio-tabbar, .rio-app__main > .rio-topbar { display: flex; }
+  .rio-app__content { background: var(--rio-color-surface-page); }
+  .rio-banner { display: none; }
+  /* A prototype control in the banner stays, alone, in a thin bar above the top bar. */
+  .rio-banner--slot { display: flex; justify-content: center; height: 40px; background: var(--rio-color-bg); border-bottom: 1px solid var(--rio-color-border); }
+  .rio-banner--slot > :not(.rio-banner__slot) { display: none; }
+  .rio-proto-reset { top: 0; bottom: auto; }
+  /* The back arrow lives in the top bar ("← Settings"). */
+  .rio-page-header__back { display: none; }
+  .rio-page-header__desc { padding-left: calc(22px + var(--rio-space-2)); }
+  .rio-onboarding__phone-note { display: block; padding-top: var(--rio-space-4); }
+  /* Before: today's WhatsApp page. The side panel only repeats the title, so phones drop it. */
+  .rio-channel-panel, .rio-wa-before .rio-wa-before__back { display: none; }
+  .rio-settings .rio-wa-before { padding: var(--rio-space-4); gap: var(--rio-space-4); }
+  .rio-wa-before .rio-wa-before__video { height: 180px; margin-left: 0; }
+  .rio-wa-before .rio-wa-before__frame { width: 100%; }
+  .rio-wa-before .rio-wa-before__start { padding: var(--rio-space-4); }
+  .rio-wa-before .rio-wa-before__actions { flex-wrap: wrap; margin: var(--rio-space-4) 0; }
   .rio-onboarding__head { height: auto; flex-wrap: wrap; }
   .rio-task__row { flex-direction: column; }
   .rio-collage, .rio-task__media--video { width: 100%; }
   .rio-rail__bottom { display: none; }
   .rio-banner__long, .rio-banner__checklist { display: none; }
   .rio-banner__short { display: inline; }
-  .rio-proto-switch__label { display: none; }
   .rio-settings__body, .rio-page-header { padding-left: var(--rio-space-4); padding-right: var(--rio-space-4); }
   .rio-onboarding { padding: var(--rio-space-6) var(--rio-space-4); }
   /* Main actions become full-width 44px touch targets. */

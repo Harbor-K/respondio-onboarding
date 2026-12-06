@@ -22,7 +22,7 @@ const BOTTOM = [
 /**
  * respond.io's left icon rail, as in the app on 5 Dec 2026: workspace button, the purple
  * Onboarding item with its small progress bar, the main sections, then search, help,
- * notifications, profile and the respond.io mark at the bottom. Becomes a top bar on small screens.
+ * notifications, profile and the respond.io mark at the bottom. Hidden on phones, where TabBar takes its place.
  *
  * @param {object} props
  * @param {string} [props.active='Settings'] Label of the active item ("Onboarding", "Inbox", "Settings"…).

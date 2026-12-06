@@ -2,6 +2,7 @@ import '../styles.css';
 import { useState } from 'react';
 import { AppLayout } from '../templates/AppLayout';
 import { ChecklistTask } from '../molecules/ChecklistTask';
+import { SetupAlert } from '../molecules/SetupAlert';
 import { ProgressBar } from '../atoms/ProgressBar';
 import { Button } from '../atoms/Button';
 import { ChannelIcon } from '../atoms/ChannelIcon';
@@ -108,6 +109,10 @@ export const OnboardingPage = ({ name = 'Harbor', guided = false, channelConnect
             <h1 className="rio-onboarding__title"><span className="rio-onboarding__wave" aria-hidden="true">👋</span> Hello, {name}! Let's get started.</h1>
             <ProgressBar value={done} max={ONBOARDING_TASKS.length} />
           </header>
+          {/* Phones only, as respond.io shows it at 375px wide. */}
+          <div className="rio-onboarding__phone-note">
+            <SetupAlert tone="warning" title="Web app recommended" reason="Setup and checklist work best on a larger screen in the web app." />
+          </div>
           <div className="rio-onboarding__tasks">
             {ONBOARDING_TASKS.map((t, i) => (
               <ChecklistTask

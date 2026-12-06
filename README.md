@@ -135,7 +135,7 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 <tr><td>Design&nbsp;tokens</td><td><a href="tokens/tokens.css"><code>tokens/tokens.css</code></a></td></tr>
 <tr><td>5&nbsp;components</td><td><a href="components/">Button, Badge, ChannelCard, RequirementChecklist, SetupAlert</a></td></tr>
 <tr><td>Storybook</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Open Storybook →</a> · every component and its states</td></tr>
-<tr><td>Desktop&nbsp;and&nbsp;mobile</td><td>Checked at 360, 768 and 1280px</td></tr>
+<tr><td>Desktop&nbsp;and&nbsp;mobile</td><td>Checked at 360, 375, 768 and 1280px. On a phone it uses respond.io's phone layout: a top bar and tabs at the bottom.</td></tr>
 </table>
 
 <br>
@@ -233,7 +233,7 @@ Same checklist card, checkboxes, buttons and app frame. The AI used 3 of my comp
 | Check | Result | What I did |
 |:---|:---|:---|
 | **Only my parts** and no new styles | 3 components and 1 layout class. No CSS, colours or `style=` | Nothing to fix |
-| **Works** on desktop and mobile | Lint and build pass. All 4 states work at 1440 and 390px | Removed 3 invisible characters that broke a copied link |
+| **Works** on desktop and mobile | Lint and build pass. All 4 states work at 1440 and 390px | Removed 3 invisible characters that broke a copied link. Later found a white frame around the screen: a gap in my library, now fixed there ([details](docs/prompt.md)) |
 | **Built without** asking me | The AI listed 15 places where it had to guess | Fixed the 5 that would trip up the next person, in the guide ([details](docs/prompt.md)) |
 
 <br>

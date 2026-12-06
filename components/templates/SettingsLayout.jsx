@@ -6,6 +6,7 @@ import { Icon } from '../atoms/Icon';
 /**
  * A Workspace settings page, as in respond.io: settings menu, then a page header
  * (back arrow, page icon, title, description under it) and the content.
+ * On a phone the menu is hidden and the back arrow moves to the top bar, which reads "← Settings".
  *
  * @param {object} props
  * @param {string} props.title
@@ -17,14 +18,14 @@ import { Icon } from '../atoms/Icon';
  * @param {React.ReactNode} props.children
  */
 export const SettingsLayout = ({ title, description, icon = 'clipboard', onBack, onChecklist, onNavigate, children }) => (
-  <AppLayout active="Settings" onChecklist={onChecklist} onNavigate={onNavigate}>
+  <AppLayout active="Settings" topBarTitle="Settings" onTopBarBack={onBack} topBarAction="search" onChecklist={onChecklist} onNavigate={onNavigate}>
     <div className="rio-settings">
       <SettingsSidebar active="Channels" />
       <main className="rio-settings__page">
         <header className="rio-page-header">
           <div className="rio-page-header__row">
             {onBack && (
-              <button type="button" className="rio-icon-button" onClick={onBack} aria-label="Back">
+              <button type="button" className="rio-icon-button rio-page-header__back" onClick={onBack} aria-label="Back">
                 <Icon name="arrow-left" size={22} />
               </button>
             )}
