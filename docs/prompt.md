@@ -4,7 +4,7 @@ How `screens/second-screen/` (Connect Instagram) was built, and what I corrected
 
 ## Who built it
 
-A new Claude Code agent session that started with no memory of how I built Task 2. It got the prompt below, the repo, and nothing else. The first line only says where the repo is and not to commit.
+A new Claude Code agent session that started with no memory of how I built Task 2. It got the prompt below, the repo, and nothing else. Its first line says where the repo is, that packages are installed, and not to commit.
 
 ## Prompt
 
