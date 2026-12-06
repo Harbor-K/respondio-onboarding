@@ -51,12 +51,12 @@ Picking a channel overwhelmed me, so I read respond.io's and Meta's help pages t
 <tr><td>"Setup isn't finished, so I still can't use it properly."</td><td>4</td></tr>
 <tr><td>"Connecting other tools needs technical skills."</td><td>2</td></tr>
 <tr><td colspan="2"><b>Sources</b> · complaints found on each site (133 in total), as of 4 Dec 2026<br>
-<a href="https://www.capterra.com/p/179311/Rocketbots/reviews/"><img src="docs/logos/capterra.png" height="27" align="absmiddle" alt="Capterra"></a> <a href="https://www.capterra.com/p/179311/Rocketbots/reviews/"><b>80</b></a> &nbsp;
-<a href="https://www.trustradius.com/products/respond.io/reviews"><img src="docs/logos/trustradius.png" height="25" align="absmiddle" alt="TrustRadius"></a> <a href="https://www.trustradius.com/products/respond.io/reviews"><b>23</b></a> &nbsp;
-<a href="https://www.trustpilot.com/review/respond.io"><img src="docs/logos/trustpilot.png" height="28" align="absmiddle" alt="Trustpilot"></a> <a href="https://www.trustpilot.com/review/respond.io"><b>22</b></a> &nbsp;
-<a href="https://www.g2.com/products/respond-io/reviews"><img src="docs/logos/g2.png" height="30" align="absmiddle" alt="G2"></a> <a href="https://www.g2.com/products/respond-io/reviews"><b>4</b></a> &nbsp;
-<a href="https://play.google.com/store/apps/details?id=com.respond.inbox.io"><img src="docs/logos/google-play.png" height="27" align="absmiddle" alt="Google Play"></a> <a href="https://play.google.com/store/apps/details?id=com.respond.inbox.io"><b>3</b></a> &nbsp;
-<a href="https://apps.apple.com/us/app/respond-io-inbox/id1667772955?see-all=reviews"><img src="docs/logos/app-store.png" height="30" align="absmiddle" alt="App Store"></a> <a href="https://apps.apple.com/us/app/respond-io-inbox/id1667772955?see-all=reviews"><b>1</b> (US)</a></td></tr>
+<a href="https://www.capterra.com/p/179311/Rocketbots/reviews/"><img src="docs/logos/capterra.png" height="27" align="absmiddle" vspace="4" alt="Capterra"></a> <a href="https://www.capterra.com/p/179311/Rocketbots/reviews/"><b>80</b></a> &nbsp;
+<a href="https://www.trustradius.com/products/respond.io/reviews"><img src="docs/logos/trustradius.png" height="25" align="absmiddle" vspace="4" alt="TrustRadius"></a> <a href="https://www.trustradius.com/products/respond.io/reviews"><b>23</b></a> &nbsp;
+<a href="https://www.trustpilot.com/review/respond.io"><img src="docs/logos/trustpilot.png" height="28" align="absmiddle" vspace="4" alt="Trustpilot"></a> <a href="https://www.trustpilot.com/review/respond.io"><b>22</b></a> &nbsp;
+<a href="https://www.g2.com/products/respond-io/reviews"><img src="docs/logos/g2.png" height="30" align="absmiddle" vspace="4" alt="G2"></a> <a href="https://www.g2.com/products/respond-io/reviews"><b>4</b></a> &nbsp;
+<a href="https://play.google.com/store/apps/details?id=com.respond.inbox.io"><img src="docs/logos/google-play.png" height="27" align="absmiddle" vspace="4" alt="Google Play"></a> <a href="https://play.google.com/store/apps/details?id=com.respond.inbox.io"><b>3</b></a> &nbsp;
+<a href="https://apps.apple.com/us/app/respond-io-inbox/id1667772955?see-all=reviews"><img src="docs/logos/app-store.png" height="30" align="absmiddle" vspace="4" alt="App Store"></a> <a href="https://apps.apple.com/us/app/respond-io-inbox/id1667772955?see-all=reviews"><b>1</b> (US)</a></td></tr>
 </table>
 
 <br>
@@ -67,7 +67,7 @@ Picking a channel overwhelmed me, so I read respond.io's and Meta's help pages t
 
 He runs or markets a small business and isn't a developer. He tries the trial alone, so no one helps when he gets stuck, and he likely already uses the WhatsApp Business app.
 
-<img src="docs/task1/persona-journey-v3.png" width="100%" alt="Persona: small-business owner or marketer who sells online, 30s. Not a developer, tries the trial alone, uses the WhatsApp Business app. Journey from sign-up to Inbox. Sign up: hopeful, no review pattern, no major issue. Checklist: unsure; reviewers said 'Where do I start? It's not set up yet.' (8 complaints); Issue 2, four setup tasks, no clear first step. Connect channel: stuck; reviewers said 'Stuck connecting WhatsApp (API).' (4 complaints); Issue 1, which one? why did it fail? Inbox: gave up; already left.">
+<img src="docs/task1/persona-journey-v4.png" width="100%" alt="Persona: small-business owner or marketer, Asian male, 30s. Not a developer, tries the trial alone, uses the WhatsApp Business app. Journey from sign-up to Inbox. Sign up: hopeful, no review pattern, no major issue. Checklist: unsure; reviewers said 'Where do I start? It's not set up yet.' (8 complaints); Issue 2, four setup tasks, no clear first step. Connect channel: stuck; reviewers said 'Stuck connecting WhatsApp (API).' (4 complaints); Issue 1, which one? why did it fail? Inbox: gave up; already left.">
 
 <br>
 
@@ -77,7 +77,7 @@ He runs or markets a small business and isn't a developer. He tries the trial al
 
 <table>
 <tr><th></th><th align="left" width="50%">Issue 1 · Connecting a channel<br><sub>Confused → stuck</sub></th><th align="left" width="50%">Issue 2 · Too much setup first<br><sub>Confused → slowed down</sub></th></tr>
-<tr><th align="left">Screenshot</th><td><img src="docs/task1/issue-1-channel-catalog.png" width="100%" alt="Channel catalog: 10+ channel cards at once, with two WhatsApp options marked 1: WhatsApp Business Platform (API) and WhatsApp Cloud API."></td><td><img src="docs/task1/issue-2-checklist.png" width="100%" alt="Onboarding checklist: 1 the progress bar at 1 of 4, 2 four setup tasks that look equally important, 3 the Connect Channel button."></td></tr>
+<tr><th align="left">Screenshot</th><td><img src="docs/task1/issue-1-channel-catalog-v2.png" width="100%" alt="Channel catalog: 10+ channel cards at once, including two WhatsApp options: WhatsApp Business Platform (API) and WhatsApp Cloud API."></td><td><img src="docs/task1/issue-2-checklist-v2.png" width="100%" alt="Onboarding checklist: four setup tasks that look equally important, and the Connect Channel button."></td></tr>
 <tr><th align="left">Where</th><td>Channel catalog → Meta's pop-up</td><td>Onboarding checklist</td></tr>
 <tr><th align="left">What goes wrong</th><td>10+ channels and two WhatsApp options with technical names. People can't tell which one they need.</td><td>Four setup tasks look equally important. I didn't even click Connect Channel at first.</td></tr>
 <tr><th align="left">Who it hurts</th><td>New users picking their first channel. No channel, no chats, no reason to pay.</td><td>Every new user. Trial days go to setup, not replies.</td></tr>
