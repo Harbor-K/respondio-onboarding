@@ -151,8 +151,6 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 <tr><td>Connect Channel says Start here. The other three say Next.</td><td>Asks which apps you use, then shows those first.</td><td>A plain question picks the WhatsApp option.</td></tr>
 </table>
 
-**Check and Result:** a short check runs before Meta’s pop-up, and a failure gives one reason and one button.
-
 <br>
 
 ### Decisions, trade-offs and next steps
@@ -167,7 +165,8 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 
 ### Usability test
 
-**I ran the test with two people ([▶ watch the sessions](https://www.youtube.com/watch?v=1ZRNRazTRlM&feature=youtu.be)).**
+**I ran the test with two people ([▶ watch the sessions](https://www.youtube.com/watch?v=1ZRNRazTRlM&feature=youtu.be)).**<br>
+<sub>The sessions are in Korean, because I tested with Korean participants. Thank you for understanding.</sub>
 
 <img src="docs/task2/user-test-plan.png" width="100%" alt="Usability test plan for Task 2: Where does the Task 2 fix break? 1 person, 30 minutes, thinks aloud; shows where she gets stuck, not how often. Who: Korean woman in her 30s, office job plus a small side business, never used an all-in-one inbox. Her role: sells skincare; customers message her on WhatsApp and Instagram, and she replies from the WhatsApp Business app. Session: 3 min intro, 2 min role, 20 min tasks, 5 min questions. Task 1, get set up: H1 Start, clicks Connect Channel first in under 30 seconds; H2 Find, picks her apps and connects WhatsApp in under 60 seconds; H3 Choose, picks Keep using the app and is 4 to 5 out of 5 sure. Task 2, fix it: Meta fails on purpose; H4 Fix it, she says why it failed and tries again without help. Task 3, reply: sends a first reply without help. Ask after: What was the hardest part? How are the two WhatsApp options different? Then: if all pass, run the Pendo A/B test for real numbers; if any fail, fix that step and test 1 more person.">
 
