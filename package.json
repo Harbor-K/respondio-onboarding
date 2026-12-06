@@ -7,6 +7,7 @@
     "dev": "vite --config vite.screens.config.js",
     "build": "vite build --config vite.screens.config.js",
     "lint": "oxlint",
+    "check:screen": "node scripts/check-screen.mjs",
     "preview": "vite preview --config vite.screens.config.js",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"

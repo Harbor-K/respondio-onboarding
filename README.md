@@ -236,11 +236,13 @@ Same checklist card, checkboxes, buttons and app frame. The AI used 3 of my comp
 | **Works** on desktop and mobile | Lint and build pass. All 4 states work at 1440 and 390px | Removed 3 invisible characters that broke a copied link. Later found a white frame around the screen: a gap in my library, now fixed there ([details](docs/prompt.md)) |
 | **Built without** asking me | The AI listed 15 places where it had to guess | Fixed the 5 that would trip up the next person, in the guide ([details](docs/prompt.md)) |
 
+To repeat the parts and styles checks, run `npm run check:screen`. It also runs lint and build, and lists any file changed outside the screen's folder. I checked the screen sizes and the facts by hand.
+
 <br>
 
 ### How another team would use the components
 
-**Start.** Read [`docs/components.md`](docs/components.md) and browse [Storybook](https://harbor-k.github.io/respondio-onboarding/). Copy `tokens/` and `components/` from a release of this repo into the project and import from `components/index.js`. An AI tool gets the same guide: point it at `docs/components.md`.
+**Start.** Read [`docs/components.md`](docs/components.md) and browse [Storybook](https://harbor-k.github.io/respondio-onboarding/). Copy `tokens/` and `components/` from a release of this repo into the project and import from `components/index.js`. An AI tool gets the same guide: point it at `docs/components.md`. Before you ship a new screen, run `npm run check:screen -- screens/<folder>`.
 
 **Get updates.** Each change gets a version number and a line in [`CHANGELOG.md`](CHANGELOG.md): patch for fixes, minor for new props or components, major for anything that breaks existing screens. Watch the repo's releases to hear about them, and copy the new version in when you're ready. Storybook always shows the latest version.
 

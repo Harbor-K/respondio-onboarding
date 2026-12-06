@@ -17,6 +17,7 @@ Iteration 1, from the usability test with two people (README, Task 2).
 - OnboardingPage: on phones, respond.io's "Web app recommended" note above the checklist. InboxPage: the hint says "in the main menu", which fits both the rail and the tab bar.
 - Tokens: `--rio-color-surface-page`, `--rio-color-nav-active`, `--rio-color-text-bright`, `--rio-size-top-bar`, `--rio-size-tab-bar`. Icon: `check-all`.
 - Fixes: Meta's pop-up now dims the whole screen and sits in the middle on desktop (it was held to 720px). Checklist rows grow when a long title wraps on a phone. Screens no longer get the browser's white 8px page margin; the library removes it, so `index.html` needs no style of its own. The Before WhatsApp page stacks on phones.
+- Tools: `npm run check:screen` checks a screen against the guide's rules (parts, class names, no new styles, nothing changed outside its folder, lint, build).
 
 ## 1.1.0
 

@@ -29,6 +29,8 @@ When you're done, run npm run lint and npm run build. Then list every place wher
 | Works | `npm run lint` and `npm run build` pass. All 4 states work at 1440px and 390px, with no sideways scroll and no console errors. |
 | Facts | The two things to check (a Business account, and "Allow access to messages") match [respond.io's Instagram help page](https://respond.io/help/channels/instagram). |
 
+Run `npm run check:screen` to repeat the parts, styles, lint and build checks. I checked the screen sizes, console and facts by hand.
+
 ## What I corrected
 
 **In the screen (1 fix).** The text "?outcome=success or ?outcome=fail" had 3 invisible characters in it, put there to stop the line from breaking. Anyone who copied it into the address bar would get a link that doesn't work. I removed them.
