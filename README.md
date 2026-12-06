@@ -250,15 +250,15 @@ Same checklist card, checkboxes, button and app frame. The AI used 3 of my compo
 
 ## Roadmap
 
-<img src="docs/roadmap.svg" width="100%" alt="Five-day plan: Thu 3 first interview and setup, Fri 4 Task 1 find, Sat 5 to Sun 6 Task 2 build (tokens, components, prototype, 1 user test), Mon 7 Task 3 reuse and submit.">
+<img src="docs/roadmap-v2.svg" width="100%" alt="Five days: Find, Build, Reuse. Thu 3: interview, then repo and Storybook online. Fri 4, Task 1 Find: tried the app, read 89 reviews, picked 1 problem. Sat 5 to Sun 6, Task 2 Build: built the fix, tested it with 2 people, improved it. Mon 7, Task 3 Reuse: a guide, and an AI builds a second screen from it; submit.">
 
 <table>
-<tr><th align="left">Day</th><th align="left" width="1000">Decision</th><th align="left" width="1000">AI use</th></tr>
-<tr><td>Thu&nbsp;3&nbsp;Dec<br>Setup</td><td>Set up Storybook and the deploy first, so every later step is live</td><td>Claude Code set up the repo, Storybook and the GitHub Pages deploy</td></tr>
-<tr><td>Fri&nbsp;4&nbsp;Dec<br>Task&nbsp;1&nbsp;·&nbsp;Find</td><td>Fix Issue 1 (channel connection): it blocks the first reply</td><td>Claude for research, review coding and visuals; every claim tagged and linked to a source</td></tr>
-<tr><td>Sat&nbsp;5&#8288;–&#8288;Sun&nbsp;6&nbsp;Dec<br>Task&nbsp;2&nbsp;·&nbsp;Build</td><td>Show the apps people already use first; build only WhatsApp end to end</td><td>Claude Code built and tested the components, stories and prototype</td></tr>
-<tr><td>Mon&nbsp;7&nbsp;Dec<br>Task&nbsp;3&nbsp;·&nbsp;Reuse</td><td><i>Planned:</i> one guide for people and AI tools</td><td><i>Planned:</i> an AI tool builds a second screen from the guide</td></tr>
-<tr><td><b>If&nbsp;shipped</b></td><td colspan="2">Release behind a feature flag as an A/B test, measure the funnel for a few weeks, then keep or iterate based on the result.</td></tr>
+<tr><th align="left">Day</th><th align="left" width="1000">What I did</th><th align="left" width="1000">How AI helped</th></tr>
+<tr><td>Thu&nbsp;3&nbsp;Dec<br>Setup</td><td>Had the interview. Put the repo and Storybook online first, so every step could be checked live.</td><td>Claude Code set up the repo, Storybook and the auto-publish to GitHub Pages.</td></tr>
+<tr><td>Fri&nbsp;4&nbsp;Dec<br>Task&nbsp;1&nbsp;·&nbsp;Find</td><td>Went through sign-up myself and read 89 reviews. Picked one problem to fix: connecting a channel.</td><td>Claude helped sort the reviews and checked that every claim has a source.</td></tr>
+<tr><td>Sat&nbsp;5&#8288;–&#8288;Sun&nbsp;6&nbsp;Dec<br>Task&nbsp;2&nbsp;·&nbsp;Build</td><td>Built the fix and tested it with 2 people. Then fixed where they got stuck (Iteration 1).</td><td>Claude Code built and tested the parts and the prototype. Dovetail turned the test videos into text.</td></tr>
+<tr><td>Mon&nbsp;7&nbsp;Dec<br>Task&nbsp;3&nbsp;·&nbsp;Reuse</td><td><i>Planned:</i> one guide for people and AI tools.</td><td><i>Planned:</i> a new AI session builds a second screen from the guide.</td></tr>
+<tr><td><b>If&nbsp;shipped</b></td><td colspan="2">Turn it on for half of new users (an A/B test), watch the numbers for a few weeks, then keep it or change it.</td></tr>
 </table>
 
 <br><br>
