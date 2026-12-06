@@ -168,12 +168,12 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 **I ran the test with two people ([▶ watch the sessions](https://www.youtube.com/watch?v=1ZRNRazTRlM&feature=youtu.be)).**<br>
 <sub>Both participants are Korean, so the sessions are in Korean.</sub>
 
-<img src="docs/task2/user-test-protocol-v2.png" width="100%" alt="Usability Test Protocol for Task 2: Where does the Task 2 fix break? One person at a time, 35 minutes each, thinks aloud. Task 1, get set up: H1 Start, clicks Connect Channel first in under 30 seconds; H2 Find, picks their apps and connects WhatsApp in under 60 seconds; H3 Choose, picks Keep using the app and is 4 to 5 out of 5 sure. Task 2, fix it: Meta fails on purpose; H4 Fix it, says why it failed and tries again without help. Task 3, reply: sends a first reply without help. Ask after: What was the hardest part? How are the two WhatsApp options different? Then: if all pass, run the Pendo A/B test for real numbers; if any fail, fix that step and test 1 more person.">
+<img src="docs/task2/user-test-protocol-v3.png" width="100%" alt="Usability Test Protocol for Task 2: Where does the Task 2 fix break? One person at a time, 35 minutes each, thinks aloud. Task 1, get set up: H1 Start, clicks Connect Channel first in under 30 seconds; H2 Find, picks their apps and connects WhatsApp in under 60 seconds; H3 Choose, picks Keep using the app and is 4 to 5 out of 5 sure. Task 2, fix it: Meta fails on purpose; H4 Fix it, says why it failed and tries again without help. Task 3, reply: sends a first reply without help. Ask after: What was the hardest part? How are the two WhatsApp options different? Then: if all pass, run the Pendo A/B test for real numbers; if any fail, fix that step and test 1 more person.">
 
 <table>
 <tr><th align="left" width="50%">Participant 1</th><th align="left" width="50%">Participant 2</th></tr>
 <tr><td><img src="docs/task2/user-test/p1-checklist.jpg" width="100%" alt="Participant 1 in the session, on the onboarding checklist with Start here on Connect Channel."></td><td><img src="docs/task2/user-test/p2-channels.jpg" width="100%" alt="Participant 2 in the session, on the Channels step: she picks WhatsApp and Instagram, and both show under My apps."></td></tr>
-<tr><td>Product designer · Korean woman in her 20s · no channels yet</td><td>Office worker with a side business · Korean woman in her 30s · 5 channels</td></tr>
+<tr><td>Product designer · Korean woman in her 20s · no channels yet<br>Ease of use: <b>70 / 100</b> (average is 68)</td><td>Office worker with a side business · Korean woman in her 30s · 5 channels<br>Ease of use: <b>72.5 / 100</b> (average is 68)</td></tr>
 </table>
 
 #### Iteration
