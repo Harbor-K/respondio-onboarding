@@ -5,32 +5,32 @@ Product Designer assessment · Harbor Kim · Dec 3–7, 2026 (5 days)
 <table>
 <tr><td width="2000"><picture><source media="(prefers-color-scheme: dark)" srcset=".storybook/static/icon-github-white.svg"><img src=".storybook/static/icon-github-black.svg" width="20" height="20" align="absmiddle" alt="GitHub"></picture> <b>GitHub repo</b> · code, components and this write-up</td><td><a href="https://github.com/Harbor-K/respondio-onboarding">Copy&nbsp;repo&nbsp;link</a></td></tr>
 <tr><td><img src=".storybook/static/icon-prototype.svg" width="20" height="20" align="absmiddle" alt="IH"> <b>Prototype</b> · the improved onboarding step (Task 2)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Open&nbsp;prototype&nbsp;→</a></td></tr>
-<tr><td><img src=".storybook/static/favicon-h.png" width="20" height="20" align="absmiddle" alt="H"> <b>Storybook</b> · tokens and components with every state</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Open&nbsp;Storybook&nbsp;→</a></td></tr>
-<tr><td><img src=".storybook/static/icon-ai-built.svg" width="20" height="20" align="absmiddle" alt="AI"> <b>AI-built screen</b> · made from my component guide (Task 3)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/second-screen/">Open&nbsp;screen&nbsp;→</a></td></tr>
+<tr><td><img src=".storybook/static/favicon-h.png" width="20" height="20" align="absmiddle" alt="H"> <b>Storybook</b> · colors, spacing and components, in every state</td><td><a href="https://harbor-k.github.io/respondio-onboarding/">Open&nbsp;Storybook&nbsp;→</a></td></tr>
+<tr><td><img src=".storybook/static/icon-ai-built.svg" width="20" height="20" align="absmiddle" alt="AI"> <b>AI-built screen</b> · built by an AI tool from my component guide (Task 3)</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/second-screen/">Open&nbsp;screen&nbsp;→</a></td></tr>
 </table>
 
 <br>
 
 ### The problem
 
-- New users get 7 days to try respond.io. To see it work, they need to connect a channel (like WhatsApp) and reply to a customer.
-- When I tried it, connecting a channel was confusing: too many options, and two WhatsApp choices with technical names.
-- Reviews say the same. Of 21 complaints about getting started, 13 say setup is too much work.
+- New users get a 7-day free trial. To see respond.io work, they first connect a channel: an app where customers message them, like WhatsApp. Then they reply to a customer.
+- When I tried it, connecting a channel was confusing. There were too many options, and two WhatsApp choices had technical names.
+- Online reviews say the same. Of 21 complaints about getting started, 13 say setup takes too much work.
 
 ### My goal
 
-- Help new users connect a channel without having to learn how, so fewer quit during the trial and more subscribe after it.
+- Help new users connect a channel without having to learn how. Then fewer people quit during the trial, and more pay after it.
 - Build parts that other designers, engineers and AI tools can reuse.
 
 <br><br>
 
 ## Task 1 · Find the problem
 
-> **TL;DR: 2 problems stop new users before they reach the Inbox.**
+> **TL;DR: 2 problems stop new users before they reach the Inbox, the page where customer messages show up.**
 >
 > - **Connecting a channel:** all 10+ channels show at once, so people can't tell which one they need. New users get confused, then stuck.
-> - **Too much setup first:** four setup tasks look equally important, so people don't know where to start. New users get confused, then slowed down.
-> - **What I fix in Task 2:** connecting a channel, because nothing else works until it's done. I'll measure how many new trial users connect a channel (Pendo funnel).
+> - **Too much setup first:** the checklist shows four setup tasks that look equally important, so people don't know where to start. New users get confused, then slowed down.
+> - **What I fix in Task 2:** connecting a channel, because nothing else works until it's done. To check the fix, I'll count how many new trial users connect a channel, using Pendo (an analytics tool).
 
 <br>
 
@@ -38,7 +38,7 @@ Product Designer assessment · Harbor Kim · Dec 3–7, 2026 (5 days)
 
 **I tried it myself first ([▶ watch my walkthrough](https://youtu.be/t-2APkKO8Lw)), then checked if other users felt the same.**
 
-Picking a channel overwhelmed me, so I read respond.io's and Meta's help pages to see what each step needs. Was it just me? I broke 89 public reviews from 6 sites into 133 separate complaints and sorted them into 10 themes. 21 are about getting started. I counted 2026 reviews separately, since the app keeps changing.
+Picking a channel felt like too much, so I read the help pages of respond.io and Meta (the company behind WhatsApp) to learn what each step needs. Was it just me? I read 89 public reviews from 6 websites. I split them into 133 separate complaints and grouped them into 10 themes. 21 of them are about getting started. I also counted the 2026 reviews on their own, because the app keeps changing.
 
 <img src="docs/task1/research-board.png" width="100%" alt="Research board. Theme coding: every complaint got a theme, 133 complaints in 10 themes. Theme T1, 'Learning and setup take too much effort', covers 13 of the 21 getting-started complaints (7 direct, 6 indirect). Affinity map of the getting-started complaints: A1 'When I first log in, I don't know where to start' (4) and A3 'I got stuck connecting WhatsApp (API)' (4) match what I felt.">
 
@@ -50,7 +50,7 @@ Picking a channel overwhelmed me, so I read respond.io's and Meta's help pages t
 <tr><td>"I got stuck connecting WhatsApp (API)." <img src="docs/task1/same-as-me.svg" height="20" align="absmiddle" alt="same as me"></td><td>4</td></tr>
 <tr><td>"Setup isn't finished, so I still can't use it properly."</td><td>4</td></tr>
 <tr><td>"Connecting other tools needs technical skills."</td><td>2</td></tr>
-<tr><td colspan="2"><b>Sources</b> · complaints found on each site (133 in total), as of 4 Dec 2026<br>
+<tr><td colspan="2"><b>Sources</b> · number of complaints from each site (133 in total), checked on 4 Dec 2026<br>
 <a href="https://www.capterra.com/p/179311/Rocketbots/reviews/"><img src="docs/logos/capterra-v2.png" height="31" align="absmiddle" alt="Capterra"></a> <a href="https://www.capterra.com/p/179311/Rocketbots/reviews/"><b>80</b></a> &nbsp;
 <a href="https://www.trustradius.com/products/respond.io/reviews"><img src="docs/logos/trustradius-v2.png" height="29" align="absmiddle" alt="TrustRadius"></a> <a href="https://www.trustradius.com/products/respond.io/reviews"><b>23</b></a> &nbsp;
 <a href="https://www.trustpilot.com/review/respond.io"><img src="docs/logos/trustpilot-v2.png" height="32" align="absmiddle" alt="Trustpilot"></a> <a href="https://www.trustpilot.com/review/respond.io"><b>22</b></a> &nbsp;
@@ -63,9 +63,9 @@ Picking a channel overwhelmed me, so I read respond.io's and Meta's help pages t
 
 ### Who gets stuck, and where
 
-**I built this person and journey from the research above.**
+**I made this example user and his journey from the research above.**
 
-He runs or markets a small business and isn't a developer. He tries the trial alone, so no one helps when he gets stuck, and he likely already uses the WhatsApp Business app.
+He runs a small business or does its marketing, and he isn't a developer. He tries the trial alone, so no one helps when he gets stuck. He probably already uses the WhatsApp Business app.
 
 <img src="docs/task1/persona-journey-v4.png" width="100%" alt="Persona: small-business owner or marketer, Asian male, 30s. Not a developer, tries the trial alone, uses the WhatsApp Business app. Journey from sign-up to Inbox. Sign up: hopeful, no review pattern, no major issue. Checklist: unsure; reviewers said 'Where do I start? It's not set up yet.' (8 complaints); Issue 2, four setup tasks, no clear first step. Connect channel: stuck; reviewers said 'Stuck connecting WhatsApp (API).' (4 complaints); Issue 1, which one? why did it fail? Inbox: gave up; already left.">
 
@@ -78,9 +78,9 @@ He runs or markets a small business and isn't a developer. He tries the trial al
 <table>
 <tr><th></th><th align="left" width="50%">Issue 1 · Connecting a channel<br><sub>Confused → stuck</sub></th><th align="left" width="50%">Issue 2 · Too much setup first<br><sub>Confused → slowed down</sub></th></tr>
 <tr><th align="left">Screenshot</th><td><img src="docs/task1/issue-1-channel-catalog-v2.png" width="100%" alt="Channel catalog: 10+ channel cards at once, including two WhatsApp options: WhatsApp Business Platform (API) and WhatsApp Cloud API."></td><td><img src="docs/task1/issue-2-checklist-v2.png" width="100%" alt="Onboarding checklist: four setup tasks that look equally important, and the Connect Channel button."></td></tr>
-<tr><th align="left">Where</th><td>Channel catalog</td><td>Onboarding checklist</td></tr>
+<tr><th align="left">Where</th><td>Channel catalog → channel sign-in</td><td>Onboarding checklist</td></tr>
 <tr><th align="left">What goes wrong</th><td>10+ channels show at once, so people feel overwhelmed.</td><td>Even with a checklist and a Connect Channel button, people can't tell where to start.</td></tr>
-<tr><th align="left">Who it hurts</th><td>New users. Too many channels confuse them.</td><td>New users on their first visit. They don't know what to do first.</td></tr>
+<tr><th align="left">Who it hurts</th><td>New users. Too many channels confuse them. For respond.io: no channel means no chats, so fewer trials turn into paid plans.</td><td>New users on their first visit. They don't know what to do first. For respond.io: trial days go to setup, not to replying to customers.</td></tr>
 <tr><th align="left">Fix idea</th><td>Don't show every channel. Show only the few that matter most (the apps they already use).</td><td>Put a "Start here" label on Connect Channel, so people see the first step again.</td></tr>
 <tr><th align="left">Evidence</th><td>4 complaints (1 from 2026) · <a href="https://respond.io/help/whatsapp/whatsapp-coexistence">help pages</a> (I connected Messenger, not WhatsApp)</td><td>8 complaints (5 from 2026) · <a href="https://youtu.be/t-2APkKO8Lw">my walkthrough</a></td></tr>
 </table>
@@ -92,32 +92,32 @@ He runs or markets a small business and isn't a developer. He tries the trial al
 | 1 | Issue 1 · Connecting a channel | Without a channel, no messages come in and the Inbox stays empty. People can't use respond.io at all. |
 | 2 | Issue 2 · Too much setup first | Setup tasks slow people down, but they can still connect a channel and reach the Inbox. |
 
-**Task 2 fixes Issue 1.** Issue 2 has more complaints, but being stuck is worse than being slowed down. respond.io can also fix it on its own screens, without changing Meta's pop-up.
+**Task 2 fixes Issue 1.** Issue 2 has more complaints, but being stuck is worse than being slowed down. Also, respond.io can fix Issue 1 on its own screens, without changing Meta's pop-up. Task 2 also adds one small fix for Issue 2, a "Start here" label, because it's the step right before Issue 1.
 
 > **Problem statement**\
-> New users can't tell which setup task comes first, then have to find their channel in a list of 10+. Some give up before they reach the Inbox.
+> New users can't tell which setup task comes first. Then they have to find their channel in a list of 10+. Some may give up before they reach the Inbox.
 >
 > **Hypothesis**\
-> If I make Connect Channel the clear first step, and show the apps people already use to chat instead of the full list, more new users will connect a channel.
+> If Connect Channel is clearly the first step, and people see only the apps they already use to chat, more new users will connect a channel.
 
 <br>
 
 ### How I'd measure it (Pendo)
 
-**To test my hypothesis, I'd check if more new users connect a channel.**
+**I'd track one number: the share of new trial users who connect a channel. If the fix works, that number goes up.**
 
 <img src="docs/task1/measure-pendo.png" width="100%" alt="Example Pendo Funnels report with made-up numbers: new trial workspaces, last 30 days, unique visitors. Five steps: 1 Signup - Welcome (page), 2 Settings - Channels (page), 3 Channel card - Click (feature), 4 Channel sign-in - Continue (feature, where the fix acts), 5 channel_connected (track event). Completed by version: 30.0% current to 34.5% new. Step 4 conversion: 66% current, 73% new.">
 
-<sub>Example of a Pendo Funnels report. The numbers are made up; I'd get the real starting numbers from Pendo before launch. Tag names are my suggestion.</sub>
+<sub>Example of a Pendo funnel report. A funnel shows how many people get through each step. The numbers are made up; I'd get the real starting numbers from Pendo before launch. The step names are my suggestion.</sub>
 
 <table>
-<tr><th align="left">Count</th><td width="2000">How many new trial users connect a channel: the 5 steps above, from sign-up to <code>channel_connected</code>.</td></tr>
-<tr><th align="left">Success</th><td>More people connect in the new version, e.g. 30% → 34.5% (15% more). Step 4, where people get stuck signing in, should improve most.</td></tr>
-<tr><th align="left">Compare</th><td>Half of new workspaces get the new version, half keep the current one. Pendo shows the two side by side.</td></tr>
-<tr><th align="left">Watch&nbsp;for</th><td>More people disconnecting their channel within 7 days, or asking for setup help.</td></tr>
+<tr><th align="left">Count</th><td width="2000">The share of new trial users who connect a channel within 7 days of sign-up (the trial). Steps: 1 Sign up → 2 Open the Channels page → 3 Click a channel → 4 Sign in to that channel → 5 <code>channel_connected</code>.</td></tr>
+<tr><th align="left">Success</th><td>More people connect in the new version, e.g. 30% → 34.5% (15% more). Step 4, where people get stuck signing in, should improve most. The fix worked if this holds once each version has about 1,700 new trial users (about 3–4 weeks at the example numbers), and the "Watch for" numbers don't go up.</td></tr>
+<tr><th align="left">Compare</th><td>A feature flag (an on/off switch in the code) gives half of new accounts the new version. The other half keep the current one. The flag tells Pendo which version each account got, so Pendo can show the two side by side.</td></tr>
+<tr><th align="left">Watch&nbsp;for</th><td>Signs the fix causes new problems: more people disconnecting their channel within 7 days, or asking for setup help.</td></tr>
 </table>
 
-**Limits.** I did this alone, so one person sorted all the complaints. Reviews show where people struggle, not how often, and 80 of the 133 complaints come from one site (Capterra). Help pages can differ from the live app.
+**Limits.** I did this alone, so only one person sorted the complaints. Reviews show where people struggle, but not how often. 80 of the 133 complaints come from one site (Capterra). Help pages can be different from the live app.
 
 <br><br>
 
