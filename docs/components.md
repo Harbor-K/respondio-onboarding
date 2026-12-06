@@ -166,7 +166,7 @@ Each part: what it's for, when not to use it, its props and states, and an examp
 **For:** a click-through mock of Meta's WhatsApp sign-up pop-up in the prototype. It shows a WhatsApp phone number.
 **Not for:** other sign-ins. There is no mock for other apps yet: use `SetupAlert` with `tone="info"` while the outside window is open.
 **Props:** **`open`** · `outcome` (`'success'` · `'fail'`) · **`onFinish(outcome)`** · **`onClose`**. Wrap it in `<div className="rio-scope">` when it sits outside a layout.
-**States:** closed; step 1 (Continue); step 2 (SMS code, Finish). Without `outcome`, the reviewer picks "It works" or "It fails".
+**States:** closed; step 1 (Continue); step 2 (SMS code, Finish). Without `outcome`, the reviewer picks "It finishes" or "It fails".
 
 ```jsx
 <div className="rio-scope">
@@ -216,7 +216,7 @@ A new screen rarely needs these. The layouts and the onboarding page already use
 **For:** the app's main menu, down the left side on a computer.
 **Not for:** phones (use `TabBar`) or the settings menu (use `SettingsSidebar`). `AppLayout` already draws it.
 **Props:** `active` · `onboardingDone` (0 to 4) · `workspaceInitial` · `onNavigate(label)`
-**States:** an active item (blue bar), Onboarding active (purple), onboarding progress from 0 to 4
+**States:** an active item (blue bar), Onboarding active (purple bar), onboarding progress from 0 to 4
 
 ```jsx
 <NavRail active="Inbox" onboardingDone={1} onNavigate={go} />
@@ -258,7 +258,7 @@ A new screen rarely needs these. The layouts and the onboarding page already use
 #### SettingsSidebar · organism
 
 **For:** the Workspace settings menu on the left of a settings page.
-**Not for:** pages outside settings. `SettingsLayout` already draws it, and hides it below 860px.
+**Not for:** pages outside settings. `SettingsLayout` already draws it, and hides it on screens 860px wide or less.
 **Props:** `active` (default `'Channels'`)
 **States:** one item active
 
