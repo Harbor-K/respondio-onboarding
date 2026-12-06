@@ -184,18 +184,16 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 
 ## Task 3 · Making it reusable
 
-<!-- DRAFT (Harbor): copied from Figma "TASK 2_README v7" to check the layout. docs/components.md, docs/prompt.md and screens/second-screen/ are still placeholders, so check every claim below before submitting. -->
-
-> **TL;DR: A new AI session built a second screen from my guide alone, with no new styles.**
+> **TL;DR: A new AI session read my guide and built Connect Instagram from my parts only, with no new styles.**
 >
-> - **Guide:** what each part is for, when not to use it, its props and an example, plus the rules.
-> - **Test:** I gave a new Claude Code session one prompt. It built Connect Instagram from my parts only.
-> - **Result:** build and lint pass, and it looks like the hand-built page. The AI found 4 gaps in the guide. I fixed 1.
+> - **Guide:** for each part, what it's for, when not to use it, its props, states and an example. Plus 10 rules.
+> - **Test:** a new Claude Code agent got one prompt and the repo. It had never seen how I built Task 2.
+> - **Result:** lint and build pass, and it works on desktop and mobile. I fixed 1 bug in its screen and 5 gaps in the guide.
 
 <table>
 <tr><th align="left">What the brief asks for</th><th align="left" width="2000">Where to find it</th></tr>
-<tr><td>Component&nbsp;guide</td><td><a href="docs/components.md"><code>docs/components.md</code></a> · purpose, when not to use, props, example</td></tr>
-<tr><td>General&nbsp;rules</td><td><a href="docs/components.md"><code>docs/components.md</code></a> · tokens only, existing parts only</td></tr>
+<tr><td>Component&nbsp;guide</td><td><a href="docs/components.md"><code>docs/components.md</code></a> · what it's for, when not to use it, props, states, example</td></tr>
+<tr><td>General&nbsp;rules</td><td><a href="docs/components.md#rules"><code>docs/components.md</code></a> · existing parts only, no new styles, tokens for library work</td></tr>
 <tr><td>Second&nbsp;screen</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/second-screen/">Open screen →</a> · <a href="screens/second-screen/"><code>screens/second-screen/</code></a></td></tr>
 <tr><td>Prompt&nbsp;and&nbsp;fixes</td><td><a href="docs/prompt.md"><code>docs/prompt.md</code></a> · the exact prompt and what I corrected</td></tr>
 <tr><td>Plan&nbsp;for&nbsp;other&nbsp;teams</td><td>Below · start, get updates, ask for a change</td></tr>
@@ -209,20 +207,24 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 <tr>
 <td width="25%"><sub>1 · Write</sub><br><b>The guide</b><br>What each part is for, its props and the rules</td>
 <td>→</td>
-<td width="25%"><sub>2 · Hand off</sub><br><b>A new AI session</b><br>One prompt. It never saw how I built it.</td>
+<td width="25%"><sub>2 · Hand off</sub><br><b>A new AI session</b><br>One prompt. It never saw how I built Task 2.</td>
 <td>→</td>
 <td width="25%"><sub>3 · Build</sub><br><b>Connect Instagram</b><br>Made only from my parts</td>
 <td>→</td>
-<td width="25%"><sub>4 · Check</sub><br><b>Test and fix</b><br>Build, lint, both screen sizes, side by side</td>
+<td width="25%"><sub>4 · Check</sub><br><b>Test and fix</b><br>Lint, build, both screen sizes, facts</td>
 </tr>
 </table>
 
 <table>
 <tr><th align="left" width="50%">By hand · <sub>Connect WhatsApp, Task 2</sub></th><th align="left" width="50%">AI-built · <sub>Connect Instagram, from the guide only</sub></th></tr>
-<tr><td><i>Image to come</i><!-- <img src="docs/task3/by-hand-whatsapp.png" width="100%" alt=""> --></td><td><i>Image to come</i><!-- <img src="docs/task3/ai-built-instagram.png" width="100%" alt=""> --></td></tr>
+<tr><td><img src="docs/task3/by-hand-whatsapp.jpg" width="100%" alt="By hand: Connect WhatsApp, the check before Meta, with 2 checkboxes, Good to know, What happens next and Continue to Meta."></td><td><img src="docs/task3/ai-built-instagram.jpg" width="100%" alt="AI-built: Connect Instagram, the check before Instagram, with 2 checkboxes, What happens next and Continue to Instagram, in the same app frame."></td></tr>
 </table>
 
-Same checklist card, checkboxes, button and app frame. The AI used 3 of my components and 2 layout classes, and wrote no CSS.
+Same checklist card, checkboxes, buttons and app frame. The AI used 3 of my components and 1 layout class, and wrote no CSS.
+
+<img src="docs/task3/ai-built-states-mobile.jpg" width="100%" alt="The AI-built screen on a phone, in 4 states: the check, Instagram's window is open (with a Prototype box to pick how it ends), not connected yet with Try again, and connected with Open Inbox.">
+
+<sub>The AI-built screen on a phone: check → Instagram's window is open → failed → connected.</sub>
 
 <br>
 
@@ -230,15 +232,15 @@ Same checklist card, checkboxes, button and app frame. The AI used 3 of my compo
 
 | Check | Result | What I did |
 |:---|:---|:---|
-| **Only my parts** and tokens | 3 components, 2 layout classes. No new CSS, colours or style= | Nothing to fix |
-| **Works** and looks the same | Build and lint pass. Every step works at 1440 and 390px. | Nothing to fix |
-| **Built without** asking me | The AI listed 4 places it had to guess | Fixed a rule that said two things. Next: an Instagram sign-in mock, where the exit buttons go, a Back button. |
+| **Only my parts** and no new styles | 3 components and 1 layout class. No CSS, colours or `style=` | Nothing to fix |
+| **Works** on desktop and mobile | Lint and build pass. All 4 states work at 1440 and 390px | Removed 3 invisible characters that broke a copied link |
+| **Built without** asking me | The AI listed 15 places where it had to guess | Fixed the 5 that would trip up the next person, in the guide ([details](docs/prompt.md)) |
 
 <br>
 
 ### How another team would use the components
 
-**Start.** Read [`docs/components.md`](docs/components.md) and browse [Storybook](https://harbor-k.github.io/respondio-onboarding/). Copy `tokens/` and `components/` from a tagged version of this repo into the project and import from `components/index.js`. An AI tool gets the same guide: point it at `docs/components.md`.
+**Start.** Read [`docs/components.md`](docs/components.md) and browse [Storybook](https://harbor-k.github.io/respondio-onboarding/). Copy `tokens/` and `components/` from a release of this repo into the project and import from `components/index.js`. An AI tool gets the same guide: point it at `docs/components.md`.
 
 **Get updates.** Each change gets a version number and a line in [`CHANGELOG.md`](CHANGELOG.md): patch for fixes, minor for new props or components, major for anything that breaks existing screens. Watch the repo's releases to hear about them, and copy the new version in when you're ready. Storybook always shows the latest version.
 
@@ -257,7 +259,7 @@ Same checklist card, checkboxes, button and app frame. The AI used 3 of my compo
 <tr><td>Thu&nbsp;3&nbsp;Dec<br>Setup</td><td>Had the interview. Put the repo and Storybook online first, so every step could be checked live.</td><td>Claude Code set up the repo, Storybook and the auto-publish to GitHub Pages.</td></tr>
 <tr><td>Fri&nbsp;4&nbsp;Dec<br>Task&nbsp;1&nbsp;·&nbsp;Find</td><td>Went through sign-up myself and read 89 reviews. Picked one problem to fix: connecting a channel.</td><td>Claude helped sort the reviews and checked that every claim has a source.</td></tr>
 <tr><td>Sat&nbsp;5&#8288;–&#8288;Sun&nbsp;6&nbsp;Dec<br>Task&nbsp;2&nbsp;·&nbsp;Build</td><td>Built the fix and tested it with 2 people. Then fixed where they got stuck (Iteration 1).</td><td>Claude Code built and tested the parts and the prototype. Dovetail turned the test videos into text.</td></tr>
-<tr><td>Mon&nbsp;7&nbsp;Dec<br>Task&nbsp;3&nbsp;·&nbsp;Reuse</td><td><i>Planned:</i> one guide for people and AI tools.</td><td><i>Planned:</i> a new AI session builds a second screen from the guide.</td></tr>
+<tr><td>Sun&nbsp;6&#8288;–&#8288;Mon&nbsp;7&nbsp;Dec<br>Task&nbsp;3&nbsp;·&nbsp;Reuse</td><td>Wrote one guide for people and AI tools, then checked and fixed what a new AI built from it.</td><td>A new Claude Code agent built Connect Instagram from the guide alone.</td></tr>
 <tr><td><b>If&nbsp;shipped</b></td><td colspan="2">Turn it on for half of new users (an A/B test), watch the numbers for a few weeks, then keep it or change it.</td></tr>
 </table>
 

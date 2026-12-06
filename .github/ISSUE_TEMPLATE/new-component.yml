@@ -1,24 +1,24 @@
 name: New component
-description: Propose a component the library doesn't have yet.
+description: Ask for a component that doesn't exist yet.
 title: "[New component] "
-labels: ["component", "new"]
+labels: ["component"]
 body:
   - type: textarea
-    id: need
+    id: screen
     attributes:
-      label: What should it do?
-      description: The job it does for the user, and the screens that need it.
+      label: What does your screen need?
+      description: One or two sentences, with a screenshot or link if you have one.
     validations:
       required: true
   - type: textarea
-    id: existing
+    id: why
     attributes:
-      label: Which existing components did you try?
-      description: And why each one doesn't fit.
+      label: Why doesn't an existing component cover it?
+      description: Name the closest component in docs/components.md and what's missing.
     validations:
       required: true
   - type: textarea
     id: states
     attributes:
-      label: States it needs
-      description: For example default, hover, focus, disabled, loading, error.
+      label: Which states does it need?
+      placeholder: e.g. default, hover, disabled, loading, error

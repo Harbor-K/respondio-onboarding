@@ -12,6 +12,7 @@ Iteration 1, from the usability test with two people (README, Task 2).
 - InboxPage: a note says what the test message is for and that customer messages arrive in the Inbox.
 - Storybook: Pages/After shows the same four steps as Pages/Before; the other states are still tested but hidden from the sidebar.
 - Meta's pop-up mock is unchanged: it's Meta's, so respond.io can't change it.
+- Docs: the component guide (`docs/components.md`), and issue templates for a component change or a new component.
 
 ## 1.1.0
 
