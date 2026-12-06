@@ -188,7 +188,7 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 >
 > - **Guide:** for each part, what it's for, when not to use it, its props, states and an example. Plus 10 rules.
 > - **Test:** a new Claude Code agent got one prompt and the repo. It had never seen how I built Task 2.
-> - **Result:** lint and build pass, and it works on desktop and mobile. I fixed 1 bug in its screen and 5 gaps in the guide.
+> - **Result:** lint and build pass, and it works on desktop and mobile. I fixed 1 bug in its screen, 5 gaps in the guide and 1 gap in my library.
 
 <table>
 <tr><th align="left">What the brief asks for</th><th align="left" width="2000">Where to find it</th></tr>
@@ -242,7 +242,7 @@ To repeat the parts and styles checks, run `npm run check:screen`. It also runs 
 
 ### How another team would use the components
 
-**Start.** Read [`docs/components.md`](docs/components.md) and browse [Storybook](https://harbor-k.github.io/respondio-onboarding/). Copy `tokens/` and `components/` from a release of this repo into the project and import from `components/index.js`. An AI tool gets the same guide: point it at `docs/components.md`. In this repo, check a new screen with `npm run check:screen -- screens/<folder>` before you ship it.
+**Start.** Read [`docs/components.md`](docs/components.md) and browse [Storybook](https://harbor-k.github.io/respondio-onboarding/). Copy `tokens/` and `components/` from the [latest release](https://github.com/Harbor-K/respondio-onboarding/releases/latest) into the project and import from `components/index.js`. An AI tool gets the same guide: point it at `docs/components.md`. In this repo, check a new screen with `npm run check:screen -- screens/<folder>` before you ship it.
 
 **Get updates.** Each change gets a version number and a line in [`CHANGELOG.md`](CHANGELOG.md): patch for fixes, minor for new props or components, major for anything that breaks existing screens. Watch the repo's releases to hear about them, and copy the new version in when you're ready. Storybook always shows the latest version.
 

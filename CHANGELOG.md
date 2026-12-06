@@ -2,7 +2,7 @@
 
 Changes to `tokens/` and `components/`. Versions follow [semantic versioning](https://semver.org): patch for fixes, minor for new props or components, major for changes that break existing screens.
 
-## 1.2.0 · unreleased
+## 1.2.0 · 7 Dec 2026
 
 Iteration 1, from the usability test with two people (README, Task 2).
 
@@ -13,6 +13,7 @@ Iteration 1, from the usability test with two people (README, Task 2).
 - Storybook: Pages/After shows the same four steps as Pages/Before; the other states are still tested but hidden from the sidebar.
 - Meta's pop-up mock is unchanged: it's Meta's, so respond.io can't change it.
 - Docs: the component guide (`docs/components.md`) and the Task 3 prompt and fixes (`docs/prompt.md`).
+- Docs: every part in the guide now has what it's for, when not to use it, props, states and an example. `AGENTS.md` (and `CLAUDE.md`) send AI tools to the guide and to `npm run check:screen`.
 - Phones now look like respond.io's phone app (checked at 375px on 6 Dec 2026): new `MobileTopBar` (page name, then workspace or search; "← Settings" inside settings) and `TabBar` (seven tabs at the bottom). `AppLayout` swaps to them on screens 640px wide or less and hides the rail, trial banner and chat button. New `AppLayout` props: `topBarTitle`, `onTopBarBack`, `topBarAction`. The Onboarding item in the rail and tab bar now opens the checklist when `onChecklist` is set.
 - OnboardingPage: on phones, respond.io's "Web app recommended" note above the checklist. InboxPage: the hint says "in the main menu", which fits both the rail and the tab bar.
 - Tokens: `--rio-color-surface-page`, `--rio-color-nav-active`, `--rio-color-text-bright`, `--rio-size-top-bar`, `--rio-size-tab-bar`. Icon: `check-all`.

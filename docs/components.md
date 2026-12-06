@@ -30,7 +30,7 @@ How to build a new respond.io onboarding screen with the parts in this repo, for
 7. **A screen on its own.** A screen in `screens/` that isn't part of the Task 2 flow sends Back and every exit to the list of screens: `window.location.assign('../')`. Keep its copy in constants at the top of its file. Keep `index.html` as it is, with `<div id="root">`: the library removes the browser's page margin around the app.
 8. **Outside windows you can't mock** (Instagram, Facebook…). While the window is open, show `SetupAlert tone="info"` with a Cancel. For reviewers, also show `SetupAlert tone="warning"` titled "Prototype: …" with two buttons, "It works" and "It fails", and support `?outcome=success` or `?outcome=fail` in the address, as the WhatsApp prototype does.
 9. **Events.** `track(name, props)` (from `components/index.js`) logs an analytics event to the console. Reuse `channel_connected` and `channel_connect_failed` with a `channel_type`; name new events `<channel>_<what happened>`, such as `instagram_signin_started`.
-10. **Check before you hand off.** `npm run lint` and `npm run build` pass, and the screen works at 1440px and 390px wide.
+10. **Check before you hand off.** Run `npm run check:screen -- screens/<folder>`. It checks the parts, styles, lint and build. Then make sure the screen works at 1440px and 390px wide.
 
 ## Components
 
@@ -41,6 +41,7 @@ Each part: what it's for, when not to use it, its props and states, and an examp
 **For:** every page inside Workspace settings, such as connecting a channel. It draws the app frame, the settings menu, and a header with a back arrow, icon, title and description. On a phone the menu is hidden and the back arrow moves to the top bar, which reads "← Settings".
 **Not for:** pages outside settings, such as the Inbox or the onboarding checklist. Use `AppLayout`.
 **Props:** **`title`** · `description` · `icon` (an `Icon` name; keep the default `'clipboard'` on channel pages, as respond.io does) · `onBack` · `onChecklist` (the "Onboarding checklist" button in the top banner) · `onNavigate(label)` · **`children`**
+**States:** computer (settings menu, back arrow by the title), phone (menu hidden, "← Settings" in the top bar)
 
 ```jsx
 <SettingsLayout title="Connect Messenger" description="Check 1 thing, then sign in with Facebook." onBack={goBack}>
@@ -53,6 +54,7 @@ Each part: what it's for, when not to use it, its props and states, and an examp
 **For:** a full-app page outside settings: icon rail, trial banner, content.
 **Not for:** settings pages (use `SettingsLayout`, which already includes it).
 **Props:** `active` (rail item, e.g. `'Inbox'`) · `onboardingDone` · `onChecklist` (also the Onboarding item in the rail and tab bar) · `onNavigate(label)` · `topBarTitle` · `onTopBarBack` · `topBarAction` (`'workspace'` · `'search'`) · **`children`**
+**States:** computer (rail and trial banner), phone (top bar and tab bar)
 **On a phone** (640px wide or less) it switches to respond.io's phone layout by itself: `MobileTopBar` on top (the page name, which is `active` unless you pass `topBarTitle`), the content, and `TabBar` at the bottom. The rail, trial banner and chat button are hidden. You don't need to do anything in a screen for this.
 
 ```jsx
@@ -76,6 +78,7 @@ Each part: what it's for, when not to use it, its props and states, and an examp
 **For:** a short label: "Recommended", "Connected", "New", "Popular".
 **Not for:** sentences, or anything you can click.
 **Props:** `tone` (`'info'` · `'success'` · `'warning'` · `'danger'` · `'neutral'`) · `icon` · `children`
+**States:** none, it doesn't react to the mouse. Tones: info, success, warning, danger, neutral.
 
 ```jsx
 <Badge tone="success" icon="check">Connected</Badge>
@@ -86,19 +89,36 @@ Each part: what it's for, when not to use it, its props and states, and an examp
 **For:** one icon, 16px by default.
 **Not for:** channel logos (use `ChannelIcon`).
 **Props:** **`name`** · `size` · `label` (only if the icon means something on its own; without it the icon is hidden from screen readers)
+**States:** none
 **Names you'll need:** `check`, `check-circle`, `close`, `info`, `alert`, `arrow-left`, `chevron-down`, `chevron-right`, `external`, `play`, `refresh`, `lock`, `mobile`, `message`, `inbox`, `settings`, `search`, `link`, `clipboard`. The full list is in Storybook under Atoms › Icon.
+
+```jsx
+<Icon name="info" />
+<Icon name="alert" size={20} label="Warning" />
+```
 
 ### ChannelIcon · atom
 
 **For:** a channel's logo.
 **Not for:** UI icons (use `Icon`).
 **Props:** **`channel`** (`'whatsapp'` · `'instagram'` · `'messenger'` · `'tiktok'` · `'telegram'` · `'line'` · `'viber'` · `'wechat'` · `'sms'` · `'email'` · `'calls'` · `'custom'` · `'meta'`) · `size` (`'sm'` 28px · `'md'` 48px · `'lg'` 128px) · `disc`
+**States:** none. Sizes: sm, md, lg, and on a disc.
+
+```jsx
+<ChannelIcon channel="instagram" />
+<ChannelIcon channel="whatsapp" size="sm" disc />
+```
 
 ### Checkbox · atom
 
 **For:** one thing the user confirms, with an optional line under it.
 **Not for:** a list of checks before a step (use `RequirementChecklist`, which is built from Checkboxes), or picking an answer (use `ChannelCard` with `selectable`).
 **Props:** **`label`** · `description` · **`checked`** · **`onChange(checked)`** · `disabled`
+**States:** unchecked, hover, focus, checked, disabled
+
+```jsx
+<Checkbox label="My phone with this number is with me" description="The code comes by SMS." checked={ready} onChange={setReady} />
+```
 
 ### ChannelCard · molecule
 
@@ -146,10 +166,120 @@ Each part: what it's for, when not to use it, its props and states, and an examp
 **For:** a click-through mock of Meta's WhatsApp sign-up pop-up in the prototype. It shows a WhatsApp phone number.
 **Not for:** other sign-ins. There is no mock for other apps yet: use `SetupAlert` with `tone="info"` while the outside window is open.
 **Props:** **`open`** · `outcome` (`'success'` · `'fail'`) · **`onFinish(outcome)`** · **`onClose`**. Wrap it in `<div className="rio-scope">` when it sits outside a layout.
+**States:** closed; step 1 (Continue); step 2 (SMS code, Finish). Without `outcome`, the reviewer picks "It works" or "It fails".
 
-### The rest
+```jsx
+<div className="rio-scope">
+  <MetaWindow open={open} outcome={outcome} onFinish={(result) => setStep(result === 'success' ? 'connected' : 'failed')} onClose={() => setOpen(false)} />
+</div>
+```
 
-`ProgressBar`, `ChecklistTask`, `NavItem`, `NavRail`, `TrialBanner`, `SettingsSidebar`, `BannerSlot`, `MobileTopBar` and `TabBar` are used inside the layouts and the onboarding page. A new screen rarely needs them. `MobileTopBar` and `TabBar` are the phone versions of the trial banner and the rail. The `pages/` are finished screens: copy their patterns, don't nest them.
+### Parts inside the layouts
+
+A new screen rarely needs these. The layouts and the onboarding page already use them.
+
+#### ProgressBar · atom
+
+**For:** steps done, with a count, such as "1 of 4" on the onboarding checklist.
+**Not for:** waiting for something to load (use `Button`'s `loading`).
+**Props:** **`value`** · **`max`** · `label` (name for screen readers, default "Onboarding progress")
+**States:** not started, in progress, complete
+
+```jsx
+<ProgressBar value={1} max={4} />
+```
+
+#### ChecklistTask · molecule
+
+**For:** one task on the "Let's get started" checklist: a row that opens to show what to do.
+**Not for:** the checks before a sign-in (use `RequirementChecklist`).
+**Props:** **`title`** · `done` · `open` · `tag` (`{ label, tone }`, such as "Start here") · `onToggle` · `children` (shown when open)
+**States:** closed, open, done, with "Start here", with "Next"
+
+```jsx
+<ChecklistTask title="Connect Channels to unify messaging and calls" tag={{ label: 'Start here', tone: 'success' }} open={open} onToggle={toggle}>…</ChecklistTask>
+```
+
+#### NavItem · molecule
+
+**For:** one link in the Workspace settings menu: icon, label and an optional "New" badge.
+**Not for:** the main menu (`NavRail` and `TabBar` draw their own items).
+**Props:** **`icon`** · **`label`** · `active` · `badge` · `href` · `onClick`
+**States:** default, active, with badge
+
+```jsx
+<NavItem icon="phone" label="Calls" badge="New" />
+```
+
+#### NavRail · organism
+
+**For:** the app's main menu, down the left side on a computer.
+**Not for:** phones (use `TabBar`) or the settings menu (use `SettingsSidebar`). `AppLayout` already draws it.
+**Props:** `active` · `onboardingDone` (0 to 4) · `workspaceInitial` · `onNavigate(label)`
+**States:** an active item (blue bar), Onboarding active (purple), onboarding progress from 0 to 4
+
+```jsx
+<NavRail active="Inbox" onboardingDone={1} onNavigate={go} />
+```
+
+#### TabBar · organism
+
+**For:** the app's main menu at the bottom of a phone screen: seven tabs, as in respond.io.
+**Not for:** computers (use `NavRail`). `AppLayout` shows it by itself on screens 640px wide or less.
+**Props:** `active` · `onNavigate(label)`
+**States:** Onboarding active (filled blue square), another tab active (blue icon and bar), none active
+
+```jsx
+<TabBar active="Settings" onNavigate={go} />
+```
+
+#### MobileTopBar · organism
+
+**For:** the top bar on a phone: the page name, then the workspace button or search.
+**Not for:** computers (the trial banner is there). `AppLayout` shows it by itself on phones.
+**Props:** **`title`** · `onBack` (adds a back arrow) · `action` (`'workspace'` · `'search'`) · `workspace`
+**States:** with the workspace button; inside settings ("← Settings" and search)
+
+```jsx
+<MobileTopBar title="Settings" action="search" onBack={goBack} />
+```
+
+#### TrialBanner · organism
+
+**For:** the trial message across the top of the app, with "Onboarding checklist" and "Upgrade now".
+**Not for:** any other message (use `SetupAlert`). Hidden on phones, as in the app.
+**Props:** **`daysLeft`** · **`endDate`** · `onChecklist`
+**States:** default; with a prototype control in it (see `BannerSlot`)
+
+```jsx
+<TrialBanner daysLeft={5} endDate="Dec 09, 2026" onChecklist={openChecklist} />
+```
+
+#### SettingsSidebar · organism
+
+**For:** the Workspace settings menu on the left of a settings page.
+**Not for:** pages outside settings. `SettingsLayout` already draws it, and hides it below 860px.
+**Props:** `active` (default `'Channels'`)
+**States:** one item active
+
+```jsx
+<SettingsSidebar active="Channels" />
+```
+
+#### BannerSlot · context
+
+**For:** a prototype-only control, such as the Before / After switch, shown inside the trial banner.
+**Not for:** real product content.
+**Props:** `value` (the control to show)
+**States:** empty (the banner looks like the app); filled (the control shows, alone in a thin bar on phones)
+
+```jsx
+<BannerSlot.Provider value={<VersionSwitch />}>…</BannerSlot.Provider>
+```
+
+### pages/
+
+Finished screens, such as `ConnectWhatsAppPage`. Copy their patterns. Don't put one page inside another.
 
 ## A whole step, from start to finish
 

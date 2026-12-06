@@ -4,11 +4,13 @@ How `screens/second-screen/` (Connect Instagram) was built, and what I corrected
 
 ## Who built it
 
-A new Claude Code agent session that started with no memory of how I built Task 2. It got the prompt below, the repo, and nothing else. Before the prompt it got one line: where the repo is, and not to commit or push.
+A new Claude Code agent session that started with no memory of how I built Task 2. It got the prompt below, the repo, and nothing else. The first line only says where the repo is and not to commit.
 
 ## Prompt
 
 ```text
+You are working in the repo at /home/claude/respondio-onboarding (npm packages are already installed). Do not commit or push anything.
+
 Build a second onboarding screen in this repo: Connect Instagram, in screens/second-screen/. Replace main.jsx there and keep index.html.
 
 Read docs/components.md first and follow its rules. Use only the parts from components/ and the layout classes the guide lists. Don't add CSS, style= or new class names, and don't change anything outside screens/second-screen/.
