@@ -1,3 +1,8 @@
+## Building a screen
+
+Read `docs/components.md` first and follow its Rules. Build screens only from `components/` (import from `components/index.js`). Don't add CSS, `style=` or new class names.
+Before you hand off, run `npm run check:screen -- screens/<folder>`.
+
 <!-- BEGIN:storybook-skills -->
 <!-- Storybook updates this section on upgrade. Remove both markers to keep your own edits. -->
 
