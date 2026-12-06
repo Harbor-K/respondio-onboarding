@@ -217,12 +217,12 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 
 <table>
 <tr><th align="left" width="50%">By hand · <sub>Connect WhatsApp, Task 2</sub></th><th align="left" width="50%">AI-built · <sub>Connect Instagram, from the guide only</sub></th></tr>
-<tr><td><img src="docs/task3/by-hand-whatsapp.jpg" width="100%" alt="By hand: Connect WhatsApp, the check before Meta, with 2 checkboxes, Good to know, What happens next and Continue to Meta."></td><td><img src="docs/task3/ai-built-instagram.jpg" width="100%" alt="AI-built: Connect Instagram, the check before Instagram, with 2 checkboxes, What happens next and Continue to Instagram, in the same app frame."></td></tr>
+<tr><td><img src="docs/task3/by-hand-whatsapp.jpg" width="100%" alt="By hand: Connect WhatsApp, the check before Meta, with 2 checkboxes, Good to know, What happens next and Continue to Meta."></td><td><img src="docs/task3/ai-built-instagram-v2.jpg" width="100%" alt="AI-built: Connect Instagram, the check before Instagram, with 2 checkboxes, What happens next and Continue to Instagram, in the same app frame."></td></tr>
 </table>
 
 Same checklist card, checkboxes, buttons and app frame. The AI used 3 of my components and 1 layout class, and wrote no CSS.
 
-<img src="docs/task3/ai-built-states-mobile.jpg" width="100%" alt="The AI-built screen on a phone, in 4 states: the check, Instagram's window is open (with a Prototype box to pick how it ends), not connected yet with Try again, and connected with Open Inbox.">
+<img src="docs/task3/ai-built-states-mobile-v2.jpg" width="100%" alt="The AI-built screen on a phone, with respond.io's phone layout (Settings top bar, tabs at the bottom), in 4 states: the check, Instagram's window is open (with a Prototype box to pick how it ends), not connected yet with Try again, and connected with Open Inbox.">
 
 <sub>The AI-built screen on a phone: check → Instagram's window is open → failed → connected.</sub>
 
