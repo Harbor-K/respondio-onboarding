@@ -24,7 +24,7 @@ export const InboxPage = ({ onBackToChecklist }) => {
     setDraft('');
   };
   return (
-    <AppLayout active="Inbox">
+    <AppLayout active="Inbox" onChecklist={onBackToChecklist}>
       <div className="rio-inbox">
         <aside className="rio-inbox__list" aria-label="Conversations">
           <h1 className="rio-inbox__title">Inbox</h1>
@@ -43,7 +43,7 @@ export const InboxPage = ({ onBackToChecklist }) => {
           </header>
           {replies.length === 0 && (
             <p className="rio-inbox__hint" role="note">
-              This test message checks the connection. From now on, WhatsApp customer messages arrive here too, in the <strong>Inbox</strong> (left menu). Try sending a reply.
+              This test message checks the connection. From now on, WhatsApp customer messages arrive here too, in the <strong>Inbox</strong> (in the main menu). Try sending a reply.
             </p>
           )}
           <ol className="rio-inbox__messages">
@@ -54,7 +54,7 @@ export const InboxPage = ({ onBackToChecklist }) => {
             <SetupAlert
               tone="success"
               title="Your first conversation is done"
-              reason="You can find customer messages any time in the Inbox, in the left menu."
+              reason="You can find customer messages any time in the Inbox, in the main menu."
               actionLabel="Back to checklist"
               onAction={onBackToChecklist}
             />

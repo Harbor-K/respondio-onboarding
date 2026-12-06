@@ -41,6 +41,8 @@ When you're done, run npm run lint and npm run build. Then list every place wher
 4. `track` wasn't in the guide. Rule 9 now explains it and how to name events.
 5. `SettingsLayout`'s `icon` now says to keep the default on channel pages.
 
+**In the library (1 fix, found later).** When I checked the screenshots again, the screen had a thin white frame around it. It was the browser's default page margin. The library didn't remove it, and Rule 2 forbids styles in a screen, so the AI had no way to fix it. The library now removes the margin for every screen, and the Task 2 screen no longer needs its own style for it. The AI did what the guide said: the gap was in my library, not in its screen.
+
 **Left as they are.**
 - The 3-second wait before `?outcome=` ends the sign-in.
 - The example failure reason ("Allow wasn't selected"). It's an example, not taken from respond.io's error data.

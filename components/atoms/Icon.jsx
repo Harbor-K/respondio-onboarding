@@ -28,6 +28,7 @@ const ALIASES = {
 // Line icons for the few shapes respond.io's font doesn't have (24px grid, 1.75px stroke).
 const LINE_PATHS = {
   check: 'M5 12.5l4.5 4.5L19 7.5',
+  'check-all': 'M2 12.5l4.5 4.5L16 7.5M11.5 16.5l0.5 0.5L21.5 7.5', // two ticks, as on respond.io's workspace button
   close: 'M6 6l12 12M18 6L6 18',
   external: 'M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5',
   menu: 'M4 7h16M4 12h16M4 17h16',

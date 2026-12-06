@@ -14,6 +14,7 @@
   --rio-color-surface-hover: #3e3e41;   /* hovered rows and buttons      (bg-foreground-3)   */
   --rio-color-surface-info: #353c45;    /* trial banner, active nav item (bg-info)           */
   --rio-color-overlay: rgba(0, 0, 0, 0.4); /* behind dialogs             (bg-overlay)        */
+  --rio-color-surface-page: rgba(206, 206, 208, 0.08); /* page area on phones, between top bar and tab bar (6 Dec) */
 
   /* colour · borders */
   --rio-color-border: rgba(182, 188, 195, 0.16); /* default border       (border-default)    */
@@ -26,6 +27,7 @@
   --rio-color-icon-muted: #808b99;      /* settings-menu icons, unticked checklist ticks     */
   --rio-color-text-disabled: #7a7a7f;   /* disabled labels               (button-disabled)   */
   --rio-color-text-on-primary: #000000; /* text on the primary button    (text-neutral)      */
+  --rio-color-text-bright: #ffffff;     /* phone top bar title, icon on the active Onboarding tab */
 
   /* colour · brand and status */
   --rio-color-primary: #6ba4ff;         /* main action, links, selected  (button-primary)    */
@@ -40,6 +42,7 @@
   --rio-color-danger-soft: #3a2222;     /* error background, darkened so text keeps 4.5:1 */
   --rio-color-onboarding: #c076e5;    /* Onboarding rail icon and its bar (rail, 5 Dec)      */
   --rio-color-onboarding-progress: #a031d8; /* fill of the rail's small onboarding bar      */
+  --rio-color-nav-active: #0058f0;      /* active Onboarding tab on phones (bg-nav-active)   */
   --rio-color-focus: #bdd6ff;           /* keyboard focus ring                               */
   --rio-color-secondary-hover: rgba(206, 206, 208, 0.16); /*             (button-secondary-on-hover) */
 
@@ -78,6 +81,8 @@
   --rio-size-control-md: 32px; /* default buttons */
   --rio-size-control-lg: 44px; /* main action on touch screens */
   --rio-size-nav-rail: 48px;
+  --rio-size-top-bar: 64px;   /* phone top bar: page name and workspace or search */
+  --rio-size-tab-bar: 56px;   /* phone tab bar at the bottom, in place of the rail */
   --rio-size-sidebar: 215px;
   --rio-size-icon: 16px;
   --rio-size-channel-icon: 48px;

@@ -13,6 +13,10 @@ Iteration 1, from the usability test with two people (README, Task 2).
 - Storybook: Pages/After shows the same four steps as Pages/Before; the other states are still tested but hidden from the sidebar.
 - Meta's pop-up mock is unchanged: it's Meta's, so respond.io can't change it.
 - Docs: the component guide (`docs/components.md`) and the Task 3 prompt and fixes (`docs/prompt.md`).
+- Phones now look like respond.io's phone app (checked at 375px on 6 Dec 2026): new `MobileTopBar` (page name, then workspace or search; "← Settings" inside settings) and `TabBar` (seven tabs at the bottom). `AppLayout` swaps to them on screens 640px wide or less and hides the rail, trial banner and chat button. New `AppLayout` props: `topBarTitle`, `onTopBarBack`, `topBarAction`. The Onboarding item in the rail and tab bar now opens the checklist when `onChecklist` is set.
+- OnboardingPage: on phones, respond.io's "Web app recommended" note above the checklist. InboxPage: the hint says "in the main menu", which fits both the rail and the tab bar.
+- Tokens: `--rio-color-surface-page`, `--rio-color-nav-active`, `--rio-color-text-bright`, `--rio-size-top-bar`, `--rio-size-tab-bar`. Icon: `check-all`.
+- Fixes: Meta's pop-up now dims the whole screen and sits in the middle on desktop (it was held to 720px). Checklist rows grow when a long title wraps on a phone. Screens no longer get the browser's white 8px page margin; the library removes it, so `index.html` needs no style of its own. The Before WhatsApp page stacks on phones.
 
 ## 1.1.0
 

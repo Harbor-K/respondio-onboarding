@@ -4,6 +4,8 @@ import { NavRail } from '../../components/organisms/NavRail';
 import { TrialBanner } from '../../components/organisms/TrialBanner';
 import { SettingsSidebar } from '../../components/organisms/SettingsSidebar';
 import { MetaWindow } from '../../components/organisms/MetaWindow';
+import { MobileTopBar } from '../../components/organisms/MobileTopBar';
+import { TabBar } from '../../components/organisms/TabBar';
 import '../../components/styles.css';
 
 const meta = preview.meta({ title: 'Organisms/App frame', parameters: { layout: 'fullscreen' } });
@@ -36,4 +38,40 @@ export const MetaSignUpWindowChoice = meta.story({
     await userEvent.click(within(dialog).getByRole('button', { name: 'Finish' }));
     await expect(within(dialog).getByRole('button', { name: 'It fails' })).toBeVisible();
   },
+});
+
+// Phones (640px wide or less): the top bar and the tab bar replace the rail and the trial banner,
+// as in respond.io's app at 375px wide.
+const phone = (Story) => <div className="rio-scope" style={{ width: 375 }}><Story /></div>;
+
+export const PhoneTopBar = meta.story({
+  name: 'Phone top bar',
+  decorators: [phone],
+  render: () => <MobileTopBar title="Onboarding" />,
+});
+export const PhoneTopBarSettings = meta.story({
+  name: 'Phone top bar (inside settings)',
+  decorators: [phone],
+  args: { onBack: fn() },
+  render: (args) => <MobileTopBar title="Settings" action="search" onBack={args.onBack} />,
+  play: async ({ args, canvas, userEvent }) => {
+    await userEvent.click(canvas.getByRole('button', { name: 'Settings' }));
+    await expect(args.onBack).toHaveBeenCalled();
+  },
+});
+export const PhoneTabBar = meta.story({
+  name: 'Phone tab bar (Onboarding)',
+  decorators: [phone],
+  args: { onNavigate: fn() },
+  render: (args) => <TabBar active="Onboarding" onNavigate={args.onNavigate} />,
+  play: async ({ args, canvas, userEvent }) => {
+    await expect(canvas.getByRole('link', { name: 'Onboarding' })).toHaveAttribute('aria-current', 'page');
+    await userEvent.click(canvas.getByRole('link', { name: 'Inbox' }));
+    await expect(args.onNavigate).toHaveBeenCalledWith('Inbox');
+  },
+});
+export const PhoneTabBarSettings = meta.story({
+  name: 'Phone tab bar (Settings)',
+  decorators: [phone],
+  render: () => <TabBar active="Settings" />,
 });

@@ -20,14 +20,14 @@ How to build a new respond.io onboarding screen with the parts in this repo, for
    | `rio-question__title` | The question or block title (an `<h2>`). |
    | `rio-question__hint` | One grey line under a block. |
    | `rio-answers` | A grid of ChannelCard answers. |
-| `rio-alert__facts` | Inside `SetupAlert`: what was connected, as `<dl>` with `<div><dt>…</dt><dd>…</dd></div>` rows. |
-| `rio-alert__done` | Inside `SetupAlert`: a `<ul>` of finished steps, each `<li>` starting with `<Icon name="check" />`. |
-| `rio-path__good` | Green text for a good value, such as "Ready for messages". |
+   | `rio-alert__facts` | Inside `SetupAlert`: what was connected, as `<dl>` with `<div><dt>…</dt><dd>…</dd></div>` rows. |
+   | `rio-alert__done` | Inside `SetupAlert`: a `<ul>` of finished steps, each `<li>` starting with `<Icon name="check" />`. |
+   | `rio-path__good` | Green text for a good value, such as "Ready for messages". |
 
 4. **If a part is missing, don't build it in the screen.** Use the closest part and write down what's missing (an AI tool: list it in your answer). Then [open a "New component" issue](https://github.com/Harbor-K/respondio-onboarding/issues/new/choose).
 5. **Words.** Plain words a new user knows. Meta's or Instagram's product names go in small grey text, for example "Meta calls this Coexistence". One primary button per screen.
 6. **Tokens** are for library work (new components, stories), never for screens. Colour `--rio-color-*`, spacing `--rio-space-1` to `--rio-space-10` (4px steps), radius `--rio-radius-md` (8px), type `--rio-font-size-*`. All in `tokens/tokens.css`.
-7. **A screen on its own.** A screen in `screens/` that isn't part of the Task 2 flow sends Back and every exit to the list of screens: `window.location.assign('../')`. Keep its copy in constants at the top of its file.
+7. **A screen on its own.** A screen in `screens/` that isn't part of the Task 2 flow sends Back and every exit to the list of screens: `window.location.assign('../')`. Keep its copy in constants at the top of its file. Keep `index.html` as it is, with `<div id="root">`: the library removes the browser's page margin around the app.
 8. **Outside windows you can't mock** (Instagram, Facebook…). While the window is open, show `SetupAlert tone="info"` with a Cancel. For reviewers, also show `SetupAlert tone="warning"` titled "Prototype: …" with two buttons, "It works" and "It fails", and support `?outcome=success` or `?outcome=fail` in the address, as the WhatsApp prototype does.
 9. **Events.** `track(name, props)` (from `components/index.js`) logs an analytics event to the console. Reuse `channel_connected` and `channel_connect_failed` with a `channel_type`; name new events `<channel>_<what happened>`, such as `instagram_signin_started`.
 10. **Check before you hand off.** `npm run lint` and `npm run build` pass, and the screen works at 1440px and 390px wide.
@@ -38,7 +38,7 @@ Each part: what it's for, when not to use it, its props and states, and an examp
 
 ### SettingsLayout · template
 
-**For:** every page inside Workspace settings, such as connecting a channel. It draws the app frame, the settings menu, and a header with a back arrow, icon, title and description.
+**For:** every page inside Workspace settings, such as connecting a channel. It draws the app frame, the settings menu, and a header with a back arrow, icon, title and description. On a phone the menu is hidden and the back arrow moves to the top bar, which reads "← Settings".
 **Not for:** pages outside settings, such as the Inbox or the onboarding checklist. Use `AppLayout`.
 **Props:** **`title`** · `description` · `icon` (an `Icon` name; keep the default `'clipboard'` on channel pages, as respond.io does) · `onBack` · `onChecklist` (the "Onboarding checklist" button in the top banner) · `onNavigate(label)` · **`children`**
 
@@ -52,7 +52,12 @@ Each part: what it's for, when not to use it, its props and states, and an examp
 
 **For:** a full-app page outside settings: icon rail, trial banner, content.
 **Not for:** settings pages (use `SettingsLayout`, which already includes it).
-**Props:** `active` (rail item, e.g. `'Inbox'`) · `onboardingDone` · `onChecklist` · `onNavigate(label)` · **`children`**
+**Props:** `active` (rail item, e.g. `'Inbox'`) · `onboardingDone` · `onChecklist` (also the Onboarding item in the rail and tab bar) · `onNavigate(label)` · `topBarTitle` · `onTopBarBack` · `topBarAction` (`'workspace'` · `'search'`) · **`children`**
+**On a phone** (640px wide or less) it switches to respond.io's phone layout by itself: `MobileTopBar` on top (the page name, which is `active` unless you pass `topBarTitle`), the content, and `TabBar` at the bottom. The rail, trial banner and chat button are hidden. You don't need to do anything in a screen for this.
+
+```jsx
+<AppLayout active="Inbox" onChecklist={openChecklist}>…</AppLayout>
+```
 
 ### Button · atom
 
@@ -144,7 +149,7 @@ Each part: what it's for, when not to use it, its props and states, and an examp
 
 ### The rest
 
-`ProgressBar`, `ChecklistTask`, `NavItem`, `NavRail`, `TrialBanner`, `SettingsSidebar` and `BannerSlot` are used inside the layouts and the onboarding page. A new screen rarely needs them. The `pages/` are finished screens: copy their patterns, don't nest them.
+`ProgressBar`, `ChecklistTask`, `NavItem`, `NavRail`, `TrialBanner`, `SettingsSidebar`, `BannerSlot`, `MobileTopBar` and `TabBar` are used inside the layouts and the onboarding page. A new screen rarely needs them. `MobileTopBar` and `TabBar` are the phone versions of the trial banner and the rail. The `pages/` are finished screens: copy their patterns, don't nest them.
 
 ## A whole step, from start to finish
 

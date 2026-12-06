@@ -16,7 +16,7 @@ import { Icon } from '../atoms/Icon';
  * @param {() => void} [props.onChecklist]
  */
 export const BeforeWhatsAppPage = ({ onBack, onStart, onChecklist }) => (
-  <AppLayout active="Settings" onChecklist={onChecklist}>
+  <AppLayout active="Settings" topBarTitle="Settings" onTopBarBack={onBack} topBarAction="search" onChecklist={onChecklist}>
     <div className="rio-settings">
       <aside className="rio-channel-panel" aria-label="WhatsApp Business Platform (API)">
         <ChannelIcon channel="whatsapp" size="lg" />
