@@ -1,26 +1,30 @@
 name: Component change
-description: Ask for a change to an existing component (a new prop, state or fix).
+description: Ask for a new prop, state or fix on an existing component.
 title: "[Component change] "
 labels: ["component"]
 body:
   - type: input
     id: component
     attributes:
-      label: Which component?
-      placeholder: e.g. RequirementChecklist
+      label: Component
+      description: For example ChannelCard.
     validations:
       required: true
   - type: textarea
-    id: screen
+    id: need
     attributes:
       label: What does your screen need?
-      description: One or two sentences, with a screenshot or link if you have one.
+      description: Link a screen, sketch or screenshot if you can.
     validations:
       required: true
   - type: textarea
     id: why
     attributes:
-      label: Why can't the component do it today?
-      description: Which props or states did you try?
+      label: Why the current props and states don't cover it
     validations:
       required: true
+  - type: dropdown
+    id: urgency
+    attributes:
+      label: When do you need it?
+      options: ["This sprint", "Next sprint", "No rush"]
