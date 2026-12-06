@@ -242,7 +242,7 @@ To repeat the parts and styles checks, run `npm run check:screen`. It also runs 
 
 ### How another team would use the components
 
-**Start.** Read [`docs/components.md`](docs/components.md) and browse [Storybook](https://harbor-k.github.io/respondio-onboarding/). Copy `tokens/` and `components/` from a release of this repo into the project and import from `components/index.js`. An AI tool gets the same guide: point it at `docs/components.md`. Before you ship a new screen, run `npm run check:screen -- screens/<folder>`.
+**Start.** Read [`docs/components.md`](docs/components.md) and browse [Storybook](https://harbor-k.github.io/respondio-onboarding/). Copy `tokens/` and `components/` from a release of this repo into the project and import from `components/index.js`. An AI tool gets the same guide: point it at `docs/components.md`. In this repo, check a new screen with `npm run check:screen -- screens/<folder>` before you ship it.
 
 **Get updates.** Each change gets a version number and a line in [`CHANGELOG.md`](CHANGELOG.md): patch for fixes, minor for new props or components, major for anything that breaks existing screens. Watch the repo's releases to hear about them, and copy the new version in when you're ready. Storybook always shows the latest version.
 
