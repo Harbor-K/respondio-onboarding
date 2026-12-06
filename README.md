@@ -176,9 +176,9 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 <tr><td>Product designer · Korean woman in her 20s · no channels yet<br>Ease of use: <b>70 / 100</b> (average is 68)</td><td>Office worker with a side business · Korean woman in her 30s · 5 channels<br>Ease of use: <b>72.5 / 100</b> (average is 68)</td></tr>
 </table>
 
-#### Iteration
+### Iteration
 
-<img src="docs/task2/iteration-1.png" width="100%" alt="Iteration 1: Start here and the short channel list worked. I fixed where people got stuck: the WhatsApp steps and the Inbox. 1, choosing how to connect. P2: too much text, I couldn't tell the two options apart. P1: Recommended for you didn't feel picked for me. Fixed: both options side by side with the same 3 short lines, and the badge says why it is recommended. 2, checking before Meta's pop-up. P1: I had to check my app version, and what is a Meta agent? P2: I thought the WhatsApp app would open; did it really connect? Fixed: only 2 checks in plain words, the rest is folded away, and it says what happens next. 3, the test message in the Inbox. P1: do I need this test? I don't know what it checks. Fixed: it says what the test message is for, and that customer messages will arrive in this Inbox. Quotes are translated from Korean; screens are from the Korean test prototype.">
+<img src="docs/task2/iteration-1-v2.png" width="100%" alt="Iteration 1: Start here and the short channel list worked. I fixed where people got stuck: the WhatsApp steps and the Inbox. 1, choosing how to connect. P2: too much text, I couldn't tell the two options apart. P1: Recommended for you didn't feel picked for me. Fixed: both options side by side with the same 3 short lines, and the badge says why it is recommended. 2, checking before Meta's pop-up. P1: I had to check my app version, and what is a Meta agent? P2: I thought the WhatsApp app would open; did it really connect? Fixed: only 2 checks in plain words, the rest is folded away, and it says what happens next. 3, the test message in the Inbox. P1: do I need this test? I don't know what it checks. Fixed: it says what the test message is for, and that customer messages will arrive in this Inbox. Quotes are translated from Korean. The test used a Korean copy of the prototype; the screens here are the same screens in English.">
 
 <br><br>
 
