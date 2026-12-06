@@ -130,7 +130,7 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 > - **Fewer failures:** a short check runs before Meta’s pop-up, and the result gives one clear next step.
 
 <table>
-<tr><th align="left">Asked for</th><th align="left" width="2000">Where</th></tr>
+<tr><th align="left">What the brief asks for</th><th align="left" width="2000">Where to find it</th></tr>
 <tr><td>Prototype</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/">Open prototype →</a> · <a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=fail">ends in failure</a> · <a href="https://harbor-k.github.io/respondio-onboarding/screens/improved-step/?outcome=success">ends in success</a></td></tr>
 <tr><td>Design&nbsp;tokens</td><td><a href="tokens/tokens.css"><code>tokens/tokens.css</code></a></td></tr>
 <tr><td>5&nbsp;components</td><td><a href="components/">Button, Badge, ChannelCard, RequirementChecklist, SetupAlert</a></td></tr>
@@ -148,18 +148,18 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 <tr><td><img src="docs/task2/before-after/before-1-start-v2.jpg" width="100%" alt="Before: the checklist shows four setup tasks that look equally important."></td><td><img src="docs/task2/before-after/before-2-find-v2.jpg" width="100%" alt="Before: the channel catalog shows 10+ cards, with two WhatsApp options."></td><td><img src="docs/task2/before-after/before-3-choose-v2.jpg" width="100%" alt="Before: the WhatsApp Business Platform (API) page, with a small link for the WhatsApp Business app."></td></tr>
 <tr><td colspan="3"><b>After</b> · Task 2 prototype</td></tr>
 <tr><td><img src="docs/task2/before-after/after-1-start-v2.jpg" width="100%" alt="After: the checklist with Start here on Connect Channel and Next on the other three tasks, marked in yellow."></td><td><img src="docs/task2/before-after/after-2-find-v2.jpg" width="100%" alt="After: the question Where do customers message you now, and the picked apps shown first under Your apps, both marked in yellow."></td><td><img src="docs/task2/before-after/after-3-choose-v2.jpg" width="100%" alt="After: the question Do you reply to customers from the WhatsApp Business app now, and the recommended option, both marked in yellow."></td></tr>
-<tr><td>Connect Channel says Start here. The other three say Next.</td><td>Asks which apps you use, then shows those first.</td><td>A plain question picks the WhatsApp option.</td></tr>
+<tr><td>Connect Channel says Start here. The other three say Next.<br><b>Why:</b> people didn’t know where to start.</td><td>Asks which apps you use, then shows those first.<br><b>Why:</b> 10+ channels at once was too much.</td><td>A plain question picks the WhatsApp option.<br><b>Why:</b> the two WhatsApp options had technical names.</td></tr>
 </table>
 
 <br>
 
 ### Decisions, trade-offs and next steps
 
-| Decision | Trade-off | Next |
+| Decision and why | Trade-off | With more time |
 |:---|:---|:---|
-| **Ask about apps**, not channel names | One more step | Test it with one trial user |
-| **Build only WhatsApp** end to end | Other apps connect as they do today | Add the same check for the next most-picked apps |
-| **Check before Meta’s pop-up** | It can’t see your phone, so the error screen stays | Run the Task 1 Pendo A/B test and watch step 4. The prototype already logs these events. |
+| **Ask which apps they use, not channel names.** New users know their apps (WhatsApp, Instagram), not names like “WhatsApp Business Platform (API)”. | One more screen before the channel list. | Test with more people, including some who don’t use WhatsApp. |
+| **Fully build only the WhatsApp path.** It’s the one reviewers got stuck on (4 complaints). | Other apps still connect the way they do today. | Add the same help to the next apps people pick most. |
+| **Check a few things before Meta’s pop-up.** The sign-in happens in Meta’s pop-up, which respond.io can’t change. | The check can’t see what’s on the person’s phone, so some sign-ins still fail. The error screen is still needed. | Run the A/B test from Task 1 and watch step 4 (sign-in). The prototype already records these steps. |
 
 <br>
 
@@ -193,7 +193,7 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 > - **Result:** build and lint pass, and it looks like the hand-built page. The AI found 4 gaps in the guide. I fixed 1.
 
 <table>
-<tr><th align="left">Asked for</th><th align="left" width="2000">Where</th></tr>
+<tr><th align="left">What the brief asks for</th><th align="left" width="2000">Where to find it</th></tr>
 <tr><td>Component&nbsp;guide</td><td><a href="docs/components.md"><code>docs/components.md</code></a> · purpose, when not to use, props, example</td></tr>
 <tr><td>General&nbsp;rules</td><td><a href="docs/components.md"><code>docs/components.md</code></a> · tokens only, existing parts only</td></tr>
 <tr><td>Second&nbsp;screen</td><td><a href="https://harbor-k.github.io/respondio-onboarding/screens/second-screen/">Open screen →</a> · <a href="screens/second-screen/"><code>screens/second-screen/</code></a></td></tr>
