@@ -51,12 +51,12 @@ Picking a channel overwhelmed me, so I read respond.io's and Meta's help pages t
 <tr><td>"Setup isn't finished, so I still can't use it properly."</td><td>4</td></tr>
 <tr><td>"Connecting other tools needs technical skills."</td><td>2</td></tr>
 <tr><td colspan="2"><b>Sources</b> · complaints found on each site (133 in total), as of 4 Dec 2026<br>
-<a href="https://www.capterra.com/p/179311/Rocketbots/reviews/"><img src="docs/logos/capterra.png" height="27" align="absmiddle" vspace="4" alt="Capterra"></a> <a href="https://www.capterra.com/p/179311/Rocketbots/reviews/"><b>80</b></a> &nbsp;
-<a href="https://www.trustradius.com/products/respond.io/reviews"><img src="docs/logos/trustradius.png" height="25" align="absmiddle" vspace="4" alt="TrustRadius"></a> <a href="https://www.trustradius.com/products/respond.io/reviews"><b>23</b></a> &nbsp;
-<a href="https://www.trustpilot.com/review/respond.io"><img src="docs/logos/trustpilot.png" height="28" align="absmiddle" vspace="4" alt="Trustpilot"></a> <a href="https://www.trustpilot.com/review/respond.io"><b>22</b></a> &nbsp;
-<a href="https://www.g2.com/products/respond-io/reviews"><img src="docs/logos/g2.png" height="30" align="absmiddle" vspace="4" alt="G2"></a> <a href="https://www.g2.com/products/respond-io/reviews"><b>4</b></a> &nbsp;
-<a href="https://play.google.com/store/apps/details?id=com.respond.inbox.io"><img src="docs/logos/google-play.png" height="27" align="absmiddle" vspace="4" alt="Google Play"></a> <a href="https://play.google.com/store/apps/details?id=com.respond.inbox.io"><b>3</b></a> &nbsp;
-<a href="https://apps.apple.com/us/app/respond-io-inbox/id1667772955?see-all=reviews"><img src="docs/logos/app-store.png" height="30" align="absmiddle" vspace="4" alt="App Store"></a> <a href="https://apps.apple.com/us/app/respond-io-inbox/id1667772955?see-all=reviews"><b>1</b> (US)</a></td></tr>
+<a href="https://www.capterra.com/p/179311/Rocketbots/reviews/"><img src="docs/logos/capterra-v2.png" height="31" align="absmiddle" alt="Capterra"></a> <a href="https://www.capterra.com/p/179311/Rocketbots/reviews/"><b>80</b></a> &nbsp;
+<a href="https://www.trustradius.com/products/respond.io/reviews"><img src="docs/logos/trustradius-v2.png" height="29" align="absmiddle" alt="TrustRadius"></a> <a href="https://www.trustradius.com/products/respond.io/reviews"><b>23</b></a> &nbsp;
+<a href="https://www.trustpilot.com/review/respond.io"><img src="docs/logos/trustpilot-v2.png" height="32" align="absmiddle" alt="Trustpilot"></a> <a href="https://www.trustpilot.com/review/respond.io"><b>22</b></a> &nbsp;
+<a href="https://www.g2.com/products/respond-io/reviews"><img src="docs/logos/g2-v2.png" height="34" align="absmiddle" alt="G2"></a> <a href="https://www.g2.com/products/respond-io/reviews"><b>4</b></a> &nbsp;
+<a href="https://play.google.com/store/apps/details?id=com.respond.inbox.io"><img src="docs/logos/google-play-v2.png" height="31" align="absmiddle" alt="Google Play"></a> <a href="https://play.google.com/store/apps/details?id=com.respond.inbox.io"><b>3</b></a> &nbsp;
+<a href="https://apps.apple.com/us/app/respond-io-inbox/id1667772955?see-all=reviews"><img src="docs/logos/app-store-v2.png" height="34" align="absmiddle" alt="App Store"></a> <a href="https://apps.apple.com/us/app/respond-io-inbox/id1667772955?see-all=reviews"><b>1</b> (US)</a></td></tr>
 </table>
 
 <br>
