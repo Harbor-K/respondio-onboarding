@@ -46,7 +46,7 @@ Picking a channel overwhelmed me, so I read respond.io's and Meta's help pages t
 
 <table>
 <tr><th align="left" width="2000">What reviewers said</th><th align="left">Complaints</th></tr>
-<tr><td>"When I first log in, I don't know where to start." <img src="docs/task1/same-as-me.svg" height="20" align="absmiddle" alt="same as me"></td><td>4</td></tr>
+<tr><td>"When I first log in, I don't know where to start."</td><td>4</td></tr>
 <tr><td>"I got stuck connecting WhatsApp (API)." <img src="docs/task1/same-as-me.svg" height="20" align="absmiddle" alt="same as me"></td><td>4</td></tr>
 <tr><td>"Setup isn't finished, so I still can't use it properly."</td><td>4</td></tr>
 <tr><td>"Connecting other tools needs technical skills."</td><td>2</td></tr>
@@ -65,9 +65,9 @@ Picking a channel overwhelmed me, so I read respond.io's and Meta's help pages t
 
 **I built this person and journey from the research above.**
 
-She runs or markets a small business and isn't a developer. She tries the trial alone, so no one helps when she gets stuck, and she likely already uses the WhatsApp Business app.
+He runs or markets a small business and isn't a developer. He tries the trial alone, so no one helps when he gets stuck, and he likely already uses the WhatsApp Business app.
 
-<img src="docs/task1/persona-journey-v2.png" width="100%" alt="Persona: small-business owner or marketer, Malaysian, 30s. Not a developer, tries the trial alone, uses the WhatsApp Business app. Journey from sign-up to Inbox. Sign up: hopeful, no review pattern, no major issue. Checklist: unsure; reviewers said 'Where do I start? It's not set up yet.' (8 complaints); Issue 2, four setup tasks, no clear first step. Connect channel: stuck; reviewers said 'Stuck connecting WhatsApp (API).' (4 complaints); Issue 1, which one? why did it fail? Inbox: gave up; already left.">
+<img src="docs/task1/persona-journey-v3.png" width="100%" alt="Persona: small-business owner or marketer who sells online, 30s. Not a developer, tries the trial alone, uses the WhatsApp Business app. Journey from sign-up to Inbox. Sign up: hopeful, no review pattern, no major issue. Checklist: unsure; reviewers said 'Where do I start? It's not set up yet.' (8 complaints); Issue 2, four setup tasks, no clear first step. Connect channel: stuck; reviewers said 'Stuck connecting WhatsApp (API).' (4 complaints); Issue 1, which one? why did it fail? Inbox: gave up; already left.">
 
 <br>
 
