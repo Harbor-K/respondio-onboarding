@@ -15,7 +15,7 @@ Product Designer assessment · Harbor Kim · Dec 3–7, 2026 (5 days)
 
 - New users get a 7-day free trial. To see respond.io work, they first connect a channel: an app where customers message them, like WhatsApp. Then they reply to a customer.
 - When I tried it, connecting a channel was confusing. There were too many options, and two WhatsApp choices had technical names.
-- Online reviews say the same. Of 21 complaints about getting started, 13 say setup takes too much work.
+- Online reviews show setup is hard for others too. Of 21 complaints about getting started, 13 say setup takes too much work.
 
 ### My goal
 
@@ -26,11 +26,11 @@ Product Designer assessment · Harbor Kim · Dec 3–7, 2026 (5 days)
 
 ## Task 1 · Find the problem
 
-> **TL;DR: 2 problems stop new users before they reach the Inbox, the page where customer messages show up.**
+> **TL;DR: 2 problems get in the way of new users before they reach the Inbox, the page where customer messages show up.**
 >
 > - **Connecting a channel:** all 10+ channels show at once, so people can't tell which one they need. New users get confused, then stuck.
 > - **Too much setup first:** the checklist shows four setup tasks that look equally important, so people don't know where to start. New users get confused, then slowed down.
-> - **What I fix in Task 2:** connecting a channel, because nothing else works until it's done. To check the fix, I'll count how many new trial users connect a channel, using Pendo (an analytics tool).
+> - **What I fix in Task 2:** connecting a channel, because nothing else works until it's done. To check the fix, I'll track the share of new trial users who connect a channel, using Pendo (an analytics tool).
 
 <br>
 
@@ -46,8 +46,8 @@ Picking a channel felt like too much, so I read the help pages of respond.io and
 
 <table>
 <tr><th align="left" width="2000">What reviewers said</th><th align="left">Complaints</th></tr>
-<tr><td>"When I first log in, I don't know where to start."</td><td>4</td></tr>
-<tr><td>"I got stuck connecting WhatsApp (API)." <img src="docs/task1/same-as-me.svg" height="20" align="absmiddle" alt="same as me"></td><td>4</td></tr>
+<tr><td>"When I first log in, I don't know where to start." <img src="docs/task1/same-as-me.svg" height="20" align="absmiddle" alt="same as me"></td><td>4</td></tr>
+<tr><td>"I got stuck connecting WhatsApp (API)." <img src="docs/task1/confused-me-too.svg" height="20" align="absmiddle" alt="confused me too"></td><td>4</td></tr>
 <tr><td>"Setup isn't finished, so I still can't use it properly."</td><td>4</td></tr>
 <tr><td>"Connecting other tools needs technical skills."</td><td>2</td></tr>
 <tr><td colspan="2"><b>Sources</b> · number of complaints from each site (133 in total), checked on 4 Dec 2026<br>
@@ -79,9 +79,9 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 <tr><th></th><th align="left" width="50%">Issue 1 · Connecting a channel<br><sub>Confused → stuck</sub></th><th align="left" width="50%">Issue 2 · Too much setup first<br><sub>Confused → slowed down</sub></th></tr>
 <tr><th align="left">Screenshot</th><td><img src="docs/task1/issue-1-channel-catalog-v2.png" width="100%" alt="Channel catalog: 10+ channel cards at once, including two WhatsApp options: WhatsApp Business Platform (API) and WhatsApp Cloud API."></td><td><img src="docs/task1/issue-2-checklist-v2.png" width="100%" alt="Onboarding checklist: four setup tasks that look equally important, and the Connect Channel button."></td></tr>
 <tr><th align="left">Where</th><td>Channel catalog → channel sign-in</td><td>Onboarding checklist</td></tr>
-<tr><th align="left">What goes wrong</th><td>10+ channels show at once, so people feel overwhelmed.</td><td>Even with a checklist and a Connect Channel button, people can't tell where to start.</td></tr>
+<tr><th align="left">What goes wrong</th><td>10+ channels show at once, so people feel overwhelmed. Then sign-in can fail, and they don't know why.</td><td>Even with a checklist and a Connect Channel button, people can't tell where to start.</td></tr>
 <tr><th align="left">Who it hurts</th><td>New users. Too many channels confuse them. For respond.io: no channel means no chats, so fewer trials turn into paid plans.</td><td>New users on their first visit. They don't know what to do first. For respond.io: trial days go to setup, not to replying to customers.</td></tr>
-<tr><th align="left">Fix idea</th><td>Don't show every channel. Show only the few that matter most (the apps they already use).</td><td>Put a "Start here" label on Connect Channel, so people see the first step again.</td></tr>
+<tr><th align="left">Fix idea</th><td>Don't show every channel at once. Show the apps they already use first, and fold the rest away.</td><td>Put a "Start here" label on Connect Channel, so people see the first step again.</td></tr>
 <tr><th align="left">Evidence</th><td>4 complaints (1 from 2026) · <a href="https://respond.io/help/whatsapp/whatsapp-coexistence">help pages</a> (I connected Messenger, not WhatsApp)</td><td>8 complaints (5 from 2026) · <a href="https://youtu.be/t-2APkKO8Lw">my walkthrough</a></td></tr>
 </table>
 
@@ -98,7 +98,7 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 > New users can't tell which setup task comes first. Then they have to find their channel in a list of 10+. Some may give up before they reach the Inbox.
 >
 > **Hypothesis**\
-> If Connect Channel is clearly the first step, and people see only the apps they already use to chat, more new users will connect a channel.
+> If Connect Channel is clearly the first step, and people see the apps they already use to chat first, more new users will connect a channel.
 
 <br>
 
@@ -111,9 +111,9 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 <sub>Example of a Pendo funnel report. A funnel shows how many people get through each step. The numbers are made up; I'd get the real starting numbers from Pendo before launch. The step names are my suggestion.</sub>
 
 <table>
-<tr><th align="left">Count</th><td width="2000">The share of new trial users who connect a channel within 7 days of sign-up (the trial). Steps: 1 Sign up → 2 Open the Channels page → 3 Click a channel → 4 Sign in to that channel → 5 <code>channel_connected</code>.</td></tr>
+<tr><th align="left">Count</th><td width="2000">The share of new trial users who connect a channel within 7 days of sign-up (the trial). Steps: 1 Sign up → 2 Open the Channels page → 3 Click a channel → 4 Sign in to that channel → 5 <code>channel_connected</code>. Pendo counts each new trial workspace once.</td></tr>
 <tr><th align="left">Success</th><td>More people connect in the new version, e.g. 30% → 34.5% (15% more). Step 4, where people get stuck signing in, should improve most. The fix worked if this holds once each version has about 1,700 new trial users (about 3–4 weeks at the example numbers), and the "Watch for" numbers don't go up.</td></tr>
-<tr><th align="left">Compare</th><td>A feature flag (an on/off switch in the code) gives half of new accounts the new version. The other half keep the current one. The flag tells Pendo which version each account got, so Pendo can show the two side by side.</td></tr>
+<tr><th align="left">Compare</th><td>A feature flag (an on/off switch in the code) gives half of new trial users the new version. The other half keep the current one. The flag tells Pendo which version each user got, so Pendo can show the two side by side.</td></tr>
 <tr><th align="left">Watch&nbsp;for</th><td>Signs the fix causes new problems: more people disconnecting their channel within 7 days, or asking for setup help.</td></tr>
 </table>
 
@@ -172,11 +172,13 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 
 <table>
 <tr><th align="left" width="50%">Participant 1</th><th align="left" width="50%">Participant 2</th></tr>
-<tr><td><img src="docs/task2/user-test/p1-checklist.jpg" width="100%" alt="Participant 1 in the session, on the onboarding checklist with Start here on Connect Channel."></td><td><img src="docs/task2/user-test/p2-channels.jpg" width="100%" alt="Participant 2 in the session, on the Channels step: she picks WhatsApp and Instagram, and both show under My apps."></td></tr>
+<tr><td><img src="docs/task2/user-test/p1-checklist.jpg" width="100%" alt="Participant 1 in the session, on the onboarding checklist with Start here on Connect Channel."></td><td><img src="docs/task2/user-test/p2-channels.jpg" width="100%" alt="Participant 2 in the session, on the Channels step: she picks WhatsApp and Instagram, and both show under Your apps."></td></tr>
 <tr><td>Product designer · Korean woman in her 20s · no channels yet<br>Ease of use: <b>70 / 100</b> (average is 68)</td><td>Office worker with a side business · Korean woman in her 30s · 5 channels<br>Ease of use: <b>72.5 / 100</b> (average is 68)</td></tr>
 </table>
 
 ### Iteration
+
+**Result.** Start here and the short channel list worked. People got stuck on the WhatsApp steps and on the test message in the Inbox (it checks that the connection works), so I fixed those. **Next:** test the fixed steps with 1 more person, as the protocol says.
 
 <img src="docs/task2/iteration-1-v2.png" width="100%" alt="Iteration 1: Start here and the short channel list worked. I fixed where people got stuck: the WhatsApp steps and the Inbox. 1, choosing how to connect. P2: too much text, I couldn't tell the two options apart. P1: Recommended for you didn't feel picked for me. Fixed: both options side by side with the same 3 short lines, and the badge says why it is recommended. 2, checking before Meta's pop-up. P1: I had to check my app version, and what is a Meta agent? P2: I thought the WhatsApp app would open; did it really connect? Fixed: only 2 checks in plain words, the rest is folded away, and it says what happens next. 3, the test message in the Inbox. P1: do I need this test? I don't know what it checks. Fixed: it says what the test message is for, and that customer messages will arrive in this Inbox. Quotes are translated from Korean. The test used a Korean copy of the prototype; the screens here are the same screens in English.">
 
@@ -187,7 +189,7 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 > **TL;DR: A new AI session read my guide and built Connect Instagram from my parts only, with no new styles.**
 >
 > - **Guide:** for each part, what it's for, when not to use it, its props, states and an example. Plus 10 rules.
-> - **Test:** a new Claude Code agent got one prompt and the repo. It had never seen how I built Task 2.
+> - **Test:** a new Claude Code agent got one prompt and the repo. It could read the code, but had no memory of how I built Task 2.
 > - **Result:** lint and build pass, and it works on desktop and mobile. I fixed 1 bug in its screen, 5 gaps in the guide and 1 gap in my library.
 
 <table>
@@ -207,7 +209,7 @@ He runs a small business or does its marketing, and he isn't a developer. He tri
 <tr>
 <td width="25%"><sub>1 · Write</sub><br><b>The guide</b><br>What each part is for, its props and the rules</td>
 <td>→</td>
-<td width="25%"><sub>2 · Hand off</sub><br><b>A new AI session</b><br>One prompt. It never saw how I built Task 2.</td>
+<td width="25%"><sub>2 · Hand off</sub><br><b>A new AI session</b><br>One prompt and the repo. No memory of how I built Task 2.</td>
 <td>→</td>
 <td width="25%"><sub>3 · Build</sub><br><b>Connect Instagram</b><br>Made only from my parts</td>
 <td>→</td>
@@ -232,7 +234,7 @@ Same checklist card, checkboxes, buttons and app frame. The AI used 3 of my comp
 
 | Check | Result | What I did |
 |:---|:---|:---|
-| **Only my parts** and no new styles | 3 components and 1 layout class. No CSS, colours or `style=` | Nothing to fix |
+| **Only my parts** and no new styles | 3 components and 1 layout class. No CSS, colors or `style=` | Nothing to fix |
 | **Works** on desktop and mobile | Lint and build pass. All 4 states work at 1440 and 390px | Removed 3 invisible characters that broke a copied link. Later found a white frame around the screen: a gap in my library, now fixed there ([details](docs/prompt.md)) |
 | **Built without** asking me | The AI listed 15 places where it had to guess | Fixed the 5 that would trip up the next person, in the guide ([details](docs/prompt.md)) |
 
@@ -254,7 +256,7 @@ To repeat the parts and styles checks, run `npm run check:screen`. It also runs 
 
 ## Roadmap
 
-<img src="docs/roadmap-v2.svg" width="100%" alt="Five days: Find, Build, Reuse. Thu 3: interview, then repo and Storybook online. Fri 4, Task 1 Find: tried the app, read 89 reviews, picked 1 problem. Sat 5 to Sun 6, Task 2 Build: built the fix, tested it with 2 people, improved it. Mon 7, Task 3 Reuse: a guide, and an AI builds a second screen from it; submit.">
+<img src="docs/roadmap-v3.svg" width="100%" alt="Five days: Find, Build, Reuse. Thu 3: interview, then repo and Storybook online. Fri 4, Task 1 Find: tried the app, read 89 reviews, picked 1 problem. Sat 5 to Sun 6, Task 2 Build: built the fix, tested it with 2 people, improved it. Sun 6 to Mon 7, Task 3 Reuse: a guide, and an AI builds a second screen from it; submit on Mon 7.">
 
 <table>
 <tr><th align="left">Day</th><th align="left" width="1000">What I did</th><th align="left" width="1000">How AI helped</th></tr>
@@ -270,7 +272,7 @@ To repeat the parts and styles checks, run `npm run check:screen`. It also runs 
 ## Repo structure and running locally
 
 ```
-tokens/            colour, type and spacing values
+tokens/            color, type and spacing values
 components/        atoms, molecules, organisms, templates, pages
 stories/           Storybook docs and stories for each component
 screens/
